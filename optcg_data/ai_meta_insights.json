@@ -1,9 +1,17 @@
 {
-  "last_updated": "2026-11-28T08:09:10-03:00",
+  "last_updated": "2026-11-29T08:15:03-03:00",
   "total_channels": 15,
   "total_insights": 191,
   "videos_by_leader": {
     "karoo": [
+      {
+        "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-28T13:00:21+00:00",
+        "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "TESTANDO O KAROO OP-18 AO VIVO! O Pato Mais Rápido de Alabasta | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
@@ -211,6 +219,14 @@
     ],
     "robin": [
       {
+        "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-28T13:00:21+00:00",
+        "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "(OP18) Let's Take Robin Onto Ranked!",
         "channel_name": "Car D. Kaizoku",
         "published_at": "2026-11-26T18:00:16+00:00",
@@ -293,6 +309,14 @@
     ],
     "nico robin": [
       {
+        "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-28T13:00:21+00:00",
+        "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "GY Nico Robin has MASSIVE Potential EB05 Deck + Gameplay",
         "channel_name": "AkemiTCG",
         "published_at": "2026-10-16T22:30:02+00:00",
@@ -327,6 +351,16 @@
     ],
     "franky": [
       {
+        "title": "Everyone Was Wrong About Franky! (Osaka CS Season 2 - Top 8)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-11-29T10:45:05+00:00",
+        "video_url": "https://www.youtube.com/watch?v=KJBTtmKE0Vw",
+        "format": "",
+        "matchups_covered": [
+          "Blue Rocks"
+        ]
+      },
+      {
         "title": "SUPER!! Franky Verde e Roxo OP-18 Gameplay ao Vivo | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
         "published_at": "2026-11-28T07:13:25+00:00",
@@ -341,19 +375,6 @@
         "video_url": "https://www.youtube.com/watch?v=BCWSTht5EWw",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "One Piece TCG: Initial Testing With an OP-18, Technical GP Franky Deck - Don!! Tricks and Tempo",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-13T21:19:04+00:00",
-        "video_url": "https://www.youtube.com/watch?v=_ljiSwULhUc",
-        "format": "OP18",
-        "matchups_covered": [
-          "PB Gunko",
-          "RU Karoo",
-          "U Sunday",
-          "BY Spandam"
-        ]
       }
     ],
     "spandam": [
@@ -447,34 +468,6 @@
         "matchups_covered": []
       }
     ],
-    "enel": [
-      {
-        "title": "🔝 Imu e Enel de volta ao meta? One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-27T15:00:15+00:00",
-        "video_url": "https://www.youtube.com/watch?v=78nNabF3G4c",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "Is Enel A Luck-Based Deck? (Miyagi CS Season 2 - Top 8)",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-14T10:00:10+00:00",
-        "video_url": "https://www.youtube.com/watch?v=aRYp6VfQfsk",
-        "format": "",
-        "matchups_covered": [
-          "Yellow Enel"
-        ]
-      },
-      {
-        "title": "Yellow Enel Is Back Post Mihawk Ban!",
-        "channel_name": "WezaldoTCG",
-        "published_at": "2026-10-14T15:00:01+00:00",
-        "video_url": "https://www.youtube.com/watch?v=0KKqvlOwkVo",
-        "format": "",
-        "matchups_covered": []
-      }
-    ],
     "sabo": [
       {
         "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
@@ -514,10 +507,40 @@
     ],
     "yamato": [
       {
+        "title": "One Piece TCG: Testing a Hyper Aggressive GY Yamato Deck in the OP18 Format - Surprisingly Brutal",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-11-28T22:13:02+00:00",
+        "video_url": "https://www.youtube.com/watch?v=m_HpqkZ7mJk",
+        "format": "OP18",
+        "matchups_covered": [
+          "PB Gunko",
+          "GY Robin",
+          "BY Spandam"
+        ]
+      },
+      {
         "title": "This is also my reaction to GY Yamato rotating #onepiecetcg #optcg #onepiece #tcg #luffy",
         "channel_name": "WezaldoTCG",
         "published_at": "2026-11-24T21:04:45+00:00",
         "video_url": "https://www.youtube.com/watch?v=N9l9nACt2W0",
+        "format": "",
+        "matchups_covered": []
+      }
+    ],
+    "enel": [
+      {
+        "title": "🔝 Imu e Enel de volta ao meta? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-27T15:00:15+00:00",
+        "video_url": "https://www.youtube.com/watch?v=78nNabF3G4c",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
+        "title": "Yellow Enel Is Back Post Mihawk Ban!",
+        "channel_name": "WezaldoTCG",
+        "published_at": "2026-10-14T15:00:01+00:00",
+        "video_url": "https://www.youtube.com/watch?v=0KKqvlOwkVo",
         "format": "",
         "matchups_covered": []
       }
@@ -584,6 +607,110 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "KJBTtmKE0Vw",
+      "title": "Everyone Was Wrong About Franky! (Osaka CS Season 2 - Top 8)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-11-29T10:45:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KJBTtmKE0Vw",
+      "format": "",
+      "identified_leaders": [
+        "Franky"
+      ],
+      "matchups_covered": [
+        "Blue Rocks"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "X1VxIQjpNiI",
+      "title": "Is Gunko A Fake Deck? (Osaka CS Season 2 - Top 16)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-11-29T10:15:20+00:00",
+      "video_url": "https://www.youtube.com/watch?v=X1VxIQjpNiI",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Purple Black Gunko"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "m_HpqkZ7mJk",
+      "title": "One Piece TCG: Testing a Hyper Aggressive GY Yamato Deck in the OP18 Format - Surprisingly Brutal",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-11-28T22:13:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=m_HpqkZ7mJk",
+      "format": "OP18",
+      "identified_leaders": [
+        "Yamato"
+      ],
+      "matchups_covered": [
+        "PB Gunko",
+        "GY Robin",
+        "BY Spandam"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "hsuSZr8LNUw",
+      "title": "NINGUÉM SAI SEM PRÊMIO! Torneio de Mytragor ao Vivo | TCG Brasileiro",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-11-28T19:37:54+00:00",
+      "video_url": "https://www.youtube.com/watch?v=hsuSZr8LNUw",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🏆 A arena está chamando, e ninguém sai sem prêmio! Hoje tem torneio online de Mytragor ao vivo, com narração e comentários do Mestre Arty!"
+    },
+    {
+      "video_id": "acw4GWQUrUU",
+      "title": "Turns Out Drawing 2 Cards Per Turn Is a Pretty Strong Leader Effect... (ST-37 Deck Profile)",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-11-28T15:30:28+00:00",
+      "video_url": "https://www.youtube.com/watch?v=acw4GWQUrUU",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "zYCGc_94HmI",
+      "title": "JOGUE ONE PIECE TCG NO CELULAR! OPlay TCG, o Simulador Online Sem Instalar",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-11-28T15:00:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=zYCGc_94HmI",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Agora dá pra jogar One Piece TCG no celular e no navegador, sem instalar nada! Conheça o OPlay TCG, o simulador que virou o favorito da galera."
+    },
+    {
+      "video_id": "CyLlZOwuv1E",
+      "title": "Digimon Alysion: Release Week Deck Lists!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-11-28T14:00:32+00:00",
+      "video_url": "https://www.youtube.com/watch?v=CyLlZOwuv1E",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Egman Events has been updated for Digimon Alysion:"
+    },
+    {
+      "video_id": "JaHgWOcjvzY",
+      "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-11-28T13:00:21+00:00",
+      "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
+      "format": "OP18",
+      "identified_leaders": [
+        "Robin",
+        "Karoo",
+        "Nico Robin"
+      ],
+      "matchups_covered": [],
+      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
+    },
     {
       "video_id": "Awr__iVvueI",
       "title": "Digimon Alysion: Red Alysion Deck Building and Ranked Games!",
@@ -919,17 +1046,6 @@
       ],
       "matchups_covered": [],
       "summary": "Um líder que volta a ficar ativo e bate de novo! Bora testar ao vivo o Luffy verde da OP-18!"
-    },
-    {
-      "video_id": "hsuSZr8LNUw",
-      "title": "NINGUÉM SAI SEM PRÊMIO! Torneio de Mytragor com 20 Jogadores ao Vivo | TCG Brasileiro",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-11-25T16:00:45+00:00",
-      "video_url": "https://www.youtube.com/watch?v=hsuSZr8LNUw",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🏆 A arena está chamando, e ninguém sai sem prêmio! Hoje tem torneio online de Mytragor ao vivo, com narração e comentários do Mestre Arty!"
     },
     {
       "video_id": "AwCFUxZCVYc",
@@ -1299,17 +1415,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Parceiros do canal:"
-    },
-    {
-      "video_id": "lsAP2ljybSo",
-      "title": "Abrindo um Double Pack OP 18 #onepiecetcg",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-11-21T00:10:52+00:00",
-      "video_url": "https://www.youtube.com/watch?v=lsAP2ljybSo",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Analise de deck e gameplay."
     },
     {
       "video_id": "zI5-iWHKoxU",
@@ -1737,17 +1842,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "UIzUCmjkaz4",
-      "title": "​@CyberpunkTCG : Retail Release! Five Day 1 Starter Decks and Build!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-11-17T15:06:42+00:00",
-      "video_url": "https://www.youtube.com/watch?v=UIzUCmjkaz4",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Egman Event's Cyberpunk Deck Builder & Deck Lists:"
-    },
-    {
       "video_id": "taWBxrhIj-0",
       "title": "Who else immediately built it #optcg #onepiece #onepiecetcg #opcg #luffy",
       "channel_name": "WezaldoTCG",
@@ -1929,17 +2023,6 @@
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
-      "video_id": "cags2ctJBDs",
-      "title": "Which Decks Will DOMINATE the OP-18 Meta?! (Tier List)",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-14T16:30:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=cags2ctJBDs",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "gVTiZUKUOUQ",
       "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
       "channel_name": "tcgBR",
@@ -1951,17 +2034,6 @@
       ],
       "matchups_covered": [],
       "summary": "EB05 chegou em nossas mesas e trouxe uma nova líder da Nico Robin! Será que ela vai vingar no meta atual? Mori e Massaro colocam ela á prova contra o rei do formato, Rocks. D. Xebec!"
-    },
-    {
-      "video_id": "F1Y9dfaEQ_0",
-      "title": "🪞 Mirror de Xebec na EB05! One Piece POV",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-14T13:00:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=F1Y9dfaEQ_0",
-      "format": "EB05",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
       "video_id": "N9nrl3ko5Xs",
@@ -1988,50 +2060,6 @@
         "Blue Rocks"
       ],
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
-      "video_id": "aRYp6VfQfsk",
-      "title": "Is Enel A Luck-Based Deck? (Miyagi CS Season 2 - Top 8)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-14T10:00:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=aRYp6VfQfsk",
-      "format": "",
-      "identified_leaders": [
-        "Enel"
-      ],
-      "matchups_covered": [
-        "Yellow Enel"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
-      "video_id": "_ljiSwULhUc",
-      "title": "One Piece TCG: Initial Testing With an OP-18, Technical GP Franky Deck - Don!! Tricks and Tempo",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-13T21:19:04+00:00",
-      "video_url": "https://www.youtube.com/watch?v=_ljiSwULhUc",
-      "format": "OP18",
-      "identified_leaders": [
-        "Franky"
-      ],
-      "matchups_covered": [
-        "PB Gunko",
-        "RU Karoo",
-        "U Sunday",
-        "BY Spandam"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "fxhGE1dWBJk",
-      "title": "What Are People Building In OP18? (5 Days Of Data)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-13T18:00:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=fxhGE1dWBJk",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we take a look at preliminary OP18 data and we take a look at what people are building! Interested in Gunko, Ms All Sunday, Karoo, Franky, Spandam, or Green Luffy? This is the video ..."
     },
     {
       "video_id": "3D4f9b932zY",
