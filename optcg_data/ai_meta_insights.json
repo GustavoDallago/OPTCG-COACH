@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T08:15:03-03:00",
+  "last_updated": "2026-11-30T09:41:19-03:00",
   "total_channels": 15,
-  "total_insights": 191,
+  "total_insights": 189,
   "videos_by_leader": {
     "karoo": [
       {
@@ -78,6 +78,22 @@
     ],
     "luffy": [
       {
+        "title": "One Piece TCG: Reviewing More ST-37 and ST-38 Spoilers AND Another New Monkey D Luffy Leader (EB-06)",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-11-29T21:31:57+00:00",
+        "video_url": "https://www.youtube.com/watch?v=KYfE3VMVhCM",
+        "format": "EB06",
+        "matchups_covered": []
+      },
+      {
+        "title": "Two Unexpected Wins In OP18 #optcg #onepiece #luffy  #onepiecetcg #onepiececardgame",
+        "channel_name": "WezaldoTCG",
+        "published_at": "2026-11-29T18:45:32+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4ETi3UmYWxo",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "This Luffy Deck Runs 40x Blockers... And It's Actually BROKEN!",
         "channel_name": "Hashtag EMB",
         "published_at": "2026-11-26T17:15:06+00:00",
@@ -91,14 +107,6 @@
         "published_at": "2026-11-26T15:00:38+00:00",
         "video_url": "https://www.youtube.com/watch?v=BAuV4JE7KXM",
         "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "This is also my reaction to GY Yamato rotating #onepiecetcg #optcg #onepiece #tcg #luffy",
-        "channel_name": "WezaldoTCG",
-        "published_at": "2026-11-24T21:04:45+00:00",
-        "video_url": "https://www.youtube.com/watch?v=N9l9nACt2W0",
-        "format": "",
         "matchups_covered": []
       },
       {
@@ -217,6 +225,34 @@
         ]
       }
     ],
+    "nami": [
+      {
+        "title": "Heroines Winner Nami in hand! #optcg #nami #eb05",
+        "channel_name": "minhooty",
+        "published_at": "2026-11-07T07:45:31+00:00",
+        "video_url": "https://www.youtube.com/watch?v=83vdFuNIbV4",
+        "format": "EB05",
+        "matchups_covered": []
+      }
+    ],
+    "buggy": [
+      {
+        "title": "OP18 Starts With A Buggy Showdown! (Osaka CS Season 2 - Grand Finals)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-11-29T11:45:30+00:00",
+        "video_url": "https://www.youtube.com/watch?v=AOQ5VNiEoac",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
+        "title": "Boa Double Pack Tin Hits! #op17 #buggy #optcg",
+        "channel_name": "minhooty",
+        "published_at": "2026-10-31T22:43:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=zEEe6tF5cxY",
+        "format": "OP17",
+        "matchups_covered": []
+      }
+    ],
     "robin": [
       {
         "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
@@ -273,18 +309,6 @@
         "matchups_covered": []
       },
       {
-        "title": "GY Nico Robin has MASSIVE Potential EB05 Deck + Gameplay",
-        "channel_name": "AkemiTCG",
-        "published_at": "2026-10-16T22:30:02+00:00",
-        "video_url": "https://www.youtube.com/watch?v=BbKCe2ied5Y",
-        "format": "EB05",
-        "matchups_covered": [
-          "Black Yellow Gecko Moria",
-          "Purple Enel",
-          "Blue Buggy"
-        ]
-      },
-      {
         "title": "4 GY Robin Lists for EB05 | Builds and Testing",
         "channel_name": "real_joshua",
         "published_at": "2026-10-13T18:43:12+00:00",
@@ -307,57 +331,15 @@
         "matchups_covered": []
       }
     ],
-    "nico robin": [
-      {
-        "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-28T13:00:21+00:00",
-        "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "GY Nico Robin has MASSIVE Potential EB05 Deck + Gameplay",
-        "channel_name": "AkemiTCG",
-        "published_at": "2026-10-16T22:30:02+00:00",
-        "video_url": "https://www.youtube.com/watch?v=BbKCe2ied5Y",
-        "format": "EB05",
-        "matchups_covered": [
-          "Black Yellow Gecko Moria",
-          "Purple Enel",
-          "Blue Buggy"
-        ]
-      }
-    ],
-    "nami": [
-      {
-        "title": "Heroines Winner Nami in hand! #optcg #nami #eb05",
-        "channel_name": "minhooty",
-        "published_at": "2026-11-07T07:45:31+00:00",
-        "video_url": "https://www.youtube.com/watch?v=83vdFuNIbV4",
-        "format": "EB05",
-        "matchups_covered": []
-      }
-    ],
-    "buggy": [
-      {
-        "title": "Boa Double Pack Tin Hits! #op17 #buggy #optcg",
-        "channel_name": "minhooty",
-        "published_at": "2026-10-31T22:43:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=zEEe6tF5cxY",
-        "format": "OP17",
-        "matchups_covered": []
-      }
-    ],
     "franky": [
       {
-        "title": "Everyone Was Wrong About Franky! (Osaka CS Season 2 - Top 8)",
+        "title": "Franky May Be The Answer To Buggy! (Osaka CS Season 2 - Top 4)",
         "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-29T10:45:05+00:00",
-        "video_url": "https://www.youtube.com/watch?v=KJBTtmKE0Vw",
+        "published_at": "2026-11-29T11:15:23+00:00",
+        "video_url": "https://www.youtube.com/watch?v=kbJxV_KMinw",
         "format": "",
         "matchups_covered": [
-          "Blue Rocks"
+          "Blue Buggy"
         ]
       },
       {
@@ -411,10 +393,10 @@
     ],
     "saint gunko": [
       {
-        "title": "💭 Entenda tudo sobre o novo deck: Saint Gunko! One Piece Card Game OP18 Deck Profile",
+        "title": "🪽Duelo de Dragões Celestiais: Imu vs Saint Gunko! One Piece OP18",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-26T13:00:13+00:00",
-        "video_url": "https://www.youtube.com/watch?v=A8cbrf7Nqos",
+        "published_at": "2026-11-29T13:00:28+00:00",
+        "video_url": "https://www.youtube.com/watch?v=aDU2GDSvNa0",
         "format": "OP18",
         "matchups_covered": []
       },
@@ -555,16 +537,6 @@
         "matchups_covered": []
       }
     ],
-    "shanks": [
-      {
-        "title": "Green Shanks Deck Profile + How To Play Duel | One Piece TCG Tutorial",
-        "channel_name": "Mabi TCG",
-        "published_at": "2026-08-31T22:45:38+00:00",
-        "video_url": "https://www.youtube.com/watch?v=rtuoQQngzgI",
-        "format": "OP17",
-        "matchups_covered": []
-      }
-    ],
     "zoro": [
       {
         "title": "DE GRAÇA se ela TRAIR o Zoro 😳 #shorts #onepiece",
@@ -575,6 +547,16 @@
         "matchups_covered": []
       }
     ],
+    "nico robin": [
+      {
+        "title": "💥Nico Robin segura o explosivo Karoo? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-28T13:00:21+00:00",
+        "video_url": "https://www.youtube.com/watch?v=JaHgWOcjvzY",
+        "format": "OP18",
+        "matchups_covered": []
+      }
+    ],
     "teach": [
       {
         "title": "⚫ Deck profile Teach campeão na OP18! One Piece Card Game",
@@ -582,16 +564,6 @@
         "published_at": "2026-11-25T13:00:19+00:00",
         "video_url": "https://www.youtube.com/watch?v=AwCFUxZCVYc",
         "format": "OP18",
-        "matchups_covered": []
-      }
-    ],
-    "kaido": [
-      {
-        "title": "🐉O poderoso Kaido consegue superar o Enel? One Piece POV EB05",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-15T13:00:26+00:00",
-        "video_url": "https://www.youtube.com/watch?v=yW-sQ-lqEn4",
-        "format": "EB05",
         "matchups_covered": []
       }
     ],
@@ -607,6 +579,107 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "GstLxGC6aDs",
+      "title": "POV You Play Against Lim One Piece TCG",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-11-29T23:00:08+00:00",
+      "video_url": "https://www.youtube.com/watch?v=GstLxGC6aDs",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "qUDXBui8P0k",
+      "title": "🔴 Copa Café #10 AO VIVO! One Piece Card Game OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-11-29T22:33:30+00:00",
+      "video_url": "https://www.youtube.com/watch?v=qUDXBui8P0k",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Ingressos Copa Café #10"
+    },
+    {
+      "video_id": "KYfE3VMVhCM",
+      "title": "One Piece TCG: Reviewing More ST-37 and ST-38 Spoilers AND Another New Monkey D Luffy Leader (EB-06)",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-11-29T21:31:57+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KYfE3VMVhCM",
+      "format": "EB06",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "4ETi3UmYWxo",
+      "title": "Two Unexpected Wins In OP18 #optcg #onepiece #luffy  #onepiecetcg #onepiececardgame",
+      "channel_name": "WezaldoTCG",
+      "published_at": "2026-11-29T18:45:32+00:00",
+      "video_url": "https://www.youtube.com/watch?v=4ETi3UmYWxo",
+      "format": "OP18",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [],
+      "summary": "My twitter:"
+    },
+    {
+      "video_id": "dfjqyoKldxs",
+      "title": "Are Holy Knights gonna bring Brook back?!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-11-29T15:30:17+00:00",
+      "video_url": "https://www.youtube.com/watch?v=dfjqyoKldxs",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "aDU2GDSvNa0",
+      "title": "🪽Duelo de Dragões Celestiais: Imu vs Saint Gunko! One Piece OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-11-29T13:00:28+00:00",
+      "video_url": "https://www.youtube.com/watch?v=aDU2GDSvNa0",
+      "format": "OP18",
+      "identified_leaders": [
+        "Saint Gunko"
+      ],
+      "matchups_covered": [],
+      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
+    },
+    {
+      "video_id": "AOQ5VNiEoac",
+      "title": "OP18 Starts With A Buggy Showdown! (Osaka CS Season 2 - Grand Finals)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-11-29T11:45:30+00:00",
+      "video_url": "https://www.youtube.com/watch?v=AOQ5VNiEoac",
+      "format": "OP18",
+      "identified_leaders": [
+        "Buggy"
+      ],
+      "matchups_covered": [],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "kbJxV_KMinw",
+      "title": "Franky May Be The Answer To Buggy! (Osaka CS Season 2 - Top 4)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-11-29T11:15:23+00:00",
+      "video_url": "https://www.youtube.com/watch?v=kbJxV_KMinw",
+      "format": "",
+      "identified_leaders": [
+        "Buggy",
+        "Franky"
+      ],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
     {
       "video_id": "KJBTtmKE0Vw",
       "title": "Everyone Was Wrong About Franky! (Osaka CS Season 2 - Top 8)",
@@ -1925,17 +1998,6 @@
       "summary": "In this video, we learn OP18 with Green Luffy!"
     },
     {
-      "video_id": "sLNabXTf1Dk",
-      "title": "🔵 Xebec dominando o field na EB05! One Piece POV",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-16T13:00:25+00:00",
-      "video_url": "https://www.youtube.com/watch?v=sLNabXTf1Dk",
-      "format": "EB05",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
       "video_id": "Luc5q9DsB3o",
       "title": "RRG is a meta POWERHOUSE in Cyberpunk TCG | Deck Profile & Theory",
       "channel_name": "WezaldoTCG",
@@ -1982,47 +2044,6 @@
       "summary": "In this video, we speculate on what they will announce in their November 2026 ban and restricted list announcement and simulate what a meta without RG Luffy would be like"
     },
     {
-      "video_id": "ljjoDXwkiqk",
-      "title": "Jinbe finally got some good support!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-15T15:30:38+00:00",
-      "video_url": "https://www.youtube.com/watch?v=ljjoDXwkiqk",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
-      "video_id": "yW-sQ-lqEn4",
-      "title": "🐉O poderoso Kaido consegue superar o Enel? One Piece POV EB05",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-15T13:00:26+00:00",
-      "video_url": "https://www.youtube.com/watch?v=yW-sQ-lqEn4",
-      "format": "EB05",
-      "identified_leaders": [
-        "Enel",
-        "Kaido"
-      ],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
-      "video_id": "qEd3fp4gYiA",
-      "title": "One Piece TCG: Initial Testing With an OP-18 U Ms All Sunday Deck, Tempo-Midrange with Draw/Discard",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-14T21:45:01+00:00",
-      "video_url": "https://www.youtube.com/watch?v=qEd3fp4gYiA",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "GP Franky",
-        "PB Gunko",
-        "RU Karoo",
-        "BY Spandam"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
       "video_id": "gVTiZUKUOUQ",
       "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
       "channel_name": "tcgBR",
@@ -2034,32 +2055,6 @@
       ],
       "matchups_covered": [],
       "summary": "EB05 chegou em nossas mesas e trouxe uma nova líder da Nico Robin! Será que ela vai vingar no meta atual? Mori e Massaro colocam ela á prova contra o rei do formato, Rocks. D. Xebec!"
-    },
-    {
-      "video_id": "N9nrl3ko5Xs",
-      "title": "Can Rocks Defy A Miracle? (Miyagi CS Season 2 - Grand Finals)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-14T11:00:24+00:00",
-      "video_url": "https://www.youtube.com/watch?v=N9nrl3ko5Xs",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Blue Rocks"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
-      "video_id": "hz0wyLe4toI",
-      "title": "It's A Power Down Battle! (Miyagi CS Season 2 - Top 4)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-14T10:30:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=hz0wyLe4toI",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Blue Rocks"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
       "video_id": "3D4f9b932zY",
@@ -2550,24 +2545,6 @@
       "summary": "The biggest shake up of the set."
     },
     {
-      "video_id": "BbKCe2ied5Y",
-      "title": "GY Nico Robin has MASSIVE Potential EB05 Deck + Gameplay",
-      "channel_name": "AkemiTCG",
-      "published_at": "2026-10-16T22:30:02+00:00",
-      "video_url": "https://www.youtube.com/watch?v=BbKCe2ied5Y",
-      "format": "EB05",
-      "identified_leaders": [
-        "Robin",
-        "Nico Robin"
-      ],
-      "matchups_covered": [
-        "Black Yellow Gecko Moria",
-        "Purple Enel",
-        "Blue Buggy"
-      ],
-      "summary": "#optcg #onepiecetcg"
-    },
-    {
       "video_id": "OWKslHYJwPE",
       "title": "Can TCG players PROFIT off TCG vendors?",
       "channel_name": "real_joshua",
@@ -2686,17 +2663,6 @@
       "identified_leaders": [
         "Moria"
       ],
-      "matchups_covered": [],
-      "summary": "My twitter:"
-    },
-    {
-      "video_id": "Gj-tI4vn2bM",
-      "title": "This Combo Is Kinda Nutty?  #onepiecetcg #tcg #onepiececardgame #cards #optcg",
-      "channel_name": "WezaldoTCG",
-      "published_at": "2026-10-09T15:02:40+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Gj-tI4vn2bM",
-      "format": "",
-      "identified_leaders": [],
       "matchups_covered": [],
       "summary": "My twitter:"
     },
@@ -2919,32 +2885,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Analise de deck e gameplay."
-    },
-    {
-      "video_id": "rtuoQQngzgI",
-      "title": "Green Shanks Deck Profile + How To Play Duel | One Piece TCG Tutorial",
-      "channel_name": "Mabi TCG",
-      "published_at": "2026-08-31T22:45:38+00:00",
-      "video_url": "https://www.youtube.com/watch?v=rtuoQQngzgI",
-      "format": "OP17",
-      "identified_leaders": [
-        "Shanks"
-      ],
-      "matchups_covered": [],
-      "summary": "Today's One Piece TCG deck profile: OP17 Shanks , Green Shanks, G Shanks, OP17 Green Shanks. This leader originally released in OP17 and was created with OP17 in mind. The new OP17 leaders we're co..."
-    },
-    {
-      "video_id": "-emdt5eOjJo",
-      "title": "Green Shanks Deck Profile + How To Play Duel | One Piece TCG Tutorial",
-      "channel_name": "Mabi TCG",
-      "published_at": "2026-08-31T22:30:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=-emdt5eOjJo",
-      "format": "OP17",
-      "identified_leaders": [
-        "Shanks"
-      ],
-      "matchups_covered": [],
-      "summary": "Today's One Piece TCG deck profile: OP17 Shanks , Green Shanks, G Shanks, OP17 Green Shanks. This leader originally released in OP17 and was created with OP17 in mind. The new OP17 leaders we're co..."
     }
   ]
 }
