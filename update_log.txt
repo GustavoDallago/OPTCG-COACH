@@ -1,25 +1,3 @@
-[2026-09-27 05:42:34] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_banlist.py
-[2026-09-27 05:42:35] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_banlist.py
-[2026-09-27 05:42:35] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_limitless.py --set OP17 --min-players 8
-[2026-09-27 05:43:36] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_limitless.py --set OP17 --min-players 8
-[2026-09-27 05:43:36] Recalculating decks_tracked for all meta JSON files...
-[2026-09-27 05:43:36] Updated decks_tracked in 13 files.
-[2026-09-27 05:43:36] Generating optcg_data/manifest.json...
-[2026-09-27 05:43:36] manifest.json generated: 13 sets available.
-[2026-09-27 05:43:36] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python fetch_video_insights.py
-[2026-09-27 05:43:47] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python fetch_video_insights.py
-[2026-09-27 05:43:47] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python -m unittest test_deck_analyzer.py
-[2026-09-27 05:43:47] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python -m unittest test_deck_analyzer.py
-[2026-09-27 05:43:47] ==========================================
-[2026-09-27 05:43:47] SUCCESS: All update tasks completed flawlessly!
-[2026-09-27 05:43:47] ==========================================
-[2026-09-28 06:06:41] ==========================================
-[2026-09-28 06:06:41] Starting Full Automatic Update Pipeline...
-[2026-09-28 06:06:41] ==========================================
-[2026-09-28 06:06:41] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python fetch_optcg_data.py
-[2026-09-28 06:06:50] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python fetch_optcg_data.py
-[2026-09-28 06:06:50] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_banlist.py
-[2026-09-28 06:06:51] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_banlist.py
 [2026-09-28 06:06:51] Executing: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_limitless.py --set OP17 --min-players 8
 [2026-09-28 06:07:23] SUCCESS: /opt/hostedtoolcache/Python/3.11.16/x64/bin/python scrape_limitless.py --set OP17 --min-players 8
 [2026-09-28 06:07:23] Recalculating decks_tracked for all meta JSON files...
@@ -1020,3 +998,25 @@
 [2026-12-02 22:19:42] ==========================================
 [2026-12-02 22:19:42] SUCCESS: All update tasks completed flawlessly!
 [2026-12-02 22:19:42] ==========================================
+[2026-12-04 00:43:05] ==========================================
+[2026-12-04 00:43:05] Starting Full Automatic Update Pipeline...
+[2026-12-04 00:43:05] ==========================================
+[2026-12-04 00:43:05] Executing: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python fetch_optcg_data.py
+[2026-12-04 00:44:28] SUCCESS: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python fetch_optcg_data.py
+[2026-12-04 00:44:28] Executing: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python scrape_banlist.py
+[2026-12-04 00:44:29] SUCCESS: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python scrape_banlist.py
+[2026-12-04 00:44:29] Season Plan: Active Season = OP18 (15d), Past to Consolidate = []
+[2026-12-04 00:44:29] --> Atualizando meta da temporada ativa (OP18) com janela de 15 dias...
+[2026-12-04 00:44:29] Executing: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python scrape_limitless.py --set OP18 --days 15 --min-players 8
+[2026-12-04 00:45:03] SUCCESS: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python scrape_limitless.py --set OP18 --days 15 --min-players 8
+[2026-12-04 00:45:03] Recalculating decks_tracked and checking consolidation status for all meta JSON files...
+[2026-12-04 00:45:03] Updated metadata / decks_tracked in 0 files.
+[2026-12-04 00:45:03] Generating optcg_data/manifest.json...
+[2026-12-04 00:45:03] manifest.json generated: 13 sets available (Active Season: OP18).
+[2026-12-04 00:45:03] Executing: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python fetch_video_insights.py
+[2026-12-04 00:45:13] SUCCESS: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python fetch_video_insights.py
+[2026-12-04 00:45:13] Executing: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m unittest test_deck_analyzer.py
+[2026-12-04 00:45:13] SUCCESS: /opt/hostedtoolcache/Python/3.11.18/x64/bin/python -m unittest test_deck_analyzer.py
+[2026-12-04 00:45:13] ==========================================
+[2026-12-04 00:45:13] SUCCESS: All update tasks completed flawlessly!
+[2026-12-04 00:45:13] ==========================================
