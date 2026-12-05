@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T00:45:03-03:00",
+  "last_updated": "2026-12-05T08:23:06-03:00",
   "total_channels": 15,
-  "total_insights": 189,
+  "total_insights": 191,
   "videos_by_leader": {
     "karoo": [
       {
@@ -32,17 +32,17 @@
           "Charlotte Linlin",
           "Brook"
         ]
-      },
-      {
-        "title": "Did They Even Finish Designing Karoo?",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-20T18:00:07+00:00",
-        "video_url": "https://www.youtube.com/watch?v=ic8cJxzXusU",
-        "format": "OP18",
-        "matchups_covered": []
       }
     ],
     "bonney": [
+      {
+        "title": "I won my OP18 Store Treasure Cup with OP07 Green Bonney; here's what I think",
+        "channel_name": "minhooty",
+        "published_at": "2026-12-05T06:48:27+00:00",
+        "video_url": "https://www.youtube.com/watch?v=GVBxiA0C_4M",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "Meus pensamentos sobre a Banlist da Bonney - PT-BR",
         "channel_name": "Onepiececardgamebr",
@@ -61,6 +61,24 @@
       }
     ],
     "luffy": [
+      {
+        "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 16)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-05T00:00:01+00:00",
+        "video_url": "https://www.youtube.com/watch?v=jRE8rzwuoNY",
+        "format": "",
+        "matchups_covered": [
+          "Red Purple Luffy"
+        ]
+      },
+      {
+        "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
+        "channel_name": "tcgBR",
+        "published_at": "2026-12-04T20:45:25+00:00",
+        "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "👁️ Imu consegue segurar o novo 🟢 Luffy? One Piece OP18",
         "channel_name": "Café Com One Piece",
@@ -100,18 +118,6 @@
         "video_url": "https://www.youtube.com/watch?v=4ETi3UmYWxo",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "[OP18] Green Luffy Deck Guide + Gameplay",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-24T18:00:22+00:00",
-        "video_url": "https://www.youtube.com/watch?v=3mskvl1-bvY",
-        "format": "OP18",
-        "matchups_covered": [
-          "P Enel",
-          "U Rocks",
-          "Y Enel"
-        ]
       },
       {
         "title": "Rocks enfrenta Luffy Miracle no regional de Sidney!! - PT-BR",
@@ -221,6 +227,14 @@
     ],
     "buggy": [
       {
+        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-04T13:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "OP18 Starts With A Buggy Showdown! (Osaka CS Season 2 - Grand Finals)",
         "channel_name": "Car D. Kaizoku",
         "published_at": "2026-11-29T11:45:30+00:00",
@@ -235,76 +249,6 @@
         "video_url": "https://www.youtube.com/watch?v=zEEe6tF5cxY",
         "format": "OP17",
         "matchups_covered": []
-      }
-    ],
-    "robin": [
-      {
-        "title": "🪞 Mirror match entre 🟢🟡Nico Robin! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-30T13:00:16+00:00",
-        "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "(OP18) Let's Take Robin Onto Ranked!",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-26T18:00:16+00:00",
-        "video_url": "https://www.youtube.com/watch?v=S6RCDUfVW3s",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "One Piece TCG: Revisiting PY Robin in the OP18 Format - Things May Have Changed, but Banish Has Not",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-25T22:41:27+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Q3nfdo0q8z0",
-        "format": "OP18",
-        "matchups_covered": [
-          "BY Spandam",
-          "PB Gunko",
-          "GY Robin",
-          "GP Franky",
-          "U Buggy"
-        ]
-      },
-      {
-        "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
-        "channel_name": "tcgBR",
-        "published_at": "2026-11-14T15:00:24+00:00",
-        "video_url": "https://www.youtube.com/watch?v=gVTiZUKUOUQ",
-        "format": "EB05",
-        "matchups_covered": []
-      },
-      {
-        "title": "EB05 Robin SP! Do you like the art? I like the card design art is eh to me #eb05 #optcg #robin",
-        "channel_name": "minhooty",
-        "published_at": "2026-10-29T15:46:23+00:00",
-        "video_url": "https://www.youtube.com/watch?v=DN4eezVqYXI",
-        "format": "EB05",
-        "matchups_covered": []
-      },
-      {
-        "title": "This Robin List Has No Weaknesses!",
-        "channel_name": "WezaldoTCG",
-        "published_at": "2026-10-21T15:00:20+00:00",
-        "video_url": "https://www.youtube.com/watch?v=NTyNg4QWrNw",
-        "format": "",
-        "matchups_covered": []
-      },
-      {
-        "title": "4 GY Robin Lists for EB05 | Builds and Testing",
-        "channel_name": "real_joshua",
-        "published_at": "2026-10-13T18:43:12+00:00",
-        "video_url": "https://www.youtube.com/watch?v=TmWVsZXhevA",
-        "format": "EB05",
-        "matchups_covered": [
-          "RP Uta",
-          "U Buggy",
-          "B Croc",
-          "B Yamato",
-          "U Ms All Sunday"
-        ]
       }
     ],
     "franky": [
@@ -368,20 +312,82 @@
     ],
     "spandam": [
       {
+        "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
+        "channel_name": "tcgBR",
+        "published_at": "2026-12-04T20:45:25+00:00",
+        "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "DECK SPANDAM OP-18: Decklist, Como Jogar e Gameplay | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
         "published_at": "2026-11-27T15:00:02+00:00",
         "video_url": "https://www.youtube.com/watch?v=yhMYnTRiDgM",
         "format": "OP18",
         "matchups_covered": []
-      },
+      }
+    ],
+    "robin": [
       {
-        "title": "OP-18 Spandam is BETTER without Buster Call?!",
-        "channel_name": "Hashtag EMB",
-        "published_at": "2026-11-21T15:35:35+00:00",
-        "video_url": "https://www.youtube.com/watch?v=2P0lzQd96lY",
+        "title": "🪞 Mirror match entre 🟢🟡Nico Robin! One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-11-30T13:00:16+00:00",
+        "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
         "format": "OP18",
         "matchups_covered": []
+      },
+      {
+        "title": "(OP18) Let's Take Robin Onto Ranked!",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-11-26T18:00:16+00:00",
+        "video_url": "https://www.youtube.com/watch?v=S6RCDUfVW3s",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
+        "title": "One Piece TCG: Revisiting PY Robin in the OP18 Format - Things May Have Changed, but Banish Has Not",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-11-25T22:41:27+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Q3nfdo0q8z0",
+        "format": "OP18",
+        "matchups_covered": [
+          "BY Spandam",
+          "PB Gunko",
+          "GY Robin",
+          "GP Franky",
+          "U Buggy"
+        ]
+      },
+      {
+        "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
+        "channel_name": "tcgBR",
+        "published_at": "2026-11-14T15:00:24+00:00",
+        "video_url": "https://www.youtube.com/watch?v=gVTiZUKUOUQ",
+        "format": "EB05",
+        "matchups_covered": []
+      },
+      {
+        "title": "This Robin List Has No Weaknesses!",
+        "channel_name": "WezaldoTCG",
+        "published_at": "2026-10-21T15:00:20+00:00",
+        "video_url": "https://www.youtube.com/watch?v=NTyNg4QWrNw",
+        "format": "",
+        "matchups_covered": []
+      },
+      {
+        "title": "4 GY Robin Lists for EB05 | Builds and Testing",
+        "channel_name": "real_joshua",
+        "published_at": "2026-10-13T18:43:12+00:00",
+        "video_url": "https://www.youtube.com/watch?v=TmWVsZXhevA",
+        "format": "EB05",
+        "matchups_covered": [
+          "RP Uta",
+          "U Buggy",
+          "B Croc",
+          "B Yamato",
+          "U Ms All Sunday"
+        ]
       }
     ],
     "ms. all sunday": [
@@ -392,17 +398,6 @@
         "video_url": "https://www.youtube.com/watch?v=mtudDC7M_R0",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "MS. ALL SUNDAY OP-18: Lista Completa de Baroque Works Azul | One Piece TCG",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-11-24T15:15:34+00:00",
-        "video_url": "https://www.youtube.com/watch?v=CHBAFeFe_DQ",
-        "format": "OP18",
-        "matchups_covered": [
-          "Spandam",
-          "Luffy Roxo"
-        ]
       }
     ],
     "sabo": [
@@ -482,29 +477,19 @@
         "matchups_covered": []
       }
     ],
-    "moria": [
-      {
-        "title": "This New Gecko Moria Combo Is Crazy",
-        "channel_name": "WezaldoTCG",
-        "published_at": "2026-10-09T15:10:43+00:00",
-        "video_url": "https://www.youtube.com/watch?v=1ZVuXBp9-Mo",
-        "format": "",
-        "matchups_covered": []
-      }
-    ],
     "teach": [
       {
-        "title": "One Piece TCG: Revisiting BY Teach in the OP18 Format - No New Support, but Still has Potential",
+        "title": "One Piece TCG: Revisiting OP-09 Marshall D Teach in the OP-18 Format, Testing the New Support",
         "channel_name": "The Vv Theory",
-        "published_at": "2026-12-02T21:30:02+00:00",
-        "video_url": "https://www.youtube.com/watch?v=OAbzy_SUQIs",
-        "format": "OP18",
+        "published_at": "2026-12-04T21:20:11+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Kz713kuFrSc",
+        "format": "OP09",
         "matchups_covered": [
-          "PB Gunko",
-          "U Buggy",
-          "GP Franky",
-          "BY Spandam",
-          "U Sunday"
+          "PB Gunko 1",
+          "PB Gunko 2",
+          "GP Franky 1",
+          "GP Franky 2",
+          "U Buggy"
         ]
       },
       {
@@ -520,8 +505,8 @@
       {
         "title": "One Piece Card Game: OP18 Format Red Trafalgar Law Ranked Games!",
         "channel_name": "TheEgman",
-        "published_at": "2026-12-03T23:53:25+00:00",
-        "video_url": "https://www.youtube.com/watch?v=5uOoMRPd-94",
+        "published_at": "2026-12-04T11:20:49+00:00",
+        "video_url": "https://www.youtube.com/watch?v=w1PPz92Zw8M",
         "format": "OP18",
         "matchups_covered": []
       }
@@ -569,6 +554,229 @@
   },
   "latest_videos": [
     {
+      "video_id": "GVBxiA0C_4M",
+      "title": "I won my OP18 Store Treasure Cup with OP07 Green Bonney; here's what I think",
+      "channel_name": "minhooty",
+      "published_at": "2026-12-05T06:48:27+00:00",
+      "video_url": "https://www.youtube.com/watch?v=GVBxiA0C_4M",
+      "format": "OP18",
+      "identified_leaders": [
+        "Bonney"
+      ],
+      "matchups_covered": [],
+      "summary": "Feel free to ask any questions in the comments!"
+    },
+    {
+      "video_id": "5uOoMRPd-94",
+      "title": "Daily Digimon Alysion: Zephagamon Blockers Testing and Ranked Games!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-05T04:17:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=5uOoMRPd-94",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "I'm Playing using LDPlayer: https://www.ldplayer.net/?n=91205"
+    },
+    {
+      "video_id": "Xk-ph2QwjEA",
+      "title": "When your best plays are bad plays #digimonalysion #digimoncardgame #digimon",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-05T01:09:23+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Xk-ph2QwjEA",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Full Zephagamon Livestream: https://youtube.com/live/5uOoMRPd-94"
+    },
+    {
+      "video_id": "jRE8rzwuoNY",
+      "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 16)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-05T00:00:01+00:00",
+      "video_url": "https://www.youtube.com/watch?v=jRE8rzwuoNY",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [
+        "Red Purple Luffy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "Ieg2drhy4eg",
+      "title": "Ranking Every Legend In Rainbow Decks | Cyberpunk TCG Tier List",
+      "channel_name": "WezaldoTCG",
+      "published_at": "2026-12-04T21:50:52+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Ieg2drhy4eg",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "My twitter:"
+    },
+    {
+      "video_id": "Jmi1LPTTIm0",
+      "title": "¿Where has Minhooty been? + Gift of the Rift Unboxing",
+      "channel_name": "minhooty",
+      "published_at": "2026-12-04T21:42:10+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Jmi1LPTTIm0",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "need money"
+    },
+    {
+      "video_id": "Kz713kuFrSc",
+      "title": "One Piece TCG: Revisiting OP-09 Marshall D Teach in the OP-18 Format, Testing the New Support",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-04T21:20:11+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Kz713kuFrSc",
+      "format": "OP09",
+      "identified_leaders": [
+        "Teach"
+      ],
+      "matchups_covered": [
+        "PB Gunko 1",
+        "PB Gunko 2",
+        "GP Franky 1",
+        "GP Franky 2",
+        "U Buggy"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "e8zd09HDRe4",
+      "title": "Analisando o meta de OP18!! - PT-BR",
+      "channel_name": "Onepiececardgamebr",
+      "published_at": "2026-12-04T21:00:25+00:00",
+      "video_url": "https://www.youtube.com/watch?v=e8zd09HDRe4",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Trazendo um vídeo onde analisamos os 10 melhores decks do meta de op18 e temos um meta azul se moldando, com os 2 reis do meta sendo Buggy e Xebec!!"
+    },
+    {
+      "video_id": "fZbNxzeJtEE",
+      "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
+      "channel_name": "tcgBR",
+      "published_at": "2026-12-04T20:45:25+00:00",
+      "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
+      "format": "OP18",
+      "identified_leaders": [
+        "Luffy",
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "OP18 mal chegou em nossas mesas, e já colocamos todos os decks para testes. Acompanhe a série de OP18 em nosso canal e não fique perdido com qual deck jogar no novo formato!"
+    },
+    {
+      "video_id": "Zb0RxL4lA1c",
+      "title": "I might be too tired for card games #onepiecetcg #onepiececardgame #cardgame",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-04T19:00:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Zb0RxL4lA1c",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Full Episode Here: https://youtu.be/k9oRUue9wF0"
+    },
+    {
+      "video_id": "k9oRUue9wF0",
+      "title": "Wednesday Night One Piece: OP18 Edition with Luke from @JoyBoysTCG",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-04T19:00:06+00:00",
+      "video_url": "https://www.youtube.com/watch?v=k9oRUue9wF0",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Make sure to check out @JoyBoysTCG"
+    },
+    {
+      "video_id": "npyiC2N36GA",
+      "title": "Which Red Luffy Will Win? (Beijing 4th Anniv - Top 16)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-04T18:00:38+00:00",
+      "video_url": "https://www.youtube.com/watch?v=npyiC2N36GA",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [
+        "Red Green Luffy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "ld-E2dzLJqM",
+      "title": "ST-30 Gets a HUGE BUFF in OP-18!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-04T17:45:25+00:00",
+      "video_url": "https://www.youtube.com/watch?v=ld-E2dzLJqM",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "2S5Im6XQlWE",
+      "title": "One Piece Card Game: OP18 Format! Week 2 Stats and Deck Lists!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-04T17:00:21+00:00",
+      "video_url": "https://www.youtube.com/watch?v=2S5Im6XQlWE",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://deckbuilder.egmanevents.com/optcg/tournaments?format=OP18&tab=ranked"
+    },
+    {
+      "video_id": "jvuGco-DXRU",
+      "title": "ST-37 E ST-38 REVELADOS! Todas as Cartas de Alabasta e Baroque Works | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-04T13:45:26+00:00",
+      "video_url": "https://www.youtube.com/watch?v=jvuGco-DXRU",
+      "format": "OP14",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "A Bandai revelou todas as cartas dos novos Starter Decks de Alabasta! Um deles foi feito para iniciantes, o outro promete ser bem competitivo... e eu já tenho minha escolha."
+    },
+    {
+      "video_id": "4T-bHuUPc5I",
+      "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-04T13:00:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
+      "format": "OP18",
+      "identified_leaders": [
+        "Buggy"
+      ],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+    },
+    {
+      "video_id": "w1PPz92Zw8M",
+      "title": "One Piece Card Game: OP18 Format Red Trafalgar Law Ranked Games!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-04T11:20:49+00:00",
+      "video_url": "https://www.youtube.com/watch?v=w1PPz92Zw8M",
+      "format": "OP18",
+      "identified_leaders": [
+        "Law"
+      ],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "BEtKn0N8ZjQ",
+      "title": "Daily Digimon Alysion: Shine & WarGreymon Testing and Ranked Climb stream!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-04T04:58:01+00:00",
+      "video_url": "https://www.youtube.com/watch?v=BEtKn0N8ZjQ",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
       "video_id": "Yd8leJR-bnE",
       "title": "Make sure to turn OFF the auto options. #digimonalysion #digimoncardgame #digimon",
       "channel_name": "TheEgman",
@@ -578,19 +786,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Full Shine & WarGreymon Livestream: https://youtube.com/live/BEtKn0N8ZjQ"
-    },
-    {
-      "video_id": "5uOoMRPd-94",
-      "title": "One Piece Card Game: OP18 Format Red Trafalgar Law Ranked Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-03T23:53:25+00:00",
-      "video_url": "https://www.youtube.com/watch?v=5uOoMRPd-94",
-      "format": "OP18",
-      "identified_leaders": [
-        "Law"
-      ],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
     },
     {
       "video_id": "hK4xMxj5SKM",
@@ -642,19 +837,6 @@
       "summary": "This video is sponsored by Azuki TCG. #AzukiPartner @Azuki_TCG"
     },
     {
-      "video_id": "w1PPz92Zw8M",
-      "title": "One Piece Card Game: OP18 Format Red Trafalgar Law Ranked Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-03T17:01:20+00:00",
-      "video_url": "https://www.youtube.com/watch?v=w1PPz92Zw8M",
-      "format": "OP18",
-      "identified_leaders": [
-        "Law"
-      ],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
-    },
-    {
       "video_id": "NOregvFUWRQ",
       "title": "The Meta is Shifting FAST! (OP-18 Tier List)",
       "channel_name": "Hashtag EMB",
@@ -695,17 +877,6 @@
       "channel_name": "TheEgman",
       "published_at": "2026-12-03T12:32:16+00:00",
       "video_url": "https://www.youtube.com/watch?v=i7MHVSkv2SA",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
-    },
-    {
-      "video_id": "BEtKn0N8ZjQ",
-      "title": "Daily Digimon Alysion: Shine & WarGreymon Testing and Ranked Climb stream!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-03T07:38:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=BEtKn0N8ZjQ",
       "format": "",
       "identified_leaders": [],
       "matchups_covered": [],
@@ -864,28 +1035,6 @@
       "summary": "Deck Lists: https://egmanevents.com"
     },
     {
-      "video_id": "w4mncWFM9FQ",
-      "title": "Digimon Alysion: BanchoLeomon Testing And Ranked Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-02T02:58:02+00:00",
-      "video_url": "https://www.youtube.com/watch?v=w4mncWFM9FQ",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
-    },
-    {
-      "video_id": "YAg-REUiYpg",
-      "title": "BanchoLeomon is a little TOO good at getting deleted . #digimonalysion #digimoncardgame #digimon",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-02T02:00:33+00:00",
-      "video_url": "https://www.youtube.com/watch?v=YAg-REUiYpg",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Full BanchoLeomon Testing Livestream: https://youtube.com/live/px25V5zOkfU"
-    },
-    {
       "video_id": "tejzYjZxBNc",
       "title": "This Franky List WON the First OP-18 Regional!",
       "channel_name": "Hashtag EMB",
@@ -908,17 +1057,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "LXZ1RCpwh2g",
-      "title": "Digimon Alysion: Shiny and Alt Art Upgrade Guide!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-01T21:00:17+00:00",
-      "video_url": "https://www.youtube.com/watch?v=LXZ1RCpwh2g",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Builder: https://deckbuilder.egmanevents.com/alysion/cards"
     },
     {
       "video_id": "UBIs-bPUW30",
@@ -956,17 +1094,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "In this video, we go over the price point for 30 decks for the OP18 meta! Whether you have $300 to spend or under $100, we'll find a deck for you!"
-    },
-    {
-      "video_id": "fbaheEvvf4Q",
-      "title": "CyberpunkTCG: Chicago Regional Open Test Stream w/ @JoyBoysTCG",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-01T16:53:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=fbaheEvvf4Q",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
     },
     {
       "video_id": "wTJhrqPgsrI",
@@ -1605,22 +1732,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "CHBAFeFe_DQ",
-      "title": "MS. ALL SUNDAY OP-18: Lista Completa de Baroque Works Azul | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-11-24T15:15:34+00:00",
-      "video_url": "https://www.youtube.com/watch?v=CHBAFeFe_DQ",
-      "format": "OP18",
-      "identified_leaders": [
-        "Ms. All Sunday"
-      ],
-      "matchups_covered": [
-        "Spandam",
-        "Luffy Roxo"
-      ],
-      "summary": "A Nico Robin ganhou sua líder Mono Azul na OP-18 com a Miss All Sunday — focada em Baroque Works, compra de cartas e descarte na mão do oponente! Confira a decklist completa, a curva ideal e duas g..."
-    },
-    {
       "video_id": "MGLFHCayQFo",
       "title": "📦 Abrimos 6 Tin Pack! Estouramos? One Piece Card Game",
       "channel_name": "Café Com One Piece",
@@ -1780,30 +1891,6 @@
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
-      "video_id": "3sALp_hN2pM",
-      "title": "OOPS ALL GUNKO",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-21T18:00:37+00:00",
-      "video_url": "https://www.youtube.com/watch?v=3sALp_hN2pM",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we open 4 OP18 Booster Boxes! This set is trying to tell me something"
-    },
-    {
-      "video_id": "2P0lzQd96lY",
-      "title": "OP-18 Spandam is BETTER without Buster Call?!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-21T15:35:35+00:00",
-      "video_url": "https://www.youtube.com/watch?v=2P0lzQd96lY",
-      "format": "OP18",
-      "identified_leaders": [
-        "Spandam"
-      ],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "zSqEauiA38Q",
       "title": "THE DOMINANCE OF GOD TÁ INSANA! | Unboxing OP18 | One Piece TCG",
       "channel_name": "tcgBR",
@@ -1859,19 +1946,6 @@
       "summary": "Analise de deck e gameplay."
     },
     {
-      "video_id": "ic8cJxzXusU",
-      "title": "Did They Even Finish Designing Karoo?",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-20T18:00:07+00:00",
-      "video_url": "https://www.youtube.com/watch?v=ic8cJxzXusU",
-      "format": "OP18",
-      "identified_leaders": [
-        "Karoo"
-      ],
-      "matchups_covered": [],
-      "summary": "In this video, we learn OP18 with Red Blue Karoo!"
-    },
-    {
       "video_id": "8iMB_uKIUKc",
       "title": "Como foi meu TOP16 com Xebec! - PT-BR",
       "channel_name": "Onepiececardgamebr",
@@ -1892,17 +1966,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Is this an EGB terror or a balanced version of OP13 RG Luffy?"
-    },
-    {
-      "video_id": "7h60uAjnVUw",
-      "title": "📦 Abertura da OP18! A coleção está maravilhosa! ✨ One Piece Card Game",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-20T13:00:26+00:00",
-      "video_url": "https://www.youtube.com/watch?v=7h60uAjnVUw",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🏪 Loja Parceira - Cupom CAFECOMOPC para ganhar 5% de desconto"
     },
     {
       "video_id": "bjIymLUPqBY",
@@ -1936,17 +1999,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "This time on DRAGON BALL SUPER CARD GAME MASTERS NEXT, Matthew Masaru Barron and Ran Kitazawa are joined by the newest host: Shu Uchida!"
-    },
-    {
-      "video_id": "MwNsQPDyvVY",
-      "title": "One Piece TCG: Truck Talk Thursday - Discussing Alvida, OP18 Deck Building Concerns, and Yellow",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-19T22:23:18+00:00",
-      "video_url": "https://www.youtube.com/watch?v=MwNsQPDyvVY",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "d5--Sl4w3wI",
@@ -2353,19 +2405,6 @@
       "summary": "#onepiecetcg #optcg"
     },
     {
-      "video_id": "DN4eezVqYXI",
-      "title": "EB05 Robin SP! Do you like the art? I like the card design art is eh to me #eb05 #optcg #robin",
-      "channel_name": "minhooty",
-      "published_at": "2026-10-29T15:46:23+00:00",
-      "video_url": "https://www.youtube.com/watch?v=DN4eezVqYXI",
-      "format": "EB05",
-      "identified_leaders": [
-        "Robin"
-      ],
-      "matchups_covered": [],
-      "summary": "Analise de deck e gameplay."
-    },
-    {
       "video_id": "5yLohFgVMZk",
       "title": "Is RG Luffy A Miracle or Mirage?",
       "channel_name": "WezaldoTCG",
@@ -2688,19 +2727,6 @@
       "summary": "Analise de deck e gameplay."
     },
     {
-      "video_id": "1ZVuXBp9-Mo",
-      "title": "This New Gecko Moria Combo Is Crazy",
-      "channel_name": "WezaldoTCG",
-      "published_at": "2026-10-09T15:10:43+00:00",
-      "video_url": "https://www.youtube.com/watch?v=1ZVuXBp9-Mo",
-      "format": "",
-      "identified_leaders": [
-        "Moria"
-      ],
-      "matchups_covered": [],
-      "summary": "My twitter:"
-    },
-    {
       "video_id": "Rt41cNSPQe4",
       "title": "The Flame Flame Coliseum Review | The All Blue Podcast Ep20",
       "channel_name": "iKailaKai",
@@ -2838,17 +2864,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "ONE PIECE CARD GAME Extra Booster: -ONE PIECE Heroines Edition vol. 2- [EB-05]"
-    },
-    {
-      "video_id": "BoXGq6uZz-M",
-      "title": "DA PRA JOGAR OP17 DE XEBEC! RANKED PT-BR",
-      "channel_name": "Onepiececardgamebr",
-      "published_at": "2026-09-24T01:08:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=BoXGq6uZz-M",
-      "format": "OP17",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Live curtindo a Ranked de OP17 com Xebec, muita música gameplay e conversa sobre o meta atual, aprendendo juntos!"
     },
     {
       "video_id": "GIjVngxUhoM",
