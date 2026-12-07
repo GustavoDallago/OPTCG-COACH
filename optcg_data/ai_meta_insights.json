@@ -1,8 +1,69 @@
 {
-  "last_updated": "2026-12-06T08:10:54-03:00",
+  "last_updated": "2026-12-07T09:24:36-03:00",
   "total_channels": 15,
   "total_insights": 191,
   "videos_by_leader": {
+    "spandam": [
+      {
+        "title": "DONT THINK GET WINS SPANDAM OP18 Deck + Gameplay",
+        "channel_name": "AkemiTCG",
+        "published_at": "2026-12-07T00:00:05+00:00",
+        "video_url": "https://www.youtube.com/watch?v=sjYN4aZh1Kg",
+        "format": "OP18",
+        "matchups_covered": [
+          "PY Rosinante",
+          "Imu",
+          "Buggy",
+          "B Teach"
+        ]
+      },
+      {
+        "title": "One Piece TCG: Building on a Budget - BY Spandam, an Attrition Style Deck with Life Gain and Removal",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-06T21:51:12+00:00",
+        "video_url": "https://www.youtube.com/watch?v=jsK7m_QfBl4",
+        "format": "OP18",
+        "matchups_covered": [
+          "GY Robin",
+          "PB Gunko",
+          "GP Franky"
+        ]
+      },
+      {
+        "title": "SPANDAM IS THE ANSWER (Tokyo #2 CS Top 8)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-06T12:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=ZtyGk9VeQHQ",
+        "format": "",
+        "matchups_covered": [
+          "Red Green Luffy"
+        ]
+      },
+      {
+        "title": "⚫ Imu voltou? Contra o novo Spandam! One Piece Card Game OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-05T13:00:32+00:00",
+        "video_url": "https://www.youtube.com/watch?v=oG6Vq-UFcXE",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
+        "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
+        "channel_name": "tcgBR",
+        "published_at": "2026-12-04T20:45:25+00:00",
+        "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
+        "title": "DECK SPANDAM OP-18: Decklist, Como Jogar e Gameplay | One Piece TCG",
+        "channel_name": "Mestre Arty TCG",
+        "published_at": "2026-11-27T15:00:02+00:00",
+        "video_url": "https://www.youtube.com/watch?v=yhMYnTRiDgM",
+        "format": "OP18",
+        "matchups_covered": []
+      }
+    ],
     "karoo": [
       {
         "title": "DECK KAROO OP-18: Decklist, Como Jogar e Gameplay | One Piece TCG",
@@ -62,7 +123,7 @@
     ],
     "luffy": [
       {
-        "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 16)",
+        "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 8)",
         "channel_name": "Car D. Kaizoku",
         "published_at": "2026-12-05T00:00:01+00:00",
         "video_url": "https://www.youtube.com/watch?v=jRE8rzwuoNY",
@@ -310,29 +371,50 @@
         "matchups_covered": []
       }
     ],
-    "spandam": [
+    "ms. all sunday": [
       {
-        "title": "⚫ Imu voltou? Contra o novo Spandam! One Piece Card Game OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-05T13:00:32+00:00",
-        "video_url": "https://www.youtube.com/watch?v=oG6Vq-UFcXE",
+        "title": "Learn to Play Ms. All Sunday! | OP18 Miss All Sunday Guide ft. @vamptcg",
+        "channel_name": "real_joshua",
+        "published_at": "2026-11-28T00:00:53+00:00",
+        "video_url": "https://www.youtube.com/watch?v=mtudDC7M_R0",
         "format": "OP18",
         "matchups_covered": []
+      }
+    ],
+    "sabo": [
+      {
+        "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
+        "channel_name": "real_joshua",
+        "published_at": "2026-11-25T20:15:44+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4C2ClOftTQE",
+        "format": "",
+        "matchups_covered": [
+          "UP Luffy",
+          "RP Luffy",
+          "R Law",
+          "BP Gunko"
+        ]
       },
       {
-        "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
-        "channel_name": "tcgBR",
-        "published_at": "2026-12-04T20:45:25+00:00",
-        "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
+        "title": "One Piece TCG: A Hyper Aggressive Version of RY Sabo Might be the Way to Go for the OP18 Meta",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-11-22T22:27:28+00:00",
+        "video_url": "https://www.youtube.com/watch?v=wC52gxXS1Yk",
         "format": "OP18",
-        "matchups_covered": []
+        "matchups_covered": [
+          "BY Spandam 1",
+          "U Buggy",
+          "PB Gunko",
+          "BY Spandam 2",
+          "U Rocks"
+        ]
       },
       {
-        "title": "DECK SPANDAM OP-18: Decklist, Como Jogar e Gameplay | One Piece TCG",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-11-27T15:00:02+00:00",
-        "video_url": "https://www.youtube.com/watch?v=yhMYnTRiDgM",
-        "format": "OP18",
+        "title": "Sabo vs Luffy & Ace! - Flame Flame fruit Japão!!",
+        "channel_name": "Onepiececardgamebr",
+        "published_at": "2026-10-04T13:00:15+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Wg0L3zKW3h8",
+        "format": "",
         "matchups_covered": []
       }
     ],
@@ -342,14 +424,6 @@
         "channel_name": "Café Com One Piece",
         "published_at": "2026-11-30T13:00:16+00:00",
         "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "(OP18) Let's Take Robin Onto Ranked!",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-26T18:00:16+00:00",
-        "video_url": "https://www.youtube.com/watch?v=S6RCDUfVW3s",
         "format": "OP18",
         "matchups_covered": []
       },
@@ -396,53 +470,6 @@
           "B Yamato",
           "U Ms All Sunday"
         ]
-      }
-    ],
-    "ms. all sunday": [
-      {
-        "title": "Learn to Play Ms. All Sunday! | OP18 Miss All Sunday Guide ft. @vamptcg",
-        "channel_name": "real_joshua",
-        "published_at": "2026-11-28T00:00:53+00:00",
-        "video_url": "https://www.youtube.com/watch?v=mtudDC7M_R0",
-        "format": "OP18",
-        "matchups_covered": []
-      }
-    ],
-    "sabo": [
-      {
-        "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
-        "channel_name": "real_joshua",
-        "published_at": "2026-11-25T20:15:44+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4C2ClOftTQE",
-        "format": "",
-        "matchups_covered": [
-          "UP Luffy",
-          "RP Luffy",
-          "R Law",
-          "BP Gunko"
-        ]
-      },
-      {
-        "title": "One Piece TCG: A Hyper Aggressive Version of RY Sabo Might be the Way to Go for the OP18 Meta",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-22T22:27:28+00:00",
-        "video_url": "https://www.youtube.com/watch?v=wC52gxXS1Yk",
-        "format": "OP18",
-        "matchups_covered": [
-          "BY Spandam 1",
-          "U Buggy",
-          "PB Gunko",
-          "BY Spandam 2",
-          "U Rocks"
-        ]
-      },
-      {
-        "title": "Sabo vs Luffy & Ace! - Flame Flame fruit Japão!!",
-        "channel_name": "Onepiececardgamebr",
-        "published_at": "2026-10-04T13:00:15+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Wg0L3zKW3h8",
-        "format": "",
-        "matchups_covered": []
       }
     ],
     "yamato": [
@@ -561,6 +588,115 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "sjYN4aZh1Kg",
+      "title": "DONT THINK GET WINS SPANDAM OP18 Deck + Gameplay",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-07T00:00:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=sjYN4aZh1Kg",
+      "format": "OP18",
+      "identified_leaders": [
+        "Spandam"
+      ],
+      "matchups_covered": [
+        "PY Rosinante",
+        "Imu",
+        "Buggy",
+        "B Teach"
+      ],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "cTNTFzY-3bQ",
+      "title": "One Piece Card Game: Top Cut Events OP18 Peoria Regionals!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-06T23:52:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=cTNTFzY-3bQ",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "jsK7m_QfBl4",
+      "title": "One Piece TCG: Building on a Budget - BY Spandam, an Attrition Style Deck with Life Gain and Removal",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-06T21:51:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=jsK7m_QfBl4",
+      "format": "OP18",
+      "identified_leaders": [
+        "Spandam"
+      ],
+      "matchups_covered": [
+        "GY Robin",
+        "PB Gunko",
+        "GP Franky"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "CnMSBe2_X3U",
+      "title": "Tutorial completo de Naruto Card Game na CCXP!",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-06T17:00:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=CnMSBe2_X3U",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "👍 Curta, compartilhe e inscreva-se para mais conteúdos de One Piece Card Game!"
+    },
+    {
+      "video_id": "Tp2vm1gX4rA",
+      "title": "These NEW Tech Cards Turn Newgate Into a Monster!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-06T15:30:27+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Tp2vm1gX4rA",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "DJ7iPRPQ9X8",
+      "title": "Yet Another Meta Shift?! (Tokyo #2 CS Grand Finals)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-06T13:00:28+00:00",
+      "video_url": "https://www.youtube.com/watch?v=DJ7iPRPQ9X8",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Yellow Enel"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "Cbz1A_2Hm9Q",
+      "title": "The Counter To The Meta Counter (Tokyo #2 CS Top 4)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-06T12:30:16+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Cbz1A_2Hm9Q",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Green Purple Franky"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "ZtyGk9VeQHQ",
+      "title": "SPANDAM IS THE ANSWER (Tokyo #2 CS Top 8)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-06T12:00:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=ZtyGk9VeQHQ",
+      "format": "",
+      "identified_leaders": [
+        "Spandam"
+      ],
+      "matchups_covered": [
+        "Red Green Luffy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
     {
       "video_id": "4Zuj0APh9cM",
       "title": "How One SUPER Deck Saved The One Piece Card Game",
@@ -695,7 +831,7 @@
     },
     {
       "video_id": "jRE8rzwuoNY",
-      "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 16)",
+      "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 8)",
       "channel_name": "Car D. Kaizoku",
       "published_at": "2026-12-05T00:00:01+00:00",
       "video_url": "https://www.youtube.com/watch?v=jRE8rzwuoNY",
@@ -1118,17 +1254,6 @@
       "summary": "Support the stream: https://streamlabs.com/hashtagemb"
     },
     {
-      "video_id": "px25V5zOkfU",
-      "title": "Digimon Alysion: BanchoLeomon Testing And Ranked Games! Part 2",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-02T05:43:42+00:00",
-      "video_url": "https://www.youtube.com/watch?v=px25V5zOkfU",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Back from the power Surge!"
-    },
-    {
       "video_id": "tejzYjZxBNc",
       "title": "This Franky List WON the First OP-18 Regional!",
       "channel_name": "Hashtag EMB",
@@ -1528,21 +1653,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "R588_ZRYEbU",
-      "title": "[OP18] Ms All Sunday Deck Guide + Gameplay",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-27T18:00:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=R588_ZRYEbU",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "U Rocks",
-        "PB Gunko",
-        "P Enel"
-      ],
-      "summary": "In this video, we go over our guide to Blue Ms All Sunday in OP18! We go over a decklist, explain the card choices, go over matchups and then we cap it off with sample gameplay footage!"
-    },
-    {
       "video_id": "78nNabF3G4c",
       "title": "🔝 Imu e Enel de volta ao meta? One Piece OP18",
       "channel_name": "Café Com One Piece",
@@ -1613,19 +1723,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "S6RCDUfVW3s",
-      "title": "(OP18) Let's Take Robin Onto Ranked!",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-26T18:00:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=S6RCDUfVW3s",
-      "format": "OP18",
-      "identified_leaders": [
-        "Robin"
-      ],
-      "matchups_covered": [],
-      "summary": "Let's Take Robin Onto Ranked!"
     },
     {
       "video_id": "bcZ9XjxhwAU",
@@ -1785,23 +1882,6 @@
       "summary": "Analise de deck e gameplay."
     },
     {
-      "video_id": "3mskvl1-bvY",
-      "title": "[OP18] Green Luffy Deck Guide + Gameplay",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-24T18:00:22+00:00",
-      "video_url": "https://www.youtube.com/watch?v=3mskvl1-bvY",
-      "format": "OP18",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [
-        "P Enel",
-        "U Rocks",
-        "Y Enel"
-      ],
-      "summary": "In this video, we go over our guide to Green Luffy in OP18! We go over a decklist, explain the card choices, go over matchups and then we cap it off with sample gameplay footage!"
-    },
-    {
       "video_id": "lixSyUWRJUs",
       "title": "Imu Takes control of the Holy Knights in OP-18!",
       "channel_name": "Hashtag EMB",
@@ -1822,17 +1902,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
-      "video_id": "F5oVzylezQk",
-      "title": "OP-18 Chinoize cup with the goat gunko!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-24T04:00:50+00:00",
-      "video_url": "https://www.youtube.com/watch?v=F5oVzylezQk",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
     },
     {
       "video_id": "BuFNgdXOTFo",
@@ -1883,17 +1952,6 @@
       "summary": "Thank you for supporting me by supporting my sponsors."
     },
     {
-      "video_id": "yG-IJSrE0dA",
-      "title": "🔴 Tierlist OP18 e Copa Café #10 semana que vem!",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-23T01:48:50+00:00",
-      "video_url": "https://www.youtube.com/watch?v=yG-IJSrE0dA",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Ingressos Copa Café #10"
-    },
-    {
       "video_id": "wC52gxXS1Yk",
       "title": "One Piece TCG: A Hyper Aggressive Version of RY Sabo Might be the Way to Go for the OP18 Meta",
       "channel_name": "The Vv Theory",
@@ -1922,17 +1980,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Thanks to TCGPlayer for sponsoring this video! Earn 10% Store Credit on all products for Cyber Weekend using my affiliate link: https://partner.tcgplayer.com/realjoshua"
-    },
-    {
-      "video_id": "T2fEYTAlZuA",
-      "title": "One Piece TCG: Reviewing the New ST-37 and ST-38 Spoilers - Very Interesting New Leaders and Support",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-21T21:27:36+00:00",
-      "video_url": "https://www.youtube.com/watch?v=T2fEYTAlZuA",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "zSqEauiA38Q",
@@ -2895,17 +2942,6 @@
       "channel_name": "real_joshua",
       "published_at": "2026-09-08T22:50:47+00:00",
       "video_url": "https://www.youtube.com/watch?v=Lm8CYBdY9pk",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Analise de deck e gameplay."
-    },
-    {
-      "video_id": "xyC07dZowFQ",
-      "title": "How to swing in the one piece card game! #optcg #tcg",
-      "channel_name": "real_joshua",
-      "published_at": "2026-09-08T01:39:58+00:00",
-      "video_url": "https://www.youtube.com/watch?v=xyC07dZowFQ",
       "format": "",
       "identified_leaders": [],
       "matchups_covered": [],
