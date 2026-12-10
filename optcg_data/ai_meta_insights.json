@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T12:46:40-03:00",
+  "last_updated": "2026-12-10T14:29:22-03:00",
   "total_channels": 15,
-  "total_insights": 190,
+  "total_insights": 191,
   "videos_by_leader": {
     "spandam": [
       {
@@ -115,15 +115,12 @@
     ],
     "luffy": [
       {
-        "title": "DECK LUFFY ST10: O MAIS FÁCIL do Meta! Decklist e Gameplay ft. @BorgesTCG | One Piece TCG",
+        "title": "Luffy ST-37 vale a pena? Testei o deck de Alabasta | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-09T15:00:19+00:00",
-        "video_url": "https://www.youtube.com/watch?v=ZkfOl8juGho",
+        "published_at": "2026-12-10T15:30:10+00:00",
+        "video_url": "https://www.youtube.com/watch?v=mDIJ4RtPw24",
         "format": "",
-        "matchups_covered": [
-          "Franky",
-          "Shanks"
-        ]
+        "matchups_covered": []
       },
       {
         "title": "Final surpreendente, Luffy IMPEL DOWN DE VOLTA!! - PT-BR",
@@ -222,6 +219,16 @@
         ]
       }
     ],
+    "nami": [
+      {
+        "title": "Heroines Winner Nami in hand! #optcg #nami #eb05",
+        "channel_name": "minhooty",
+        "published_at": "2026-11-07T07:45:31+00:00",
+        "video_url": "https://www.youtube.com/watch?v=83vdFuNIbV4",
+        "format": "EB05",
+        "matchups_covered": []
+      }
+    ],
     "pudding": [
       {
         "title": "Pudding enfrenta o rei do meta!! - Regional Japão!!",
@@ -240,29 +247,11 @@
         "matchups_covered": []
       },
       {
-        "title": "When You Play Against the New Charlotte Pudding Event One Piece",
-        "channel_name": "AkemiTCG",
-        "published_at": "2026-10-30T23:00:14+00:00",
-        "video_url": "https://www.youtube.com/watch?v=d_ouvWYLeGw",
-        "format": "",
-        "matchups_covered": []
-      },
-      {
         "title": "Is this the new Charlotte Pudding? #optcg #tcg",
         "channel_name": "real_joshua",
         "published_at": "2026-09-16T02:01:22+00:00",
         "video_url": "https://www.youtube.com/watch?v=GIjVngxUhoM",
         "format": "",
-        "matchups_covered": []
-      }
-    ],
-    "nami": [
-      {
-        "title": "Heroines Winner Nami in hand! #optcg #nami #eb05",
-        "channel_name": "minhooty",
-        "published_at": "2026-11-07T07:45:31+00:00",
-        "video_url": "https://www.youtube.com/watch?v=83vdFuNIbV4",
-        "format": "EB05",
         "matchups_covered": []
       }
     ],
@@ -300,17 +289,22 @@
         "video_url": "https://www.youtube.com/watch?v=dzrFQs20VqM",
         "format": "EB06",
         "matchups_covered": []
-      },
-      {
-        "title": "DE GRAÇA se ela TRAIR o Zoro 😳 #shorts #onepiece",
-        "channel_name": "tcgBR",
-        "published_at": "2026-11-10T21:00:13+00:00",
-        "video_url": "https://www.youtube.com/watch?v=OatoQ7QYQgU",
-        "format": "",
-        "matchups_covered": []
       }
     ],
     "franky": [
+      {
+        "title": "Franky has some of OP18's WEIRDEST combos!",
+        "channel_name": "real_joshua",
+        "published_at": "2026-12-09T21:04:25+00:00",
+        "video_url": "https://www.youtube.com/watch?v=fyep-GiidXQ",
+        "format": "OP18",
+        "matchups_covered": [
+          "P Enel",
+          "R Law",
+          "B Teach",
+          "RG Luffy"
+        ]
+      },
       {
         "title": "DECK FRANKY OP-18: Como Jogar, Decklist e Gameplay | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
@@ -380,6 +374,17 @@
       }
     ],
     "sabo": [
+      {
+        "title": "One Piece TCG: Ranked Ladder Games Using RY Sabo Only - Running the ST-30 Hyper Aggro Version",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-09T20:33:06+00:00",
+        "video_url": "https://www.youtube.com/watch?v=pcN1evPxlIU",
+        "format": "OP18",
+        "matchups_covered": [
+          "RG Krieg",
+          "RB Sabo"
+        ]
+      },
       {
         "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
         "channel_name": "real_joshua",
@@ -553,6 +558,132 @@
   },
   "latest_videos": [
     {
+      "video_id": "q4XWAoBfdHw",
+      "title": "The NEW EB-06 Dragon BREAKS Koala!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-10T16:30:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=q4XWAoBfdHw",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "mDIJ4RtPw24",
+      "title": "Luffy ST-37 vale a pena? Testei o deck de Alabasta | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-10T15:30:10+00:00",
+      "video_url": "https://www.youtube.com/watch?v=mDIJ4RtPw24",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [],
+      "summary": "Testei o ST-37 do Luffy de Alabasta, o starter deck vermelho e azul do One Piece TCG, em duas partidas usando só cartas do produto. Mostro a decklist inicial, como funciona o líder Monkey.D.Luffy e..."
+    },
+    {
+      "video_id": "n8g2AJ3O6gs",
+      "title": "Digimon Alysion Daily: Yellow/Purple WarGreymon & Mastemon Ranked Games!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-10T05:56:22+00:00",
+      "video_url": "https://www.youtube.com/watch?v=n8g2AJ3O6gs",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "6ZrFP2izT2c",
+      "title": "Cracking EB05 Heroine's Packs One Piece TCG",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-10T05:00:35+00:00",
+      "video_url": "https://www.youtube.com/watch?v=6ZrFP2izT2c",
+      "format": "EB05",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "oiv9853tAKI",
+      "title": "Against Rookie Rush ANY Deck can be Mega Zoo#digimonalysion #digimoncardgame #digimon",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-09T22:34:48+00:00",
+      "video_url": "https://www.youtube.com/watch?v=oiv9853tAKI",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Full Yellow/Purple WarGreymon & Mastemon Stream: https://youtube.com/live/n8g2AJ3O6gs"
+    },
+    {
+      "video_id": "fyep-GiidXQ",
+      "title": "Franky has some of OP18's WEIRDEST combos!",
+      "channel_name": "real_joshua",
+      "published_at": "2026-12-09T21:04:25+00:00",
+      "video_url": "https://www.youtube.com/watch?v=fyep-GiidXQ",
+      "format": "OP18",
+      "identified_leaders": [
+        "Franky"
+      ],
+      "matchups_covered": [
+        "P Enel",
+        "R Law",
+        "B Teach",
+        "RG Luffy"
+      ],
+      "summary": "Thanks to TCGPlayer for sponsoring this video! Use my affiliate link: https://partner.tcgplayer.com/realjoshua"
+    },
+    {
+      "video_id": "vAkRR53lDrY",
+      "title": "Ele chegou PERTO de acertar essa do One Piece TCG #onepiece #onepiecetcg",
+      "channel_name": "tcgBR",
+      "published_at": "2026-12-09T20:45:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=vAkRR53lDrY",
+      "format": "OP17",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🛒 Garanta seus cards nos melhores preços:"
+    },
+    {
+      "video_id": "pcN1evPxlIU",
+      "title": "One Piece TCG: Ranked Ladder Games Using RY Sabo Only - Running the ST-30 Hyper Aggro Version",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-09T20:33:06+00:00",
+      "video_url": "https://www.youtube.com/watch?v=pcN1evPxlIU",
+      "format": "OP18",
+      "identified_leaders": [
+        "Sabo"
+      ],
+      "matchups_covered": [
+        "RG Krieg",
+        "RB Sabo"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "NdoNrIln564",
+      "title": "TESTANDO O ST-37 AO VIVO! Luffy de Alabasta | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-09T19:00:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=NdoNrIln564",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [],
+      "summary": "Bora jogar com o Luffy de Alabasta! Vou testar o ST-37 ao vivo e comentar que mão eu guardaria, como montar a mesa e quando vale atacar com o líder."
+    },
+    {
+      "video_id": "QHlYYplJGRI",
+      "title": "Are The EB06 SR Cards Busted?",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-09T18:00:10+00:00",
+      "video_url": "https://www.youtube.com/watch?v=QHlYYplJGRI",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "In this video, we take a look at the the current reveals for EB06 which includes 8 of the 9 total SR rarity cards!"
+    },
+    {
       "video_id": "xOzZ5_EWL_U",
       "title": "The NEW Sengoku support is actually good this time?!",
       "channel_name": "Hashtag EMB",
@@ -600,17 +731,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "#onepiecetcg #optcg"
-    },
-    {
-      "video_id": "n8g2AJ3O6gs",
-      "title": "Digimon Alysion Daily: Yellow/Purple WarGreymon & Mastemon Ranked Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-09T13:52:35+00:00",
-      "video_url": "https://www.youtube.com/watch?v=n8g2AJ3O6gs",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
     },
     {
       "video_id": "xfKIW1yNfC0",
@@ -734,19 +854,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Agora é a vez do Crocodile! Vou testar o ST-38 ao vivo e mostrar como a Baroque Works joga: o que procurar na mão inicial e quando vale nocautear um personagem seu pra ativar seus efeitos."
-    },
-    {
-      "video_id": "NdoNrIln564",
-      "title": "TESTANDO O ST-37 AO VIVO! Luffy de Alabasta | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-08T11:41:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=NdoNrIln564",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "Bora jogar com o Luffy de Alabasta! Vou testar o ST-37 ao vivo e comentar que mão eu guardaria, como montar a mesa e quando vale atacar com o líder."
     },
     {
       "video_id": "eF8mxRus-4U",
@@ -1206,17 +1313,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Full Episode Here: https://youtu.be/k9oRUue9wF0"
-    },
-    {
-      "video_id": "k9oRUue9wF0",
-      "title": "Wednesday Night One Piece: OP18 Edition with Luke from @JoyBoysTCG",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-04T19:00:06+00:00",
-      "video_url": "https://www.youtube.com/watch?v=k9oRUue9wF0",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Make sure to check out @JoyBoysTCG"
     },
     {
       "video_id": "npyiC2N36GA",
@@ -1681,22 +1777,6 @@
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
-      "video_id": "kbJxV_KMinw",
-      "title": "Franky May Be The Answer To Buggy! (Osaka CS Season 2 - Top 4)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-29T11:15:23+00:00",
-      "video_url": "https://www.youtube.com/watch?v=kbJxV_KMinw",
-      "format": "",
-      "identified_leaders": [
-        "Buggy",
-        "Franky"
-      ],
-      "matchups_covered": [
-        "Blue Buggy"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
       "video_id": "m_HpqkZ7mJk",
       "title": "One Piece TCG: Testing a Hyper Aggressive GY Yamato Deck in the OP18 Format - Surprisingly Brutal",
       "channel_name": "The Vv Theory",
@@ -1712,28 +1792,6 @@
         "BY Spandam"
       ],
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "hsuSZr8LNUw",
-      "title": "NINGUÉM SAI SEM PRÊMIO! Torneio de Mytragor ao Vivo | TCG Brasileiro",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-11-28T19:37:54+00:00",
-      "video_url": "https://www.youtube.com/watch?v=hsuSZr8LNUw",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🏆 A arena está chamando, e ninguém sai sem prêmio! Hoje tem torneio online de Mytragor ao vivo, com narração e comentários do Mestre Arty!"
-    },
-    {
-      "video_id": "acw4GWQUrUU",
-      "title": "Turns Out Drawing 2 Cards Per Turn Is a Pretty Strong Leader Effect... (ST-37 Deck Profile)",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-28T15:30:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=acw4GWQUrUU",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
     },
     {
       "video_id": "JaHgWOcjvzY",
@@ -1889,20 +1947,6 @@
       ],
       "matchups_covered": [],
       "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
-      "video_id": "PCN0W3H2RgY",
-      "title": "One Piece TCG: Hot Take Tuesday - \"Bandai Should Make a Public Sim for Testing Cards Before Release\"",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-24T22:25:52+00:00",
-      "video_url": "https://www.youtube.com/watch?v=PCN0W3H2RgY",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Unofficial Sims",
-        "the Hot Take"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "N9l9nACt2W0",
@@ -2254,19 +2298,6 @@
       "summary": "Thanks Alex for playtesting! Original RG goat!"
     },
     {
-      "video_id": "OatoQ7QYQgU",
-      "title": "DE GRAÇA se ela TRAIR o Zoro 😳 #shorts #onepiece",
-      "channel_name": "tcgBR",
-      "published_at": "2026-11-10T21:00:13+00:00",
-      "video_url": "https://www.youtube.com/watch?v=OatoQ7QYQgU",
-      "format": "",
-      "identified_leaders": [
-        "Zoro"
-      ],
-      "matchups_covered": [],
-      "summary": "De graça. Era só falar que o Sanji é melhor que o Zoro… repara no final 👀"
-    },
-    {
       "video_id": "fIkJgrJ_bi0",
       "title": "RY Bonney Heroines Cup Winner List EB05 One Piece",
       "channel_name": "AkemiTCG",
@@ -2431,19 +2462,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Make sure to sign up with \"MINHOOTY\" when you rip Power Packs!"
-    },
-    {
-      "video_id": "d_ouvWYLeGw",
-      "title": "When You Play Against the New Charlotte Pudding Event One Piece",
-      "channel_name": "AkemiTCG",
-      "published_at": "2026-10-30T23:00:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=d_ouvWYLeGw",
-      "format": "",
-      "identified_leaders": [
-        "Pudding"
-      ],
-      "matchups_covered": [],
-      "summary": "#onepiecetcg #optcg"
     },
     {
       "video_id": "5yLohFgVMZk",
