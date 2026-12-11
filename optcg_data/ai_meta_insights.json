@@ -1,9 +1,17 @@
 {
-  "last_updated": "2026-12-10T14:29:22-03:00",
+  "last_updated": "2026-12-11T15:54:13-03:00",
   "total_channels": 15,
   "total_insights": 191,
   "videos_by_leader": {
     "spandam": [
+      {
+        "title": "Spandam Can Draw Cards Now... That's Fun... (EB-06 Decklist)",
+        "channel_name": "Hashtag EMB",
+        "published_at": "2026-12-11T17:00:22+00:00",
+        "video_url": "https://www.youtube.com/watch?v=1SLhNRVEZF4",
+        "format": "EB06",
+        "matchups_covered": []
+      },
       {
         "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
         "channel_name": "Café Com One Piece",
@@ -257,18 +265,20 @@
     ],
     "buggy": [
       {
+        "title": "Buggy Players Should Be Afraid (Tokyo #1 CS Grand Finals)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-10T18:00:01+00:00",
+        "video_url": "https://www.youtube.com/watch?v=IuDBmTbwH-o",
+        "format": "",
+        "matchups_covered": [
+          "Blue Buggy"
+        ]
+      },
+      {
         "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
         "channel_name": "Café Com One Piece",
         "published_at": "2026-12-04T13:00:29+00:00",
         "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "OP18 Starts With A Buggy Showdown! (Osaka CS Season 2 - Grand Finals)",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-11-29T11:45:30+00:00",
-        "video_url": "https://www.youtube.com/watch?v=AOQ5VNiEoac",
         "format": "OP18",
         "matchups_covered": []
       },
@@ -417,20 +427,6 @@
         "matchups_covered": []
       },
       {
-        "title": "One Piece TCG: Revisiting PY Robin in the OP18 Format - Things May Have Changed, but Banish Has Not",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-25T22:41:27+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Q3nfdo0q8z0",
-        "format": "OP18",
-        "matchups_covered": [
-          "BY Spandam",
-          "PB Gunko",
-          "GY Robin",
-          "GP Franky",
-          "U Buggy"
-        ]
-      },
-      {
         "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
         "channel_name": "tcgBR",
         "published_at": "2026-11-14T15:00:24+00:00",
@@ -557,6 +553,102 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "5XUtFdrLjPc",
+      "title": "Let's Open NARUTO Mythos TCG: Shinobi Shiren!",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-11T18:00:20+00:00",
+      "video_url": "https://www.youtube.com/watch?v=5XUtFdrLjPc",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Thank you to NARUTO Mythos TCG for providing the booster box for this video #NARUTOtcg @NARUTOMythosTCG"
+    },
+    {
+      "video_id": "1SLhNRVEZF4",
+      "title": "Spandam Can Draw Cards Now... That's Fun... (EB-06 Decklist)",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-11T17:00:22+00:00",
+      "video_url": "https://www.youtube.com/watch?v=1SLhNRVEZF4",
+      "format": "EB06",
+      "identified_leaders": [
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "kRjmY4nPcn4",
+      "title": "Decks baratos para começar no One Piece TCG (a partir de R$ 50)",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-11T15:00:22+00:00",
+      "video_url": "https://www.youtube.com/watch?v=kRjmY4nPcn4",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Quer começar no One Piece TCG gastando pouco? Eu separei decks baratos para iniciantes, com pelo menos uma lista de cada cor e opções na faixa dos R$ 50. Mostro como jogam líderes como Karoo, Shank..."
+    },
+    {
+      "video_id": "rqZ5y4awXV8",
+      "title": "Essas perguntas só quem assistiu o anime vai saber! 😲 #shorts #onepiece #onepiectcg",
+      "channel_name": "tcgBR",
+      "published_at": "2026-12-11T14:50:34+00:00",
+      "video_url": "https://www.youtube.com/watch?v=rqZ5y4awXV8",
+      "format": "OP17",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🛒 Garanta seus cards nos melhores preços:"
+    },
+    {
+      "video_id": "E_jXRLJlZB0",
+      "title": "TESTANDO O ST-38 AO VIVO! Crocodile e a Baroque Works | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-11T07:28:40+00:00",
+      "video_url": "https://www.youtube.com/watch?v=E_jXRLJlZB0",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Agora é a vez do Crocodile! Vou testar o ST-38 ao vivo e mostrar como a Baroque Works joga: o que procurar na mão inicial e quando vale nocautear um personagem seu pra ativar seus efeitos."
+    },
+    {
+      "video_id": "X9Z-qvCyryc",
+      "title": "Gunko Is Actually Good?! (Peoria Regionals Grand Finals)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-10T23:00:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=X9Z-qvCyryc",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "z4p_4DSeTRE",
+      "title": "One Piece TCG: Truck Talk Thursday - Discussing Hand Destruction, Discard Effects and Color Identity",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-10T21:49:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=z4p_4DSeTRE",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "IuDBmTbwH-o",
+      "title": "Buggy Players Should Be Afraid (Tokyo #1 CS Grand Finals)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-10T18:00:01+00:00",
+      "video_url": "https://www.youtube.com/watch?v=IuDBmTbwH-o",
+      "format": "",
+      "identified_leaders": [
+        "Buggy"
+      ],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
     {
       "video_id": "q4XWAoBfdHw",
       "title": "The NEW EB-06 Dragon BREAKS Koala!",
@@ -843,17 +935,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Sexta, 11/12, às 14h de Brasília, tem live especial do Mestre Arty TCG! Vou mostrar os dois kits que ficaram pendentes e conversar com vocês sobre a entrega e ."
-    },
-    {
-      "video_id": "E_jXRLJlZB0",
-      "title": "TESTANDO O ST-38 AO VIVO! Crocodile e a Baroque Works | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-08T11:42:04+00:00",
-      "video_url": "https://www.youtube.com/watch?v=E_jXRLJlZB0",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Agora é a vez do Crocodile! Vou testar o ST-38 ao vivo e mostrar como a Baroque Works joga: o que procurar na mão inicial e quando vale nocautear um personagem seu pra ativar seus efeitos."
     },
     {
       "video_id": "eF8mxRus-4U",
@@ -1585,17 +1666,6 @@
       "summary": "Todo bicho de Alabasta com Rush, Vivi dando +1000 pra galera e um pato que você TEM que respeitar. Bora aprender a jogar de Karoo!"
     },
     {
-      "video_id": "Cy-bZeK3RUg",
-      "title": "30 OP18 Decks For EVERY BUDGET",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-01T18:00:24+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Cy-bZeK3RUg",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we go over the price point for 30 decks for the OP18 meta! Whether you have $300 to spend or under $100, we'll find a deck for you!"
-    },
-    {
       "video_id": "wTJhrqPgsrI",
       "title": "🔴🟡Big Mom Betty? vs Imu! One Piece OP18",
       "channel_name": "Café Com One Piece",
@@ -1640,31 +1710,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "nIbDpY2TDAI",
-      "title": "MAIS UM LUFFY?! Líder da EB-06 Revelado + Franky Campeão | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-11-30T19:23:44+00:00",
-      "video_url": "https://www.youtube.com/watch?v=nIbDpY2TDAI",
-      "format": "EB06",
-      "identified_leaders": [
-        "Luffy",
-        "Franky"
-      ],
-      "matchups_covered": [],
-      "summary": "A Bandai revelou o líder da EB-06 e... é mais um Luffy! E ainda teve Franky ganhando regional na Europa e os decks do Naruto Card Game."
-    },
-    {
-      "video_id": "2HAqriKRuM0",
-      "title": "OP18 Week 1 Meta Analysis (Sim & Tournament Data)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-30T18:00:31+00:00",
-      "video_url": "https://www.youtube.com/watch?v=2HAqriKRuM0",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we take a look at OP18 data on the sim & recent tournaments! We go over leader performance as well as individual matchups between the leaders! We'll also take a look at some decklist..."
     },
     {
       "video_id": "Q9nSReXQlG4",
@@ -1740,17 +1785,6 @@
       "summary": "My twitter:"
     },
     {
-      "video_id": "dfjqyoKldxs",
-      "title": "Are Holy Knights gonna bring Brook back?!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-11-29T15:30:17+00:00",
-      "video_url": "https://www.youtube.com/watch?v=dfjqyoKldxs",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "aDU2GDSvNa0",
       "title": "🪽Duelo de Dragões Celestiais: Imu vs Saint Gunko! One Piece OP18",
       "channel_name": "Café Com One Piece",
@@ -1762,19 +1796,6 @@
       ],
       "matchups_covered": [],
       "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
-      "video_id": "AOQ5VNiEoac",
-      "title": "OP18 Starts With A Buggy Showdown! (Osaka CS Season 2 - Grand Finals)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-11-29T11:45:30+00:00",
-      "video_url": "https://www.youtube.com/watch?v=AOQ5VNiEoac",
-      "format": "OP18",
-      "identified_leaders": [
-        "Buggy"
-      ],
-      "matchups_covered": [],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
       "video_id": "m_HpqkZ7mJk",
@@ -1897,25 +1918,6 @@
         "Brook"
       ],
       "summary": "#optcg #onepiecetcg"
-    },
-    {
-      "video_id": "Q3nfdo0q8z0",
-      "title": "One Piece TCG: Revisiting PY Robin in the OP18 Format - Things May Have Changed, but Banish Has Not",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-25T22:41:27+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Q3nfdo0q8z0",
-      "format": "OP18",
-      "identified_leaders": [
-        "Robin"
-      ],
-      "matchups_covered": [
-        "BY Spandam",
-        "PB Gunko",
-        "GY Robin",
-        "GP Franky",
-        "U Buggy"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "4C2ClOftTQE",
@@ -2259,17 +2261,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Analise de deck e gameplay."
-    },
-    {
-      "video_id": "AMPawLNkPdI",
-      "title": "Só 1 TCG pode SOBREVIVER. Qual ganhou? #Shorts #pokemon #onepiece",
-      "channel_name": "tcgBR",
-      "published_at": "2026-11-12T20:56:52+00:00",
-      "video_url": "https://www.youtube.com/watch?v=AMPawLNkPdI",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Pokémon, Yu-Gi-Oh, One Piece, Lorcana… quem ganha fica. Repara no final 👀"
     },
     {
       "video_id": "vPtrFLGfsR4",
