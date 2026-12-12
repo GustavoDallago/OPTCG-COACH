@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-11T15:54:13-03:00",
+  "last_updated": "2026-12-12T14:32:56-03:00",
   "total_channels": 15,
-  "total_insights": 191,
+  "total_insights": 190,
   "videos_by_leader": {
     "spandam": [
       {
@@ -291,6 +291,18 @@
         "matchups_covered": []
       }
     ],
+    "law": [
+      {
+        "title": "DECK LAW VERMELHO OP-14: O Melhor Custo-Benefício do Meta! ft. @BorgesTCG | One Piece TCG",
+        "channel_name": "Mestre Arty TCG",
+        "published_at": "2026-12-12T13:00:12+00:00",
+        "video_url": "https://www.youtube.com/watch?v=z1qzM7P0WR0",
+        "format": "OP14",
+        "matchups_covered": [
+          "Franky"
+        ]
+      }
+    ],
     "zoro": [
       {
         "title": "SRs DA EB-06 REVELADAS! Dragon, Mihawk, Zoro e Mais | Notícias One Piece TCG",
@@ -302,6 +314,14 @@
       }
     ],
     "franky": [
+      {
+        "title": "ESSES DECKS DE OP18 PODEM TE PEGAR DE SURPRESA! | Ms All Sunday vs Franky | One Piece TCG",
+        "channel_name": "tcgBR",
+        "published_at": "2026-12-11T20:45:39+00:00",
+        "video_url": "https://www.youtube.com/watch?v=hKKj1fjEDOE",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "Franky has some of OP18's WEIRDEST combos!",
         "channel_name": "real_joshua",
@@ -357,6 +377,14 @@
     ],
     "saint gunko": [
       {
+        "title": "How to Play Saint Gunko (The Right Way)",
+        "channel_name": "iKailaKai",
+        "published_at": "2026-12-12T02:55:43+00:00",
+        "video_url": "https://www.youtube.com/watch?v=2vG3kJ2mapI",
+        "format": "",
+        "matchups_covered": []
+      },
+      {
         "title": "TESTANDO A SAINT GUNKO OP-18 AO VIVO! Os Cavaleiros de Deus Chegaram | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
         "published_at": "2026-12-03T07:18:33+00:00",
@@ -407,14 +435,6 @@
           "R Law",
           "BP Gunko"
         ]
-      },
-      {
-        "title": "Sabo vs Luffy & Ace! - Flame Flame fruit Japão!!",
-        "channel_name": "Onepiececardgamebr",
-        "published_at": "2026-10-04T13:00:15+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Wg0L3zKW3h8",
-        "format": "",
-        "matchups_covered": []
       }
     ],
     "robin": [
@@ -424,14 +444,6 @@
         "published_at": "2026-11-30T13:00:16+00:00",
         "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
         "format": "OP18",
-        "matchups_covered": []
-      },
-      {
-        "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
-        "channel_name": "tcgBR",
-        "published_at": "2026-11-14T15:00:24+00:00",
-        "video_url": "https://www.youtube.com/watch?v=gVTiZUKUOUQ",
-        "format": "EB05",
         "matchups_covered": []
       },
       {
@@ -540,19 +552,126 @@
         "format": "OP18",
         "matchups_covered": []
       }
-    ],
-    "ace": [
-      {
-        "title": "Sabo vs Luffy & Ace! - Flame Flame fruit Japão!!",
-        "channel_name": "Onepiececardgamebr",
-        "published_at": "2026-10-04T13:00:15+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Wg0L3zKW3h8",
-        "format": "",
-        "matchups_covered": []
-      }
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "qp9ubWJbS2s",
+      "title": "ST-37 With Full Support Is INSANE!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-12T17:15:00+00:00",
+      "video_url": "https://www.youtube.com/watch?v=qp9ubWJbS2s",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "GkPnyuEYVj0",
+      "title": "O pior Matchup para Xebec? Gunko na MESA!",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-12T14:30:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=GkPnyuEYVj0",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Leader Y"
+      ],
+      "summary": "👍 Curta, compartilhe e inscreva-se para mais conteúdos de One Piece Card Game!"
+    },
+    {
+      "video_id": "7x4G_i5AW6U",
+      "title": "EB06 JÁ É A MELHOR EB DO JOGO!? - PT-BR",
+      "channel_name": "Onepiececardgamebr",
+      "published_at": "2026-12-12T14:00:11+00:00",
+      "video_url": "https://www.youtube.com/watch?v=7x4G_i5AW6U",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "EB06 surpreendeu trazendo suportes interessantes (e fortes) para decks antigos, o que é o tema central das coleções EBs, e isso animou bastante a comunidade, east blue tem mais personagens importan..."
+    },
+    {
+      "video_id": "z1qzM7P0WR0",
+      "title": "DECK LAW VERMELHO OP-14: O Melhor Custo-Benefício do Meta! ft. @BorgesTCG | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-12T13:00:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=z1qzM7P0WR0",
+      "format": "OP14",
+      "identified_leaders": [
+        "Law"
+      ],
+      "matchups_covered": [
+        "Franky"
+      ],
+      "summary": "Esquecido por muito tempo, o Law vermelho do OP-14 voltou ao meta graças à Jewelry Bonney. E, para o Borges, hoje é o deck de melhor custo-benefício do One Piece TCG!"
+    },
+    {
+      "video_id": "kEP55rgEytE",
+      "title": "Anúncio Especial para Dezembro! | Clube de Membros Outubro e Novembro",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-12T05:58:16+00:00",
+      "video_url": "https://www.youtube.com/watch?v=kEP55rgEytE",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sexta, 11/12, às 14h de Brasília, tem live especial do Mestre Arty TCG! Vou mostrar os dois kits que ficaram pendentes e conversar com vocês sobre a entrega e ."
+    },
+    {
+      "video_id": "2vG3kJ2mapI",
+      "title": "How to Play Saint Gunko (The Right Way)",
+      "channel_name": "iKailaKai",
+      "published_at": "2026-12-12T02:55:43+00:00",
+      "video_url": "https://www.youtube.com/watch?v=2vG3kJ2mapI",
+      "format": "",
+      "identified_leaders": [
+        "Saint Gunko"
+      ],
+      "matchups_covered": [],
+      "summary": "Hope you guys enjoyed this Purple Black Gunko Gunko guide. Let me know which leader you want to see next. Blue Black Croc?"
+    },
+    {
+      "video_id": "iKk7pmdAIAs",
+      "title": "DONT SLEEP ON IMU OP18 Deck + Gameplay",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-11T23:00:20+00:00",
+      "video_url": "https://www.youtube.com/watch?v=iKk7pmdAIAs",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Franky",
+        "Spandam",
+        "RG Luffy Ace"
+      ],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "momxtctHhJA",
+      "title": "One Piece TCG: Revisiting GU Zonji in the OP-18 Format - This Leader Feels Stronger than Ever",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-11T21:33:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=momxtctHhJA",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "GY Robin",
+        "BY Spandam",
+        "PB Gunko"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "hKKj1fjEDOE",
+      "title": "ESSES DECKS DE OP18 PODEM TE PEGAR DE SURPRESA! | Ms All Sunday vs Franky | One Piece TCG",
+      "channel_name": "tcgBR",
+      "published_at": "2026-12-11T20:45:39+00:00",
+      "video_url": "https://www.youtube.com/watch?v=hKKj1fjEDOE",
+      "format": "OP18",
+      "identified_leaders": [
+        "Franky"
+      ],
+      "matchups_covered": [],
+      "summary": "Dando continuidade a nossa série de review dos decks de OP18, dessa vez temos Massaro pilotando seu deck de U Ms All Sunday contra o Mori com seu GP Franky. Acompanhe nosso playtest e aprenda a jog..."
+    },
     {
       "video_id": "5XUtFdrLjPc",
       "title": "Let's Open NARUTO Mythos TCG: Shinobi Shiren!",
@@ -924,17 +1043,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Peguei 2º lugar no semanal da minha loja com Orianna no Riftbound TCG! Hoje eu mostro a decklist verde e azul que eu usei e como dá pra segurar um campo de batalha enquanto a Bola vai conquistar o ..."
-    },
-    {
-      "video_id": "kEP55rgEytE",
-      "title": "Anúncio Especial para Dezembro! | Clube de Membros Outubro e Novembro",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-08T12:11:21+00:00",
-      "video_url": "https://www.youtube.com/watch?v=kEP55rgEytE",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sexta, 11/12, às 14h de Brasília, tem live especial do Mestre Arty TCG! Vou mostrar os dois kits que ficaram pendentes e conversar com vocês sobre a entrega e ."
     },
     {
       "video_id": "eF8mxRus-4U",
@@ -1677,30 +1785,6 @@
       "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
-      "video_id": "zN3l-BtiQe4",
-      "title": "TESTANDO O LUFFY VERDE OP-18 AO VIVO! Ataca Duas Vezes Por Turno | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-01T11:40:45+00:00",
-      "video_url": "https://www.youtube.com/watch?v=zN3l-BtiQe4",
-      "format": "OP18",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "Um líder que volta a ficar ativo e bate de novo! Bora testar ao vivo o Luffy verde da OP-18!"
-    },
-    {
-      "video_id": "cfvv-6LF9-c",
-      "title": "OP-18 Chinoize cup with the goat Gunko!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-01T05:01:11+00:00",
-      "video_url": "https://www.youtube.com/watch?v=cfvv-6LF9-c",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
       "video_id": "TRxHCy_efkE",
       "title": "One Piece TCG: Meta Watch Monday - More Early OP-18 Results, Blue and Purple Decks Looking Dominant",
       "channel_name": "The Vv Theory",
@@ -1878,17 +1962,6 @@
       "summary": "See the first-ever DBSCG FUSION WORLD NEXT hosted by Matthew Masaru Barron, Yutaro Tada, and Noa Sai!"
     },
     {
-      "video_id": "aOtoRcJhR1A",
-      "title": "One Piece TCG: Truck Talk Thursday - Discussing Proper Leader Balance, High Vs Low Impact Effects",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-26T22:19:23+00:00",
-      "video_url": "https://www.youtube.com/watch?v=aOtoRcJhR1A",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
       "video_id": "A8cbrf7Nqos",
       "title": "💭 Entenda tudo sobre o novo deck: Saint Gunko! One Piece Card Game OP18 Deck Profile",
       "channel_name": "Café Com One Piece",
@@ -1963,17 +2036,6 @@
       ],
       "matchups_covered": [],
       "summary": "Analise de deck e gameplay."
-    },
-    {
-      "video_id": "MGLFHCayQFo",
-      "title": "📦 Abrimos 6 Tin Pack! Estouramos? One Piece Card Game",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-24T13:00:23+00:00",
-      "video_url": "https://www.youtube.com/watch?v=MGLFHCayQFo",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
       "video_id": "SsTOiLqKSDI",
@@ -2056,7 +2118,7 @@
     },
     {
       "video_id": "d-ZQTZQZxm4",
-      "title": "They Forgot This Leader Existed",
+      "title": "They Forgot About This Leader...",
       "channel_name": "iKailaKai",
       "published_at": "2026-11-20T16:07:22+00:00",
       "video_url": "https://www.youtube.com/watch?v=d-ZQTZQZxm4",
@@ -2228,19 +2290,6 @@
       "summary": "#tcg #optcg #onepiecetcg"
     },
     {
-      "video_id": "gVTiZUKUOUQ",
-      "title": "ROBIN DE EB05 É MEME OU META? | Robin vs. Xebec | One Piece TCG",
-      "channel_name": "tcgBR",
-      "published_at": "2026-11-14T15:00:24+00:00",
-      "video_url": "https://www.youtube.com/watch?v=gVTiZUKUOUQ",
-      "format": "EB05",
-      "identified_leaders": [
-        "Robin"
-      ],
-      "matchups_covered": [],
-      "summary": "EB05 chegou em nossas mesas e trouxe uma nova líder da Nico Robin! Será que ela vai vingar no meta atual? Mori e Massaro colocam ela á prova contra o rei do formato, Rocks. D. Xebec!"
-    },
-    {
       "video_id": "3D4f9b932zY",
       "title": "Every TCG Player on a Trip be Like",
       "channel_name": "AkemiTCG",
@@ -2396,17 +2445,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "O ano já está acabando e One Piece tem 2 coleções para o fim deste ano, além de trazer personagens que a comunidade queria a muito tempo e suportes fortes para o meta, também trouxe diversas polêmi..."
-    },
-    {
-      "video_id": "4GD_zNWlzFs",
-      "title": "Treasure Cup Prizing BGS Return One Piece TCG",
-      "channel_name": "AkemiTCG",
-      "published_at": "2026-11-04T01:30:13+00:00",
-      "video_url": "https://www.youtube.com/watch?v=4GD_zNWlzFs",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "#onepiecetcg #optcg"
     },
     {
       "video_id": "9JaWr0QxHoI",
@@ -2759,17 +2797,6 @@
       "summary": "Analise de deck e gameplay."
     },
     {
-      "video_id": "Rt41cNSPQe4",
-      "title": "The Flame Flame Coliseum Review | The All Blue Podcast Ep20",
-      "channel_name": "iKailaKai",
-      "published_at": "2026-10-06T14:59:11+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Rt41cNSPQe4",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Ask us a question in the comments, the community discord server or at the All Blue Twitter & to stay up to date."
-    },
-    {
       "video_id": "PYIAhGBlqdE",
       "title": "Guia do deck de Rocks!! - PT-BR",
       "channel_name": "Onepiececardgamebr",
@@ -2779,21 +2806,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Trazendo um vídeo muito aguardado, o guia de rocks chegou!!"
-    },
-    {
-      "video_id": "Wg0L3zKW3h8",
-      "title": "Sabo vs Luffy & Ace! - Flame Flame fruit Japão!!",
-      "channel_name": "Onepiececardgamebr",
-      "published_at": "2026-10-04T13:00:15+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Wg0L3zKW3h8",
-      "format": "",
-      "identified_leaders": [
-        "Luffy",
-        "Ace",
-        "Sabo"
-      ],
-      "matchups_covered": [],
-      "summary": "Primeiro vídeo do novo evento da flame flame que tivemos, desta vez no Japão, trazendo novas techs nos decks e mostrando que o meta tem espaço ainda para inovações!!"
     },
     {
       "video_id": "hoY-yAMmgLQ",
@@ -2863,17 +2875,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "ONE PIECE CARD GAME BOOSTER: -THE DOMINANCE OF GOD [OP-18]"
-    },
-    {
-      "video_id": "WyFV6WUmAnw",
-      "title": "ONE PIECE CARD GAME Extra Booster: -ONE PIECE Heroines Edition vol. 2 [EB-05] Trailer 2",
-      "channel_name": "Official Bandai Card Games Channel",
-      "published_at": "2026-09-24T16:00:15+00:00",
-      "video_url": "https://www.youtube.com/watch?v=WyFV6WUmAnw",
-      "format": "EB05",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "ONE PIECE CARD GAME Extra Booster: -ONE PIECE Heroines Edition vol. 2- [EB-05]"
     },
     {
       "video_id": "GIjVngxUhoM",
