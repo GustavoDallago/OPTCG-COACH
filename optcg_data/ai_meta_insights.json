@@ -1,9 +1,17 @@
 {
-  "last_updated": "2026-12-13T13:53:35-03:00",
+  "last_updated": "2026-12-14T15:13:57-03:00",
   "total_channels": 15,
-  "total_insights": 191,
+  "total_insights": 192,
   "videos_by_leader": {
     "spandam": [
+      {
+        "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-13T21:15:55+00:00",
+        "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "Why Do You Hate Spandam? (Hiroshima CS Top 8)",
         "channel_name": "Car D. Kaizoku",
@@ -37,18 +45,6 @@
         "video_url": "https://www.youtube.com/watch?v=07W7DcCeXlU",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "One Piece TCG: Building on a Budget - BY Spandam, an Attrition Style Deck with Life Gain and Removal",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-12-06T21:51:12+00:00",
-        "video_url": "https://www.youtube.com/watch?v=jsK7m_QfBl4",
-        "format": "OP18",
-        "matchups_covered": [
-          "GY Robin",
-          "PB Gunko",
-          "GP Franky"
-        ]
       },
       {
         "title": "NÃO SABE COM O QUE JOGAR EM OP18? ENTÃO ASSISTA ESSE VÍDEO! | Spandam vs. Luffy | One Piece TCG!",
@@ -126,6 +122,14 @@
     ],
     "luffy": [
       {
+        "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-13T21:15:55+00:00",
+        "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "LUFFY CANNOT BE STOPPED (Hiroshima CS Grand Finals)",
         "channel_name": "Car D. Kaizoku",
         "published_at": "2026-12-13T11:00:24+00:00",
@@ -172,14 +176,6 @@
         "channel_name": "Hashtag EMB",
         "published_at": "2026-12-02T19:00:38+00:00",
         "video_url": "https://www.youtube.com/watch?v=gUir1FGH0Ss",
-        "format": "EB06",
-        "matchups_covered": []
-      },
-      {
-        "title": "One Piece TCG: Reviewing More ST-37 and ST-38 Spoilers AND Another New Monkey D Luffy Leader (EB-06)",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-29T21:31:57+00:00",
-        "video_url": "https://www.youtube.com/watch?v=KYfE3VMVhCM",
         "format": "EB06",
         "matchups_covered": []
       },
@@ -467,18 +463,6 @@
     ],
     "yamato": [
       {
-        "title": "One Piece TCG: Testing a Hyper Aggressive GY Yamato Deck in the OP18 Format - Surprisingly Brutal",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-11-28T22:13:02+00:00",
-        "video_url": "https://www.youtube.com/watch?v=m_HpqkZ7mJk",
-        "format": "OP18",
-        "matchups_covered": [
-          "PB Gunko",
-          "GY Robin",
-          "BY Spandam"
-        ]
-      },
-      {
         "title": "This is also my reaction to GY Yamato rotating #onepiecetcg #optcg #onepiece #tcg #luffy",
         "channel_name": "WezaldoTCG",
         "published_at": "2026-11-24T21:04:45+00:00",
@@ -551,6 +535,53 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "vCed-8AmBaw",
+      "title": "TFT SET 19 ROAD TO DIAMOND!!! Maybe some OPTCG later : )",
+      "channel_name": "minhooty",
+      "published_at": "2026-12-14T18:13:17+00:00",
+      "video_url": "https://www.youtube.com/watch?v=vCed-8AmBaw",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "———————————————————"
+    },
+    {
+      "video_id": "mUo_1GUL6vo",
+      "title": "OP18 Week 3 Meta Analysis (Sim & Tournament Data)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-14T18:00:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=mUo_1GUL6vo",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "In this video, we take a look at OP18 data on the sim & recent tournaments! We go over leader performance as well as individual matchups between the leaders! We'll also take a look at some decklist..."
+    },
+    {
+      "video_id": "DCVBJpNjrzM",
+      "title": "​@CyberpunkTCG : Chicago Edgerunner Open Regionals! Top 16 Decks and Legends!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-14T13:00:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=DCVBJpNjrzM",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Egman Event's Cyberpunk Deck Builder & Deck Lists:"
+    },
+    {
+      "video_id": "pDPyCSKBrsk",
+      "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-13T21:15:55+00:00",
+      "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
+      "format": "OP18",
+      "identified_leaders": [
+        "Luffy",
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
     {
       "video_id": "T2n36etcgw4",
       "title": "Draw Bonney gets EVEN MORE draw in EB-06!",
@@ -1519,21 +1550,6 @@
       "summary": "Full Zephagamon Livestream: https://youtube.com/live/5uOoMRPd-94"
     },
     {
-      "video_id": "jRE8rzwuoNY",
-      "title": "RP Luffy May Be The Meta Counter (Beijing 4th Anniv - Top 8)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-05T00:00:01+00:00",
-      "video_url": "https://www.youtube.com/watch?v=jRE8rzwuoNY",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [
-        "Red Purple Luffy"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
       "video_id": "Ieg2drhy4eg",
       "title": "Ranking Every Legend In Rainbow Decks | Cyberpunk TCG Tier List",
       "channel_name": "WezaldoTCG",
@@ -1598,17 +1614,6 @@
       ],
       "matchups_covered": [],
       "summary": "OP18 mal chegou em nossas mesas, e já colocamos todos os decks para testes. Acompanhe a série de OP18 em nosso canal e não fique perdido com qual deck jogar no novo formato!"
-    },
-    {
-      "video_id": "Zb0RxL4lA1c",
-      "title": "I might be too tired for card games #onepiecetcg #onepiececardgame #cardgame",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-04T19:00:33+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Zb0RxL4lA1c",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Full Episode Here: https://youtu.be/k9oRUue9wF0"
     },
     {
       "video_id": "ld-E2dzLJqM",
@@ -1931,23 +1936,6 @@
       ],
       "matchups_covered": [],
       "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
-    },
-    {
-      "video_id": "m_HpqkZ7mJk",
-      "title": "One Piece TCG: Testing a Hyper Aggressive GY Yamato Deck in the OP18 Format - Surprisingly Brutal",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-11-28T22:13:02+00:00",
-      "video_url": "https://www.youtube.com/watch?v=m_HpqkZ7mJk",
-      "format": "OP18",
-      "identified_leaders": [
-        "Yamato"
-      ],
-      "matchups_covered": [
-        "PB Gunko",
-        "GY Robin",
-        "BY Spandam"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "JaHgWOcjvzY",
