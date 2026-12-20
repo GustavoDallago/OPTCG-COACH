@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T05:48:08-03:00",
+  "last_updated": "2026-12-20T06:02:04-03:00",
   "total_channels": 15,
   "total_insights": 191,
   "videos_by_leader": {
@@ -114,17 +114,21 @@
     ],
     "luffy": [
       {
-        "title": "One Piece TCG: Match Analysis and Breakdown, U Rocks VS RG Luffy (Hiroshima Regional, East OP-18)",
+        "title": "One Piece TCG: Testing the New RU Luffy Leader and Full ST37 Starter Deck Review - Solid Aggro Deck",
         "channel_name": "The Vv Theory",
-        "published_at": "2026-12-18T21:33:40+00:00",
-        "video_url": "https://www.youtube.com/watch?v=FC8-coke02s",
-        "format": "OP18",
-        "matchups_covered": []
+        "published_at": "2026-12-19T21:39:05+00:00",
+        "video_url": "https://www.youtube.com/watch?v=uNSh6cOY29g",
+        "format": "",
+        "matchups_covered": [
+          "PB Gunko",
+          "BY Spandm",
+          "GP Franky"
+        ]
       },
       {
         "title": "One Piece Card Game: ST37 Luffy! Testing and Ranked Games!",
         "channel_name": "TheEgman",
-        "published_at": "2026-12-18T18:43:08+00:00",
+        "published_at": "2026-12-19T10:15:38+00:00",
         "video_url": "https://www.youtube.com/watch?v=M_bmlXUUXJo",
         "format": "",
         "matchups_covered": []
@@ -323,14 +327,6 @@
         "video_url": "https://www.youtube.com/watch?v=2vG3kJ2mapI",
         "format": "",
         "matchups_covered": []
-      },
-      {
-        "title": "🪽Duelo de Dragões Celestiais: Imu vs Saint Gunko! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-29T13:00:28+00:00",
-        "video_url": "https://www.youtube.com/watch?v=aDU2GDSvNa0",
-        "format": "OP18",
-        "matchups_covered": []
       }
     ],
     "law": [
@@ -456,6 +452,16 @@
         "matchups_covered": []
       }
     ],
+    "shanks": [
+      {
+        "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
+        "channel_name": "Hashtag EMB",
+        "published_at": "2026-12-19T16:30:23+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
+        "format": "EB06",
+        "matchups_covered": []
+      }
+    ],
     "teach": [
       {
         "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
@@ -464,20 +470,6 @@
         "video_url": "https://www.youtube.com/watch?v=07W7DcCeXlU",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "One Piece TCG: Revisiting OP-09 Marshall D Teach in the OP-18 Format, Testing the New Support",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-12-04T21:20:11+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Kz713kuFrSc",
-        "format": "OP09",
-        "matchups_covered": [
-          "PB Gunko 1",
-          "PB Gunko 2",
-          "GP Franky 1",
-          "GP Franky 2",
-          "U Buggy"
-        ]
       }
     ],
     "kuzan": [
@@ -502,6 +494,104 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "uNSh6cOY29g",
+      "title": "One Piece TCG: Testing the New RU Luffy Leader and Full ST37 Starter Deck Review - Solid Aggro Deck",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-19T21:39:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=uNSh6cOY29g",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [
+        "PB Gunko",
+        "BY Spandm",
+        "GP Franky"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "1cOKaPenbUw",
+      "title": "Naruto Card Game: Starter Deck and Set 1 Leaders Revealed and Announced!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-19T18:00:06+00:00",
+      "video_url": "https://www.youtube.com/watch?v=1cOKaPenbUw",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Naruto Card Game Deck Builder: https://deckbuilder.egmanevents.com/naruto/cards"
+    },
+    {
+      "video_id": "LqWyqZ68mlg",
+      "title": "Gundam Card Game: GCG NEXT STRATEGY 2027 Watch Party",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-19T16:31:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=LqWyqZ68mlg",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
+    },
+    {
+      "video_id": "Xe7c-9BtqCo",
+      "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-19T16:30:23+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
+      "format": "EB06",
+      "identified_leaders": [
+        "Shanks"
+      ],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "uXPrKciReG8",
+      "title": "Introducing, Mr. Tier 0",
+      "channel_name": "iKailaKai",
+      "published_at": "2026-12-19T15:36:47+00:00",
+      "video_url": "https://www.youtube.com/watch?v=uXPrKciReG8",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "How much of a meta threat is Blue Black Crocodile?"
+    },
+    {
+      "video_id": "nK3IEWsy9XM",
+      "title": "🔴 Discutindo as novidades de EB06! One Piece Card Game",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-19T13:26:31+00:00",
+      "video_url": "https://www.youtube.com/watch?v=nK3IEWsy9XM",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+    },
+    {
+      "video_id": "m8z44FtdPKs",
+      "title": "🎪A palhaçada é forte demais para Gunko? One Piece OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "video_url": "https://www.youtube.com/watch?v=m8z44FtdPKs",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+    },
+    {
+      "video_id": "M_bmlXUUXJo",
+      "title": "One Piece Card Game: ST37 Luffy! Testing and Ranked Games!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-19T10:15:38+00:00",
+      "video_url": "https://www.youtube.com/watch?v=M_bmlXUUXJo",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [],
+      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
+    },
     {
       "video_id": "qC2YacRSINA",
       "title": "Digimon Alysion Daily: LAST TRY! Tamer Cup WarGreymon Round 2!",
@@ -547,17 +637,6 @@
       "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
-      "video_id": "LqWyqZ68mlg",
-      "title": "Gundam Card Game: GCG NEXT STRATEGY 2027 Watch Party",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-19T00:21:13+00:00",
-      "video_url": "https://www.youtube.com/watch?v=LqWyqZ68mlg",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
-    },
-    {
       "video_id": "JkwcJu7nKHY",
       "title": "​@CyberpunkTCG : Encrypted Legends! Chicago Edgerunner Open Regionals Deck Lists!",
       "channel_name": "TheEgman",
@@ -585,17 +664,6 @@
       "channel_name": "Café Com One Piece",
       "published_at": "2026-12-18T22:32:48+00:00",
       "video_url": "https://www.youtube.com/watch?v=3wDIOkn7IDk",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
-    },
-    {
-      "video_id": "nK3IEWsy9XM",
-      "title": "🔴 Discutindo as novidades de EB06! One Piece Card Game",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-18T22:30:55+00:00",
-      "video_url": "https://www.youtube.com/watch?v=nK3IEWsy9XM",
       "format": "EB06",
       "identified_leaders": [],
       "matchups_covered": [],
@@ -637,19 +705,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "M_bmlXUUXJo",
-      "title": "One Piece Card Game: ST37 Luffy! Testing and Ranked Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-18T18:43:08+00:00",
-      "video_url": "https://www.youtube.com/watch?v=M_bmlXUUXJo",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
     },
     {
       "video_id": "tExBGorx44c",
@@ -1009,17 +1064,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Check out Ultimate Guard here:"
-    },
-    {
-      "video_id": "Ir8WyCxEdeU",
-      "title": "One Piece Card Game: @cartamagica_tv  @versusgamesfl OP18 Regionals! Top 32 Deck Lists!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-15T16:00:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Ir8WyCxEdeU",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://deckbuilder.egmanevents.com/optcg/tournaments?format=OP18"
     },
     {
       "video_id": "f0tikqE8JHo",
@@ -1640,17 +1684,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "eF8mxRus-4U",
-      "title": "EB-06 Playtesting! Return of Jinbe?!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-08T11:14:13+00:00",
-      "video_url": "https://www.youtube.com/watch?v=eF8mxRus-4U",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
       "video_id": "SLNfXwlRXIU",
       "title": "One Piece TCG: Meta Watch Monday - Blue and Purple Staying Strong, but Yellow is Picking up Steam",
       "channel_name": "The Vv Theory",
@@ -1840,25 +1873,6 @@
       "summary": "need money"
     },
     {
-      "video_id": "Kz713kuFrSc",
-      "title": "One Piece TCG: Revisiting OP-09 Marshall D Teach in the OP-18 Format, Testing the New Support",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-04T21:20:11+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Kz713kuFrSc",
-      "format": "OP09",
-      "identified_leaders": [
-        "Teach"
-      ],
-      "matchups_covered": [
-        "PB Gunko 1",
-        "PB Gunko 2",
-        "GP Franky 1",
-        "GP Franky 2",
-        "U Buggy"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
       "video_id": "e8zd09HDRe4",
       "title": "Analisando o meta de OP18!! - PT-BR",
       "channel_name": "Onepiececardgamebr",
@@ -2016,19 +2030,6 @@
       ],
       "matchups_covered": [],
       "summary": "My twitter:"
-    },
-    {
-      "video_id": "aDU2GDSvNa0",
-      "title": "🪽Duelo de Dragões Celestiais: Imu vs Saint Gunko! One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-29T13:00:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=aDU2GDSvNa0",
-      "format": "OP18",
-      "identified_leaders": [
-        "Saint Gunko"
-      ],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
       "video_id": "mtudDC7M_R0",
@@ -2604,17 +2605,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "How to play: https://youtu.be/UmrxMPYGDXo"
-    },
-    {
-      "video_id": "qyHNecKusR4",
-      "title": "i'm sorry, i failed you",
-      "channel_name": "iKailaKai",
-      "published_at": "2026-10-22T15:50:24+00:00",
-      "video_url": "https://www.youtube.com/watch?v=qyHNecKusR4",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Do we just suck or is this deck actually chopped"
     },
     {
       "video_id": "iO9E4aVkG_E",
