@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T06:02:04-03:00",
+  "last_updated": "2026-12-21T07:03:43-03:00",
   "total_channels": 15,
   "total_insights": 191,
   "videos_by_leader": {
@@ -207,6 +207,14 @@
       }
     ],
     "nami": [
+      {
+        "title": "Reprint EB02 Nami searcher finalmente! One Piece Card Game #optcg #onepiecetcg #eb06 #nami",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-20T12:00:33+00:00",
+        "video_url": "https://www.youtube.com/watch?v=CuUbMKc-27o",
+        "format": "EB02",
+        "matchups_covered": []
+      },
       {
         "title": "Heroines Winner Nami in hand! #optcg #nami #eb05",
         "channel_name": "minhooty",
@@ -494,6 +502,74 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "42mHA-_gVnM",
+      "title": "Gundam Card Game: GCG NEXT STRATEGY 2027 Watch Party",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-21T08:27:18+00:00",
+      "video_url": "https://www.youtube.com/watch?v=42mHA-_gVnM",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
+    },
+    {
+      "video_id": "B8cPtlBOBDY",
+      "title": "One Piece TCG: Truck Talk & Yap Session - Discussing Some Random Topics I had on my Mind, Real Talk",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-20T22:17:27+00:00",
+      "video_url": "https://www.youtube.com/watch?v=B8cPtlBOBDY",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "TcpyK6AM68s",
+      "title": "OP18 Week 4 Meta Analysis (Sim & Tournament Data)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-20T18:00:01+00:00",
+      "video_url": "https://www.youtube.com/watch?v=TcpyK6AM68s",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "In this video, we take a look at OP18 data on the sim & recent tournaments! We go over leader performance as well as individual matchups between the leaders! We'll also take a look at some decklist..."
+    },
+    {
+      "video_id": "mfUkKGRSbJs",
+      "title": "How I won my store treasure cup with Gunko!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-20T15:30:26+00:00",
+      "video_url": "https://www.youtube.com/watch?v=mfUkKGRSbJs",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "CuUbMKc-27o",
+      "title": "Reprint EB02 Nami searcher finalmente! One Piece Card Game #optcg #onepiecetcg #eb06 #nami",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-20T12:00:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=CuUbMKc-27o",
+      "format": "EB02",
+      "identified_leaders": [
+        "Nami"
+      ],
+      "matchups_covered": [],
+      "summary": "Obrigado Bandai por nos disponibilizar um reprint da carta com apenas 1 ano e meio do lançamento! 🙏"
+    },
+    {
+      "video_id": "wK1XqOarSrI",
+      "title": "Mytragor mudou 8 cartas: buffs, nerfs e o novo visual",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-20T10:49:36+00:00",
+      "video_url": "https://www.youtube.com/watch?v=wK1XqOarSrI",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "O Executor ficou mais caro, o Ranza passou a afetar só aliados de custo até 3 e as cartas de Mytragor ganharam um visual novo. Mostro o antes e depois, os spoilers de cartas e artes e os oito ajust..."
+    },
     {
       "video_id": "uNSh6cOY29g",
       "title": "One Piece TCG: Testing the New RU Luffy Leader and Full ST37 Starter Deck Review - Solid Aggro Deck",
@@ -860,7 +936,7 @@
       "format": "OP14",
       "identified_leaders": [],
       "matchups_covered": [],
-      "summary": "Testei o ST-38, o starter deck do Crocodile e da Baroque Works. Ele é o \"competitivo\" da dupla de STs? Vale comprar dois e montar para o semanal? Minha resposta sincera está no vídeo."
+      "summary": "📌 Sobre o frete da CardTrader para o Brasil: as “quase 500 cartas” citadas no vídeo são uma referência, não um limite garantido. A quantidade depende do peso e da modalidade disponível. Confira o v..."
     },
     {
       "video_id": "4a5_82hLFP4",
@@ -1022,17 +1098,6 @@
       "summary": "Deck List Code: 100293289"
     },
     {
-      "video_id": "W_o23EiMfxY",
-      "title": "Maybe Bancholeomon isn't that Consistent #digimonalysion #digimoncardgame #digimon",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-16T04:12:56+00:00",
-      "video_url": "https://www.youtube.com/watch?v=W_o23EiMfxY",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Full Livestream (of Mostly not this deck LOL): https://youtube.com/live/Xrmmf72w6XI"
-    },
-    {
       "video_id": "NjI_F7nCg2c",
       "title": "One Piece TCG: Market Watch December 15th, 2026 - OP18 and OP17s Prices Look Very Affordable Overall",
       "channel_name": "The Vv Theory",
@@ -1052,7 +1117,7 @@
       "format": "EB06",
       "identified_leaders": [],
       "matchups_covered": [],
-      "summary": "A Bandai abriu uma pesquisa oficial sobre a distribuição na América Latina, e o Brasil está incluído! É a nossa chance de ser ouvido: leva uns 15 minutos."
+      "summary": "📌 Sobre o frete da CardTrader para o Brasil: as “quase 500 cartas” citadas no vídeo são uma referência, não um limite garantido. A quantidade depende do peso e da modalidade disponível. Confira o v..."
     },
     {
       "video_id": "5qzphfRhYjY",
@@ -1525,19 +1590,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "mDIJ4RtPw24",
-      "title": "Luffy ST-37 vale a pena? Testei o deck de Alabasta | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-10T15:30:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=mDIJ4RtPw24",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "Testei o ST-37 do Luffy de Alabasta, o starter deck vermelho e azul do One Piece TCG, em duas partidas usando só cartas do produto. Mostro a decklist inicial, como funciona o líder Monkey.D.Luffy e..."
-    },
-    {
       "video_id": "6ZrFP2izT2c",
       "title": "Cracking EB05 Heroine's Packs One Piece TCG",
       "channel_name": "AkemiTCG",
@@ -1673,17 +1725,6 @@
       "summary": "In this video, we take a look at the two new ST37 and ST38 Starter Decks, give our thoughts on the cards, and look at lists people are trying out with them to improve the decks."
     },
     {
-      "video_id": "3mQIZMma_SQ",
-      "title": "Jinbe FINALLY returns with the NEW EB-06 Arlong!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-08T16:00:30+00:00",
-      "video_url": "https://www.youtube.com/watch?v=3mQIZMma_SQ",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "SLNfXwlRXIU",
       "title": "One Piece TCG: Meta Watch Monday - Blue and Purple Staying Strong, but Yellow is Picking up Steam",
       "channel_name": "The Vv Theory",
@@ -1790,19 +1831,6 @@
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
-      "video_id": "Cbz1A_2Hm9Q",
-      "title": "The Counter To The Meta Counter (Tokyo #2 CS Top 4)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-06T12:30:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Cbz1A_2Hm9Q",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Green Purple Franky"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
       "video_id": "4Zuj0APh9cM",
       "title": "How One SUPER Deck Saved The One Piece Card Game",
       "channel_name": "iKailaKai",
@@ -1812,17 +1840,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Regardless, I will be playing Gunko."
-    },
-    {
-      "video_id": "kubuomLQaqk",
-      "title": "One Piece TCG: Discussing The New EB-06 Spoilers - Absolutely Wild Character Effects Coming Our Way",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-05T22:33:15+00:00",
-      "video_url": "https://www.youtube.com/watch?v=kubuomLQaqk",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "oG6Vq-UFcXE",
@@ -2006,17 +2023,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "#onepiecetcg #optcg"
-    },
-    {
-      "video_id": "qUDXBui8P0k",
-      "title": "🔴 Copa Café #10 AO VIVO! One Piece Card Game OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-29T22:33:30+00:00",
-      "video_url": "https://www.youtube.com/watch?v=qUDXBui8P0k",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Ingressos Copa Café #10"
     },
     {
       "video_id": "4ETi3UmYWxo",
