@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T07:03:43-03:00",
+  "last_updated": "2026-12-22T06:42:39-03:00",
   "total_channels": 15,
-  "total_insights": 191,
+  "total_insights": 192,
   "videos_by_leader": {
     "spandam": [
       {
@@ -242,45 +242,33 @@
         "matchups_covered": []
       }
     ],
-    "buggy": [
+    "shanks": [
       {
-        "title": "Aprenda a Jogar de BUGGY com PROPLAYER! Decklist Cross Guild ft. @BorgesTCG | One Piece Card Game",
+        "title": "Abri a BISNAGUINHA do Shanks! Vale a pena? | One Piece TCG #Shorts",
         "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-16T15:00:40+00:00",
-        "video_url": "https://www.youtube.com/watch?v=dzmgYkAHe14",
-        "format": "OP09",
-        "matchups_covered": [
-          "Law vermelho"
-        ]
-      },
-      {
-        "title": "Buggy Players Should Be Afraid (Tokyo #1 CS Grand Finals)",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-12-10T18:00:01+00:00",
-        "video_url": "https://www.youtube.com/watch?v=IuDBmTbwH-o",
-        "format": "",
-        "matchups_covered": [
-          "Blue Buggy"
-        ]
-      },
-      {
-        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-04T13:00:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
-        "format": "OP18",
+        "published_at": "2026-12-21T22:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=93vYlpuCTcY",
+        "format": "OP17",
         "matchups_covered": []
       },
       {
-        "title": "Boa Double Pack Tin Hits! #op17 #buggy #optcg",
-        "channel_name": "minhooty",
-        "published_at": "2026-10-31T22:43:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=zEEe6tF5cxY",
-        "format": "OP17",
+        "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
+        "channel_name": "Hashtag EMB",
+        "published_at": "2026-12-19T16:30:23+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
+        "format": "EB06",
         "matchups_covered": []
       }
     ],
     "franky": [
+      {
+        "title": "⚫ Teach consegue parar o agressivo Franky? One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-21T13:00:14+00:00",
+        "video_url": "https://www.youtube.com/watch?v=XPcl665-0eQ",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "O deck mais caro ganha mais? Franky x Rocks no One Piece TCG",
         "channel_name": "Mestre Arty TCG",
@@ -334,6 +322,36 @@
         "published_at": "2026-12-12T02:55:43+00:00",
         "video_url": "https://www.youtube.com/watch?v=2vG3kJ2mapI",
         "format": "",
+        "matchups_covered": []
+      }
+    ],
+    "buggy": [
+      {
+        "title": "Aprenda a Jogar de BUGGY com PROPLAYER! Decklist Cross Guild ft. @BorgesTCG | One Piece Card Game",
+        "channel_name": "Mestre Arty TCG",
+        "published_at": "2026-12-16T15:00:40+00:00",
+        "video_url": "https://www.youtube.com/watch?v=dzmgYkAHe14",
+        "format": "OP09",
+        "matchups_covered": [
+          "Law vermelho"
+        ]
+      },
+      {
+        "title": "Buggy Players Should Be Afraid (Tokyo #1 CS Grand Finals)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-10T18:00:01+00:00",
+        "video_url": "https://www.youtube.com/watch?v=IuDBmTbwH-o",
+        "format": "",
+        "matchups_covered": [
+          "Blue Buggy"
+        ]
+      },
+      {
+        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-04T13:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
+        "format": "OP18",
         "matchups_covered": []
       }
     ],
@@ -410,14 +428,6 @@
     ],
     "robin": [
       {
-        "title": "🪞 Mirror match entre 🟢🟡Nico Robin! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-30T13:00:16+00:00",
-        "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
-        "format": "OP18",
-        "matchups_covered": []
-      },
-      {
         "title": "This Robin List Has No Weaknesses!",
         "channel_name": "WezaldoTCG",
         "published_at": "2026-10-21T15:00:20+00:00",
@@ -460,22 +470,12 @@
         "matchups_covered": []
       }
     ],
-    "shanks": [
-      {
-        "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
-        "channel_name": "Hashtag EMB",
-        "published_at": "2026-12-19T16:30:23+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
-        "format": "EB06",
-        "matchups_covered": []
-      }
-    ],
     "teach": [
       {
-        "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
+        "title": "⚫ Teach consegue parar o agressivo Franky? One Piece OP18",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-07T13:00:00+00:00",
-        "video_url": "https://www.youtube.com/watch?v=07W7DcCeXlU",
+        "published_at": "2026-12-21T13:00:14+00:00",
+        "video_url": "https://www.youtube.com/watch?v=XPcl665-0eQ",
         "format": "OP18",
         "matchups_covered": []
       }
@@ -489,29 +489,171 @@
         "format": "OP18",
         "matchups_covered": []
       }
-    ],
-    "nico robin": [
-      {
-        "title": "🪞 Mirror match entre 🟢🟡Nico Robin! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-11-30T13:00:16+00:00",
-        "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
-        "format": "OP18",
-        "matchups_covered": []
-      }
     ]
   },
   "latest_videos": [
     {
+      "video_id": "G6Xntt8L_1s",
+      "title": "Come join my EB-06 tournament!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-22T07:01:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=G6Xntt8L_1s",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
+    },
+    {
       "video_id": "42mHA-_gVnM",
-      "title": "Gundam Card Game: GCG NEXT STRATEGY 2027 Watch Party",
+      "title": "Digimon Alysion Daily: WarGreymon Tamer Cup Final Round!",
       "channel_name": "TheEgman",
-      "published_at": "2026-12-21T08:27:18+00:00",
+      "published_at": "2026-12-22T04:30:25+00:00",
       "video_url": "https://www.youtube.com/watch?v=42mHA-_gVnM",
       "format": "",
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "LP Player: https://www.ldplayer.net/?n=91205"
+    },
+    {
+      "video_id": "-50r_lq_XnM",
+      "title": "so many errors lately :( wth #optcg #st37",
+      "channel_name": "minhooty",
+      "published_at": "2026-12-22T02:52:25+00:00",
+      "video_url": "https://www.youtube.com/watch?v=-50r_lq_XnM",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Analise de deck e gameplay."
+    },
+    {
+      "video_id": "Mw5VTjQH2Ww",
+      "title": "When a bad hand gets WORSE ( but you still don't give-up ) #digimonalysion #digimoncardgame #digimon",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-22T02:46:35+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Mw5VTjQH2Ww",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Full Livestream: https://youtube.com/live/42mHA-_gVnM"
+    },
+    {
+      "video_id": "KojbZCWSNPA",
+      "title": "CyberpunkTCG: Edgerunner Open Regional Testing w/ @freshlobster",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-22T00:29:11+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KojbZCWSNPA",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out @freshlobster BBG Masterclass: https://metafy.gg/@freshlobster"
+    },
+    {
+      "video_id": "BvPr4XgXw2w",
+      "title": "Rocking The Trigger Boy (Shanghai Flame Flame Fruit Round 2)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-22T00:00:09+00:00",
+      "video_url": "https://www.youtube.com/watch?v=BvPr4XgXw2w",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Black Yellow Spandam"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "93vYlpuCTcY",
+      "title": "Abri a BISNAGUINHA do Shanks! Vale a pena? | One Piece TCG #Shorts",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-21T22:00:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=93vYlpuCTcY",
+      "format": "OP17",
+      "identified_leaders": [
+        "Shanks"
+      ],
+      "matchups_covered": [],
+      "summary": "A mini lata do Shanks traz 2 boosters da OP-17, a promo do Shanks (que não é aleatória) e a própria lata de metal. Abri os boosters e veio até um Kaido. Fiz a conta: a lata sai por uns R$ 100 e só ..."
+    },
+    {
+      "video_id": "aQIJnVXGY0I",
+      "title": "EB06, Lux e Doutor Destino: o último Morgans News de 2026",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-21T22:00:27+00:00",
+      "video_url": "https://www.youtube.com/watch?v=aQIJnVXGY0I",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Último Morgans News de 2026! Bora fechar o ano com spoilers da EB06 de One Piece, Lux e Singed em Riftbound: Legacy e o Doutor Destino no bloco de Magic × Marvel. Também tem os decks de demonstraçã..."
+    },
+    {
+      "video_id": "pBg89UY4i3U",
+      "title": "One Piece TCG: Meta Watch Monday (OP18) - It Looks Like Blue and Purple are Starting to Take Over",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-21T21:45:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=pBg89UY4i3U",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "XfEtDXgkKZo",
+      "title": "Ele estava afiadíssimo nas respostas! 😱✅#onepiece #onepiecetcg #cartinhas #optcg",
+      "channel_name": "tcgBR",
+      "published_at": "2026-12-21T21:00:40+00:00",
+      "video_url": "https://www.youtube.com/watch?v=XfEtDXgkKZo",
+      "format": "OP17",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🛒 Garanta seus cards nos melhores preços:"
+    },
+    {
+      "video_id": "4Hv1KT4Xm6k",
+      "title": "Digimon Alysion: 5-0 Plutomon! WarGreymon Tamer Cup Deck Lists and Gameplay!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-21T19:19:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=4Hv1KT4Xm6k",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Builder: https://deckbuilder.egmanevents.com/alysion/cards"
+    },
+    {
+      "video_id": "mf3q8TD842I",
+      "title": "Blue Sure Has Changed (Shanghai Flame Flame Fruit Round 1)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-21T18:00:21+00:00",
+      "video_url": "https://www.youtube.com/watch?v=mf3q8TD842I",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "IpJdEblv3_U",
+      "title": "CyberpunkTCG: Edgerunner Open Regional Testing w/ @freshlobster",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-21T16:09:00+00:00",
+      "video_url": "https://www.youtube.com/watch?v=IpJdEblv3_U",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out @freshlobster BBG Masterclass: https://metafy.gg/@freshlobster"
+    },
+    {
+      "video_id": "XPcl665-0eQ",
+      "title": "⚫ Teach consegue parar o agressivo Franky? One Piece OP18",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-21T13:00:14+00:00",
+      "video_url": "https://www.youtube.com/watch?v=XPcl665-0eQ",
+      "format": "OP18",
+      "identified_leaders": [
+        "Teach",
+        "Franky"
+      ],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
       "video_id": "B8cPtlBOBDY",
@@ -980,28 +1122,6 @@
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
-      "video_id": "dtLZVjrR1sc",
-      "title": "​@CyberpunkTCG : Triple Color Deck Lists! Overview and Gameplay with @TamCardwell",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-16T21:00:03+00:00",
-      "video_url": "https://www.youtube.com/watch?v=dtLZVjrR1sc",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Egman Event's Cyberpunk Deck Builder & Deck Lists:"
-    },
-    {
-      "video_id": "p73j98fHvKk",
-      "title": "CyberpunkTCG: Post-Chicago EOR! Winning Deck List Testing!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-16T20:57:33+00:00",
-      "video_url": "https://www.youtube.com/watch?v=p73j98fHvKk",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
-    },
-    {
       "video_id": "aH34bF4UL0I",
       "title": "🏴‍☠️ SERÁ QUE ELE PASSA NO DESAFIO?❓ #onepiece #onepiecetcg #optcg #cartinhas",
       "channel_name": "tcgBR",
@@ -1011,17 +1131,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "MUCqze1QX_Q",
-      "title": "Losing To Double Hammer Spark Lobomon #digimonalysion #digimoncardgame #digimon",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-16T20:07:19+00:00",
-      "video_url": "https://www.youtube.com/watch?v=MUCqze1QX_Q",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Full Livestream: https://youtube.com/live/ApZOdanfV00"
     },
     {
       "video_id": "t0QeXfMDdKU",
@@ -1085,17 +1194,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
-      "video_id": "Xrmmf72w6XI",
-      "title": "Digimon Alysion Daily: WarGreymon Cup! 5 Win Attemps!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-16T05:06:47+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Xrmmf72w6XI",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck List Code: 100293289"
     },
     {
       "video_id": "NjI_F7nCg2c",
@@ -1507,17 +1605,6 @@
       "summary": "Check out Ultimate Guard here:"
     },
     {
-      "video_id": "kRjmY4nPcn4",
-      "title": "Decks baratos para começar no One Piece TCG (a partir de R$ 50)",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-11T15:00:22+00:00",
-      "video_url": "https://www.youtube.com/watch?v=kRjmY4nPcn4",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Quer começar no One Piece TCG gastando pouco? Eu separei decks baratos para iniciantes, com pelo menos uma lista de cada cor e opções na faixa dos R$ 50. Mostro como jogam líderes como Karoo, Shank..."
-    },
-    {
       "video_id": "rqZ5y4awXV8",
       "title": "Essas perguntas só quem assistiu o anime vai saber! 😲 #shorts #onepiece #onepiectcg",
       "channel_name": "tcgBR",
@@ -1527,17 +1614,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "E_jXRLJlZB0",
-      "title": "TESTANDO O ST-38 AO VIVO! Crocodile e a Baroque Works | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-11T07:28:40+00:00",
-      "video_url": "https://www.youtube.com/watch?v=E_jXRLJlZB0",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Agora é a vez do Crocodile! Vou testar o ST-38 ao vivo e mostrar como a Baroque Works joga: o que procurar na mão inicial e quando vale nocautear um personagem seu pra ativar seus efeitos."
     },
     {
       "video_id": "X9Z-qvCyryc",
@@ -1679,17 +1755,6 @@
       "summary": "#onepiecetcg #optcg"
     },
     {
-      "video_id": "xfKIW1yNfC0",
-      "title": "Beating scrubs with Newgate in Chinoize cup!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-09T09:51:57+00:00",
-      "video_url": "https://www.youtube.com/watch?v=xfKIW1yNfC0",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
       "video_id": "v8ML0Yt_uN4",
       "title": "One Piece TCG: Hot Take Tuesday - \"There is Too Much Card Draw in the Game Now\"",
       "channel_name": "The Vv Theory",
@@ -1747,17 +1812,6 @@
       "summary": "🛒 Garanta seus cards nos melhores preços:"
     },
     {
-      "video_id": "Nlj5FeX-WqA",
-      "title": "OP18 Week 2 Meta Analysis (Sim & Tournament Data)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-07T18:00:32+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Nlj5FeX-WqA",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we take a look at OP18 data on the sim & recent tournaments! We go over leader performance as well as individual matchups between the leaders! We'll also take a look at some decklist..."
-    },
-    {
       "video_id": "07W7DcCeXlU",
       "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
       "channel_name": "Café Com One Piece",
@@ -1790,23 +1844,6 @@
       "summary": "#onepiecetcg #optcg"
     },
     {
-      "video_id": "jsK7m_QfBl4",
-      "title": "One Piece TCG: Building on a Budget - BY Spandam, an Attrition Style Deck with Life Gain and Removal",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-06T21:51:12+00:00",
-      "video_url": "https://www.youtube.com/watch?v=jsK7m_QfBl4",
-      "format": "OP18",
-      "identified_leaders": [
-        "Spandam"
-      ],
-      "matchups_covered": [
-        "GY Robin",
-        "PB Gunko",
-        "GP Franky"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
       "video_id": "CnMSBe2_X3U",
       "title": "Tutorial completo de Naruto Card Game na CCXP!",
       "channel_name": "Café Com One Piece",
@@ -1816,19 +1853,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "👍 Curta, compartilhe e inscreva-se para mais conteúdos de One Piece Card Game!"
-    },
-    {
-      "video_id": "DJ7iPRPQ9X8",
-      "title": "Yet Another Meta Shift?! (Tokyo #2 CS Grand Finals)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-06T13:00:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=DJ7iPRPQ9X8",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Yellow Enel"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
       "video_id": "4Zuj0APh9cM",
@@ -1998,20 +2022,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "(This was filmed before the release of the set, hence the proxies)"
-    },
-    {
-      "video_id": "hOmnp2qQKeI",
-      "title": "🪞 Mirror match entre 🟢🟡Nico Robin! One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-11-30T13:00:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=hOmnp2qQKeI",
-      "format": "OP18",
-      "identified_leaders": [
-        "Robin",
-        "Nico Robin"
-      ],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
       "video_id": "GstLxGC6aDs",
@@ -2495,19 +2505,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Bringing back a beloved series. Should I do one of these per set?"
-    },
-    {
-      "video_id": "zEEe6tF5cxY",
-      "title": "Boa Double Pack Tin Hits! #op17 #buggy #optcg",
-      "channel_name": "minhooty",
-      "published_at": "2026-10-31T22:43:29+00:00",
-      "video_url": "https://www.youtube.com/watch?v=zEEe6tF5cxY",
-      "format": "OP17",
-      "identified_leaders": [
-        "Buggy"
-      ],
-      "matchups_covered": [],
-      "summary": "Analise de deck e gameplay."
     },
     {
       "video_id": "E_G1gh9vUmo",
