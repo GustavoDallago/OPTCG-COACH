@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T06:42:39-03:00",
+  "last_updated": "2026-12-23T06:24:41-03:00",
   "total_channels": 15,
-  "total_insights": 192,
+  "total_insights": 191,
   "videos_by_leader": {
     "spandam": [
       {
@@ -102,17 +102,19 @@
         "video_url": "https://www.youtube.com/watch?v=fSl5NVWJ6wQ",
         "format": "",
         "matchups_covered": []
-      },
-      {
-        "title": "RY Bonney Heroines Cup Winner List EB05 One Piece",
-        "channel_name": "AkemiTCG",
-        "published_at": "2026-11-10T05:00:18+00:00",
-        "video_url": "https://www.youtube.com/watch?v=fIkJgrJ_bi0",
-        "format": "EB05",
-        "matchups_covered": []
       }
     ],
     "luffy": [
+      {
+        "title": "Put Some Respect On Luffy's Name (Shanghai Flame Flame Fruit Round 4)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-23T00:00:12+00:00",
+        "video_url": "https://www.youtube.com/watch?v=xa7CogTv5II",
+        "format": "",
+        "matchups_covered": [
+          "Red Purple Luffy"
+        ]
+      },
       {
         "title": "One Piece TCG: Testing the New RU Luffy Leader and Full ST37 Starter Deck Review - Solid Aggro Deck",
         "channel_name": "The Vv Theory",
@@ -140,16 +142,6 @@
         "video_url": "https://www.youtube.com/watch?v=fICeOLXNdjA",
         "format": "",
         "matchups_covered": []
-      },
-      {
-        "title": "LUFFY CANNOT BE STOPPED (Hiroshima CS Grand Finals)",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-12-13T11:00:24+00:00",
-        "video_url": "https://www.youtube.com/watch?v=DQWbUd0XM8E",
-        "format": "",
-        "matchups_covered": [
-          "Red Green Luffy"
-        ]
       },
       {
         "title": "Final surpreendente, Luffy IMPEL DOWN DE VOLTA!! - PT-BR",
@@ -220,24 +212,6 @@
         "channel_name": "minhooty",
         "published_at": "2026-11-07T07:45:31+00:00",
         "video_url": "https://www.youtube.com/watch?v=83vdFuNIbV4",
-        "format": "EB05",
-        "matchups_covered": []
-      }
-    ],
-    "pudding": [
-      {
-        "title": "Pudding enfrenta o rei do meta!! - Regional Japão!!",
-        "channel_name": "Onepiececardgamebr",
-        "published_at": "2026-11-07T21:00:35+00:00",
-        "video_url": "https://www.youtube.com/watch?v=2G_mZL2N4M8",
-        "format": "OP17",
-        "matchups_covered": []
-      },
-      {
-        "title": "EB05 Pudding SP! #optcg #pudding #eb05",
-        "channel_name": "minhooty",
-        "published_at": "2026-11-04T18:21:23+00:00",
-        "video_url": "https://www.youtube.com/watch?v=H62b7q6ds_0",
         "format": "EB05",
         "matchups_covered": []
       }
@@ -355,18 +329,6 @@
         "matchups_covered": []
       }
     ],
-    "law": [
-      {
-        "title": "DECK LAW VERMELHO OP-14: O Melhor Custo-Benefício do Meta! ft. @BorgesTCG | One Piece TCG",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-12T13:00:12+00:00",
-        "video_url": "https://www.youtube.com/watch?v=z1qzM7P0WR0",
-        "format": "OP14",
-        "matchups_covered": [
-          "Franky"
-        ]
-      }
-    ],
     "blackbeard": [
       {
         "title": "(OP18) Blackbeard Is The Answer",
@@ -462,6 +424,14 @@
     ],
     "enel": [
       {
+        "title": "Estamos na OP18? 🟣Enel vs Teach ⚫! One Piece",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-22T13:00:03+00:00",
+        "video_url": "https://www.youtube.com/watch?v=HB8s-ro_q00",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "Yellow Enel Is Back Post Mihawk Ban!",
         "channel_name": "WezaldoTCG",
         "published_at": "2026-10-14T15:00:01+00:00",
@@ -472,10 +442,10 @@
     ],
     "teach": [
       {
-        "title": "⚫ Teach consegue parar o agressivo Franky? One Piece OP18",
+        "title": "Estamos na OP18? 🟣Enel vs Teach ⚫! One Piece",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-21T13:00:14+00:00",
-        "video_url": "https://www.youtube.com/watch?v=XPcl665-0eQ",
+        "published_at": "2026-12-22T13:00:03+00:00",
+        "video_url": "https://www.youtube.com/watch?v=HB8s-ro_q00",
         "format": "OP18",
         "matchups_covered": []
       }
@@ -489,9 +459,173 @@
         "format": "OP18",
         "matchups_covered": []
       }
+    ],
+    "pudding": [
+      {
+        "title": "Pudding enfrenta o rei do meta!! - Regional Japão!!",
+        "channel_name": "Onepiececardgamebr",
+        "published_at": "2026-11-07T21:00:35+00:00",
+        "video_url": "https://www.youtube.com/watch?v=2G_mZL2N4M8",
+        "format": "OP17",
+        "matchups_covered": []
+      }
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "x6W5RZkd2Vw",
+      "title": "Join my FREE EB-06 tournament!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-23T06:00:59+00:00",
+      "video_url": "https://www.youtube.com/watch?v=x6W5RZkd2Vw",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Support the stream: https://streamlabs.com/hashtagemb"
+    },
+    {
+      "video_id": "xa7CogTv5II",
+      "title": "Put Some Respect On Luffy's Name (Shanghai Flame Flame Fruit Round 4)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-23T00:00:12+00:00",
+      "video_url": "https://www.youtube.com/watch?v=xa7CogTv5II",
+      "format": "",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [
+        "Red Purple Luffy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "eGIa6xGJppU",
+      "title": "When You Get Sacked One Piece TCG",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-22T23:00:37+00:00",
+      "video_url": "https://www.youtube.com/watch?v=eGIa6xGJppU",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "D6ukUuWsuao",
+      "title": "One Piece TCG: Hot Take Tuesday, Question - \"Which Meta do You Think is Better, Triangle or Jungle?\"",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-22T21:11:45+00:00",
+      "video_url": "https://www.youtube.com/watch?v=D6ukUuWsuao",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Triangle Meta"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "KojbZCWSNPA",
+      "title": "One Piece Card Game: OP18 Chinoize Cup Alabasta Run!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-22T21:01:19+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KojbZCWSNPA",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "7nWnbf2LXh0",
+      "title": "Naruto TCG vai ter 1 milhão de decks demo. E o Brasil?",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-22T20:00:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=7nWnbf2LXh0",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "O Brasil aparece no seletor de regiões da Bandai, mas a distribuição de decks demo ou promo packs por aqui ainda não foi confirmada."
+    },
+    {
+      "video_id": "eZ8-4U9MVNA",
+      "title": "Mirrors Are Weird (Shanghai Flame Flame Fruit Round 3)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-22T18:00:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=eZ8-4U9MVNA",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Red Purple Luffy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "IpJdEblv3_U",
+      "title": "CyberpunkTCG: Edgerunner Open Regional Testing w/ @freshlobster",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-22T17:35:44+00:00",
+      "video_url": "https://www.youtube.com/watch?v=IpJdEblv3_U",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out @freshlobster BBG Masterclass: https://metafy.gg/@freshlobster"
+    },
+    {
+      "video_id": "9Pd69RMveVY",
+      "title": "Você é time Baroque Works ou Mugiwara?👀 #onepiece #onepiececardgame #onepiececardgamebr #onepiecetcg",
+      "channel_name": "Onepiececardgamebr",
+      "published_at": "2026-12-22T17:26:35+00:00",
+      "video_url": "https://www.youtube.com/watch?v=9Pd69RMveVY",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Analise de deck e gameplay."
+    },
+    {
+      "video_id": "uovPdfPmVZo",
+      "title": "Até onde vai o Crocodile do ST-38 no competitivo? | com Dante Saporito",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-22T16:30:39+00:00",
+      "video_url": "https://www.youtube.com/watch?v=uovPdfPmVZo",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Até onde dá pra levar o Crocodile do ST-38 no competitivo? Chamei o Dante Saporito pra gente olhar o que já dá pra tirar das primeiras listas, como o deck encara Buggy e Xebec e quais cartas do sta..."
+    },
+    {
+      "video_id": "tOvp1KMuPss",
+      "title": "How Good is the NEW Lucy Support in EB-06?",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-22T15:45:19+00:00",
+      "video_url": "https://www.youtube.com/watch?v=tOvp1KMuPss",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "nJQYrOmNSuo",
+      "title": "Digimon Alysion: BD05 Release! Day 1 Deck Lists!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-22T15:00:06+00:00",
+      "video_url": "https://www.youtube.com/watch?v=nJQYrOmNSuo",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Builder: https://deckbuilder.egmanevents.com/alysion/cards"
+    },
+    {
+      "video_id": "HB8s-ro_q00",
+      "title": "Estamos na OP18? 🟣Enel vs Teach ⚫! One Piece",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-22T13:00:03+00:00",
+      "video_url": "https://www.youtube.com/watch?v=HB8s-ro_q00",
+      "format": "OP18",
+      "identified_leaders": [
+        "Enel",
+        "Teach"
+      ],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+    },
     {
       "video_id": "G6Xntt8L_1s",
       "title": "Come join my EB-06 tournament!",
@@ -535,17 +669,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Full Livestream: https://youtube.com/live/42mHA-_gVnM"
-    },
-    {
-      "video_id": "KojbZCWSNPA",
-      "title": "CyberpunkTCG: Edgerunner Open Regional Testing w/ @freshlobster",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-22T00:29:11+00:00",
-      "video_url": "https://www.youtube.com/watch?v=KojbZCWSNPA",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out @freshlobster BBG Masterclass: https://metafy.gg/@freshlobster"
     },
     {
       "video_id": "BvPr4XgXw2w",
@@ -629,17 +752,6 @@
         "Blue Buggy"
       ],
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
-      "video_id": "IpJdEblv3_U",
-      "title": "CyberpunkTCG: Edgerunner Open Regional Testing w/ @freshlobster",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-21T16:09:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=IpJdEblv3_U",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out @freshlobster BBG Masterclass: https://metafy.gg/@freshlobster"
     },
     {
       "video_id": "XPcl665-0eQ",
@@ -1094,17 +1206,6 @@
       "summary": "Bora jogar de Spandam! Vou testar a lista que estou jogando e abrir meu raciocínio nas partidas: quando vale recuperar vida e quando é hora de parar de curar e partir pra cima? Vem decidir as jogad..."
     },
     {
-      "video_id": "ApZOdanfV00",
-      "title": "Digimon Alysion: WarGreymon Tamer Cup Round 2! 5 Win Attempts!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-17T04:23:40+00:00",
-      "video_url": "https://www.youtube.com/watch?v=ApZOdanfV00",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
-    },
-    {
       "video_id": "RTOzMu-6Olg",
       "title": "One Piece TCG: Testing the New UB Croc Leader and Full ST38 Starter Deck Review - Solid Control Deck",
       "channel_name": "The Vv Theory",
@@ -1499,32 +1600,6 @@
       "summary": "EB06 surpreendeu trazendo suportes interessantes (e fortes) para decks antigos, o que é o tema central das coleções EBs, e isso animou bastante a comunidade, east blue tem mais personagens importan..."
     },
     {
-      "video_id": "z1qzM7P0WR0",
-      "title": "DECK LAW VERMELHO OP-14: O Melhor Custo-Benefício do Meta! ft. @BorgesTCG | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-12T13:00:12+00:00",
-      "video_url": "https://www.youtube.com/watch?v=z1qzM7P0WR0",
-      "format": "OP14",
-      "identified_leaders": [
-        "Law"
-      ],
-      "matchups_covered": [
-        "Franky"
-      ],
-      "summary": "Esquecido por muito tempo, o Law vermelho do OP-14 voltou ao meta graças à Jewelry Bonney. E, para o Borges, hoje é o deck de melhor custo-benefício do One Piece TCG!"
-    },
-    {
-      "video_id": "kEP55rgEytE",
-      "title": "Anúncio Especial para Dezembro! | Clube de Membros Outubro e Novembro",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-12T05:58:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=kEP55rgEytE",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sexta, 11/12, às 14h de Brasília, tem live especial do Mestre Arty TCG! Vou mostrar os dois kits que ficaram pendentes e conversar com vocês sobre a entrega e ."
-    },
-    {
       "video_id": "2vG3kJ2mapI",
       "title": "How to Play Saint Gunko (The Right Way)",
       "channel_name": "iKailaKai",
@@ -1655,17 +1730,6 @@
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
-      "video_id": "q4XWAoBfdHw",
-      "title": "The NEW EB-06 Dragon BREAKS Koala!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-10T16:30:29+00:00",
-      "video_url": "https://www.youtube.com/watch?v=q4XWAoBfdHw",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "6ZrFP2izT2c",
       "title": "Cracking EB05 Heroine's Packs One Piece TCG",
       "channel_name": "AkemiTCG",
@@ -1722,28 +1786,6 @@
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
-      "video_id": "QHlYYplJGRI",
-      "title": "Are The EB06 SR Cards Busted?",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-09T18:00:10+00:00",
-      "video_url": "https://www.youtube.com/watch?v=QHlYYplJGRI",
-      "format": "EB06",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we take a look at the the current reveals for EB06 which includes 8 of the 9 total SR rarity cards!"
-    },
-    {
-      "video_id": "xOzZ5_EWL_U",
-      "title": "The NEW Sengoku support is actually good this time?!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-09T15:33:43+00:00",
-      "video_url": "https://www.youtube.com/watch?v=xOzZ5_EWL_U",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "oS_z1f406yQ",
       "title": "When She's Yelling at You but there's a Premium Bandai Drop",
       "channel_name": "AkemiTCG",
@@ -1777,28 +1819,6 @@
       ],
       "matchups_covered": [],
       "summary": "Trazendo vídeo reagindo a final que tivemos do Regional do Chile, onde não foi válido OP18, mas EB05 estava válida e tivemos uma final surpreendente onde temos de volta o Luffy de Impel Down!!"
-    },
-    {
-      "video_id": "3vpscZjW1Nc",
-      "title": "Should You Buy ST37 & ST38?",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-08T18:00:31+00:00",
-      "video_url": "https://www.youtube.com/watch?v=3vpscZjW1Nc",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "In this video, we take a look at the two new ST37 and ST38 Starter Decks, give our thoughts on the cards, and look at lists people are trying out with them to improve the decks."
-    },
-    {
-      "video_id": "SLNfXwlRXIU",
-      "title": "One Piece TCG: Meta Watch Monday - Blue and Purple Staying Strong, but Yellow is Picking up Steam",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-07T21:05:37+00:00",
-      "video_url": "https://www.youtube.com/watch?v=SLNfXwlRXIU",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "fGQ92O-tCWU",
@@ -2000,17 +2020,6 @@
       ],
       "matchups_covered": [],
       "summary": "Trazendo como foi a incrível MD3 da final do Regional de Alicante, onde fomos surpreendidos com Franky na final contra o melhor deck do formato Rocks!"
-    },
-    {
-      "video_id": "wTJhrqPgsrI",
-      "title": "🔴🟡Big Mom Betty? vs Imu! One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-01T13:00:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=wTJhrqPgsrI",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🎟️ Copa Café #10 https://loja.cafecomonepiece.com.br/products/copa-cafe-win-a-box-10"
     },
     {
       "video_id": "Q9nSReXQlG4",
@@ -2400,19 +2409,6 @@
       "summary": "Thanks Alex for playtesting! Original RG goat!"
     },
     {
-      "video_id": "fIkJgrJ_bi0",
-      "title": "RY Bonney Heroines Cup Winner List EB05 One Piece",
-      "channel_name": "AkemiTCG",
-      "published_at": "2026-11-10T05:00:18+00:00",
-      "video_url": "https://www.youtube.com/watch?v=fIkJgrJ_bi0",
-      "format": "EB05",
-      "identified_leaders": [
-        "Bonney"
-      ],
-      "matchups_covered": [],
-      "summary": "#onepiecetcg #optcg #rybonney"
-    },
-    {
       "video_id": "oPVwGy7ac3s",
       "title": "First Look at the Valhalla NenGarden Deck Box",
       "channel_name": "minhooty",
@@ -2467,19 +2463,6 @@
       "format": "EB05",
       "identified_leaders": [
         "Nami"
-      ],
-      "matchups_covered": [],
-      "summary": "Analise de deck e gameplay."
-    },
-    {
-      "video_id": "H62b7q6ds_0",
-      "title": "EB05 Pudding SP! #optcg #pudding #eb05",
-      "channel_name": "minhooty",
-      "published_at": "2026-11-04T18:21:23+00:00",
-      "video_url": "https://www.youtube.com/watch?v=H62b7q6ds_0",
-      "format": "EB05",
-      "identified_leaders": [
-        "Pudding"
       ],
       "matchups_covered": [],
       "summary": "Analise de deck e gameplay."
@@ -2709,17 +2692,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "[Digimon Card Game Official Website]"
-    },
-    {
-      "video_id": "_8HbViZUTjQ",
-      "title": "OP18 trazendo cartas muito fortes!! - Análise op18 PT-BR",
-      "channel_name": "Onepiececardgamebr",
-      "published_at": "2026-10-14T23:00:38+00:00",
-      "video_url": "https://www.youtube.com/watch?v=_8HbViZUTjQ",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Trazendo vídeo falando sobre a coleção do fim do ano, OP18 chega surpreendendo a todos com as SRs brabíssimas elevando o nível, trazendo uma nova era de tutores para o jogo e animando a comunidade!!"
     },
     {
       "video_id": "0KKqvlOwkVo",
