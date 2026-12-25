@@ -1,17 +1,9 @@
 {
-  "last_updated": "2026-12-24T06:41:23-03:00",
+  "last_updated": "2026-12-25T06:52:33-03:00",
   "total_channels": 15,
-  "total_insights": 191,
+  "total_insights": 193,
   "videos_by_leader": {
     "spandam": [
-      {
-        "title": "SPANDAM OP18 AO VIVO: Curar ou pressionar? | One Piece TCG",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-17T07:11:47+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4a5_82hLFP4",
-        "format": "OP18",
-        "matchups_covered": []
-      },
       {
         "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
         "channel_name": "The Vv Theory",
@@ -110,19 +102,19 @@
     ],
     "luffy": [
       {
+        "title": "🟢 Quem se deu melhor no meta? Luffy ou Franky? One Piece OP18 POV",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-24T22:00:05+00:00",
+        "video_url": "https://www.youtube.com/watch?v=dbWhR_DVngw",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "Luffy ST-37 ou Crocodile ST-38? Qual escolher pra começar no One Piece TCG?",
         "channel_name": "Mestre Arty TCG",
         "published_at": "2026-12-23T22:00:12+00:00",
         "video_url": "https://www.youtube.com/watch?v=uiYGu7KI_lA",
         "format": "",
-        "matchups_covered": []
-      },
-      {
-        "title": "🟢 Luffy consegue parar o reino de terror do Enel? One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-23T21:30:17+00:00",
-        "video_url": "https://www.youtube.com/watch?v=PI77_WA2gCs",
-        "format": "OP18",
         "matchups_covered": []
       },
       {
@@ -220,7 +212,41 @@
         "matchups_covered": []
       }
     ],
+    "shanks": [
+      {
+        "title": "Onde eu errei de Xebec contra Shanks? Nalu analisa minhas jogadas",
+        "channel_name": "Mestre Arty TCG",
+        "published_at": "2026-12-24T15:00:20+00:00",
+        "video_url": "https://www.youtube.com/watch?v=yrLxg-AuC44",
+        "format": "",
+        "matchups_covered": []
+      },
+      {
+        "title": "Shanks e Roger de volta no começo do Ano!! - PT-BR",
+        "channel_name": "Onepiececardgamebr",
+        "published_at": "2026-12-24T14:00:01+00:00",
+        "video_url": "https://www.youtube.com/watch?v=vz5xSaPB7Gw",
+        "format": "EB06",
+        "matchups_covered": []
+      },
+      {
+        "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
+        "channel_name": "Hashtag EMB",
+        "published_at": "2026-12-19T16:30:23+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
+        "format": "EB06",
+        "matchups_covered": []
+      }
+    ],
     "franky": [
+      {
+        "title": "🟢 Quem se deu melhor no meta? Luffy ou Franky? One Piece OP18 POV",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-24T22:00:05+00:00",
+        "video_url": "https://www.youtube.com/watch?v=dbWhR_DVngw",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "DECK FRANKY OP-18: O Deck Mais Difícil do Meta! Decklist e Gameplay ft. @BorgesTCG | One Piece TCG",
         "channel_name": "Mestre Arty TCG",
@@ -230,14 +256,6 @@
         "matchups_covered": [
           "Sabo"
         ]
-      },
-      {
-        "title": "⚫ Teach consegue parar o agressivo Franky? One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-21T13:00:14+00:00",
-        "video_url": "https://www.youtube.com/watch?v=XPcl665-0eQ",
-        "format": "OP18",
-        "matchups_covered": []
       },
       {
         "title": "ESSES DECKS DE OP18 PODEM TE PEGAR DE SURPRESA! | Ms All Sunday vs Franky | One Piece TCG",
@@ -269,24 +287,6 @@
         "matchups_covered": []
       }
     ],
-    "shanks": [
-      {
-        "title": "Abri a BISNAGUINHA do Shanks! Vale a pena? | One Piece TCG #Shorts",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-21T22:00:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=93vYlpuCTcY",
-        "format": "OP17",
-        "matchups_covered": []
-      },
-      {
-        "title": "Shanks Gets a MASSIVE Power Boost in EB-06!",
-        "channel_name": "Hashtag EMB",
-        "published_at": "2026-12-19T16:30:23+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Xe7c-9BtqCo",
-        "format": "EB06",
-        "matchups_covered": []
-      }
-    ],
     "saint gunko": [
       {
         "title": "COMO JOGAR DE SAINT GUNKO! Guia Completo do Deck OP-18 | One Piece TCG",
@@ -305,22 +305,22 @@
         "matchups_covered": []
       }
     ],
-    "buggy": [
+    "enel": [
       {
-        "title": "Aprenda a Jogar de BUGGY com PROPLAYER! Decklist Cross Guild ft. @BorgesTCG | One Piece Card Game",
-        "channel_name": "Mestre Arty TCG",
-        "published_at": "2026-12-16T15:00:40+00:00",
-        "video_url": "https://www.youtube.com/watch?v=dzmgYkAHe14",
-        "format": "OP09",
+        "title": "Enel Can't Touch Any Characters! (Shanghai Flame Flame Fruit Round 7)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-24T18:00:33+00:00",
+        "video_url": "https://www.youtube.com/watch?v=Trje7ivjT0U",
+        "format": "",
         "matchups_covered": [
-          "Law vermelho"
+          "Green Yellow Robin"
         ]
       },
       {
-        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
+        "title": "🟢 Luffy consegue parar o reino de terror do Enel? One Piece OP18",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-04T13:00:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
+        "published_at": "2026-12-23T21:30:17+00:00",
+        "video_url": "https://www.youtube.com/watch?v=PI77_WA2gCs",
         "format": "OP18",
         "matchups_covered": []
       }
@@ -333,6 +333,22 @@
         "video_url": "https://www.youtube.com/watch?v=t0QeXfMDdKU",
         "format": "OP18",
         "matchups_covered": []
+      }
+    ],
+    "moria": [
+      {
+        "title": "I played OP06 Moria in OP18. It almost ended my longest-running series | EL3D Gecko Moria",
+        "channel_name": "real_joshua",
+        "published_at": "2026-12-24T20:39:44+00:00",
+        "video_url": "https://www.youtube.com/watch?v=QKwZ-jHl6lU",
+        "format": "OP06",
+        "matchups_covered": [
+          "G Luffy",
+          "RU Karoo",
+          "BY Spandam",
+          "RG Luffy",
+          "B Teach"
+        ]
       }
     ],
     "ms. all sunday": [
@@ -429,22 +445,22 @@
         "matchups_covered": []
       }
     ],
-    "enel": [
-      {
-        "title": "🟢 Luffy consegue parar o reino de terror do Enel? One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-23T21:30:17+00:00",
-        "video_url": "https://www.youtube.com/watch?v=PI77_WA2gCs",
-        "format": "OP18",
-        "matchups_covered": []
-      }
-    ],
     "teach": [
       {
         "title": "Estamos na OP18? 🟣Enel vs Teach ⚫! One Piece",
         "channel_name": "Café Com One Piece",
         "published_at": "2026-12-22T13:00:03+00:00",
         "video_url": "https://www.youtube.com/watch?v=HB8s-ro_q00",
+        "format": "OP18",
+        "matchups_covered": []
+      }
+    ],
+    "buggy": [
+      {
+        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-04T13:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
         "format": "OP18",
         "matchups_covered": []
       }
@@ -461,6 +477,148 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "gXuS25EISXw",
+      "title": "Mini live de Natal | Mestre Arty TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-25T07:08:34+00:00",
+      "video_url": "https://www.youtube.com/watch?v=gXuS25EISXw",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Um bate-papo especial de Natal com a comunidade do Mestre Arty TCG. Obrigado por fazerem parte de 2026!"
+    },
+    {
+      "video_id": "zsD-p-vkwHk",
+      "title": "Caught Between A Rocks And A Hard Rocks (Shanghai Flame Flame Fruit Round 8)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-25T00:00:39+00:00",
+      "video_url": "https://www.youtube.com/watch?v=zsD-p-vkwHk",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Blue Rocks"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "YYH_p338HGU",
+      "title": "My Heroine's Cups BGS Return [TRAGIC] One Piece TCG",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-24T23:00:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=YYH_p338HGU",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "#onepiecetcg #optcg"
+    },
+    {
+      "video_id": "iFPZve7nZfU",
+      "title": "E se tu odiar jogar com o deck do momento? | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-24T22:00:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=iFPZve7nZfU",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Antes de comprar as 50 cartas, pega o deck emprestado, testa no simulador ou pergunta na lojinha se dá pra jogar uma partida. Qual deck tu montou e, duas partidas depois, já queria passar pra frente?"
+    },
+    {
+      "video_id": "dbWhR_DVngw",
+      "title": "🟢 Quem se deu melhor no meta? Luffy ou Franky? One Piece OP18 POV",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-24T22:00:05+00:00",
+      "video_url": "https://www.youtube.com/watch?v=dbWhR_DVngw",
+      "format": "OP18",
+      "identified_leaders": [
+        "Luffy",
+        "Franky"
+      ],
+      "matchups_covered": [],
+      "summary": "☕ Portal do Café:"
+    },
+    {
+      "video_id": "sVBcH89gu8s",
+      "title": "One Piece TCG: Truck Talk Thursday - Bandai Needs to Print More Ultra Starter Decks with 3x Leaders",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-24T21:59:49+00:00",
+      "video_url": "https://www.youtube.com/watch?v=sVBcH89gu8s",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "QKwZ-jHl6lU",
+      "title": "I played OP06 Moria in OP18. It almost ended my longest-running series | EL3D Gecko Moria",
+      "channel_name": "real_joshua",
+      "published_at": "2026-12-24T20:39:44+00:00",
+      "video_url": "https://www.youtube.com/watch?v=QKwZ-jHl6lU",
+      "format": "OP06",
+      "identified_leaders": [
+        "Moria"
+      ],
+      "matchups_covered": [
+        "G Luffy",
+        "RU Karoo",
+        "BY Spandam",
+        "RG Luffy",
+        "B Teach"
+      ],
+      "summary": "Thanks to TCGPlayer for sponsoring this video! Use my affiliate link: https://partner.tcgplayer.com/realjoshua"
+    },
+    {
+      "video_id": "Trje7ivjT0U",
+      "title": "Enel Can't Touch Any Characters! (Shanghai Flame Flame Fruit Round 7)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-24T18:00:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Trje7ivjT0U",
+      "format": "",
+      "identified_leaders": [
+        "Enel"
+      ],
+      "matchups_covered": [
+        "Green Yellow Robin"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "yrLxg-AuC44",
+      "title": "Onde eu errei de Xebec contra Shanks? Nalu analisa minhas jogadas",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-24T15:00:20+00:00",
+      "video_url": "https://www.youtube.com/watch?v=yrLxg-AuC44",
+      "format": "",
+      "identified_leaders": [
+        "Shanks"
+      ],
+      "matchups_covered": [],
+      "summary": "Como é uma sessão de coach de One Piece TCG na prática? Chamei o Nalu pra rever uma partida minha de Xebec contra Shanks. A gente pausa nas decisões importantes, discute o que eu tava tentando faze..."
+    },
+    {
+      "video_id": "vz5xSaPB7Gw",
+      "title": "Shanks e Roger de volta no começo do Ano!! - PT-BR",
+      "channel_name": "Onepiececardgamebr",
+      "published_at": "2026-12-24T14:00:01+00:00",
+      "video_url": "https://www.youtube.com/watch?v=vz5xSaPB7Gw",
+      "format": "EB06",
+      "identified_leaders": [
+        "Shanks"
+      ],
+      "matchups_covered": [],
+      "summary": "Vamos falar sobre as novas cartas reveladas de EB06 e como elas animam a comunidade, trazendo suporte para decks de 2 personagens muito amados pela comunidade, Shanks e Roger recebem suportes de pe..."
+    },
+    {
+      "video_id": "a1xLqYIlP6M",
+      "title": "Digimon Alysion Daily: BD05 Release! Deck Building & Games!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-24T09:51:39+00:00",
+      "video_url": "https://www.youtube.com/watch?v=a1xLqYIlP6M",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
     {
       "video_id": "38f5SldhT2Q",
       "title": "One Piece Card Game: I now name you: \"No Longer Trafalgar Law\" #onepiece #onepiececardgame",
@@ -590,17 +748,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Ask us a question in the comments, the community discord server or at the All Blue Twitter & to stay up to date."
-    },
-    {
-      "video_id": "a1xLqYIlP6M",
-      "title": "Digimon Alysion Daily: BD05 Release! Deck Building & Games!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-23T16:21:07+00:00",
-      "video_url": "https://www.youtube.com/watch?v=a1xLqYIlP6M",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Lists: https://egmanevents.com"
     },
     {
       "video_id": "DpUDidXbWq0",
@@ -1338,19 +1485,6 @@
       "summary": "📌 Sobre o frete da CardTrader para o Brasil: as “quase 500 cartas” citadas no vídeo são uma referência, não um limite garantido. A quantidade depende do peso e da modalidade disponível. Confira o v..."
     },
     {
-      "video_id": "4a5_82hLFP4",
-      "title": "SPANDAM OP18 AO VIVO: Curar ou pressionar? | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-17T07:11:47+00:00",
-      "video_url": "https://www.youtube.com/watch?v=4a5_82hLFP4",
-      "format": "OP18",
-      "identified_leaders": [
-        "Spandam"
-      ],
-      "matchups_covered": [],
-      "summary": "Bora jogar de Spandam! Vou testar a lista que estou jogando e abrir meu raciocínio nas partidas: quando vale recuperar vida e quando é hora de parar de curar e partir pra cima? Vem decidir as jogad..."
-    },
-    {
       "video_id": "RTOzMu-6Olg",
       "title": "One Piece TCG: Testing the New UB Croc Leader and Full ST38 Starter Deck Review - Solid Control Deck",
       "channel_name": "The Vv Theory",
@@ -1392,19 +1526,6 @@
       "summary": "We watch some high level Blackbeard games in OP18 with the new Van Augur card and test out our new replay system and fix bugs live! Replays will release after more testing and improvements, but I w..."
     },
     {
-      "video_id": "fICeOLXNdjA",
-      "title": "Luffy ST-37 ou Crocodile ST-38? Quanto custa o upgrade? | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-16T17:04:53+00:00",
-      "video_url": "https://www.youtube.com/watch?v=fICeOLXNdjA",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "Comparei duas listas do Ranked do OPlayTCG e tirei da conta as cartas dos respectivos starters. A diferença na Liga foi de R$ 503,18. Qual dos dois você levaria pra sua loja?"
-    },
-    {
       "video_id": "euQIS9Ebt-8",
       "title": "Draw Power Has Gone TOO Far in the One Piece Card Game...",
       "channel_name": "Hashtag EMB",
@@ -1414,21 +1535,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Check out Ultimate Guard here:"
-    },
-    {
-      "video_id": "dzmgYkAHe14",
-      "title": "Aprenda a Jogar de BUGGY com PROPLAYER! Decklist Cross Guild ft. @BorgesTCG | One Piece Card Game",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-16T15:00:40+00:00",
-      "video_url": "https://www.youtube.com/watch?v=dzmgYkAHe14",
-      "format": "OP09",
-      "identified_leaders": [
-        "Buggy"
-      ],
-      "matchups_covered": [
-        "Law vermelho"
-      ],
-      "summary": "Sempre zoado, o Buggy finalmente virou máquina: bate cedo, fica com a mão cheia e tem resposta para quase tudo. Hoje o Borges ensina a jogar com o palhaço!"
     },
     {
       "video_id": "PuoCcWLJga4",
@@ -1633,19 +1739,6 @@
       "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
     },
     {
-      "video_id": "VVMYA98yNWg",
-      "title": "You Think You Can Pair Ban Me?! (Hiroshima CS Top 4)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-13T10:30:36+00:00",
-      "video_url": "https://www.youtube.com/watch?v=VVMYA98yNWg",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "Red Green Luffy"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
       "video_id": "KLPcTt1yQkM",
       "title": "DBSCG FUSION WORLD Starter Decks -THE SAIYAN RAISED ON EARTH- [FS13] & -THE PRINCE OF SAIYAN- [FS14]",
       "channel_name": "Official Bandai Card Games Channel",
@@ -1779,17 +1872,6 @@
       "summary": "Dando continuidade a nossa série de review dos decks de OP18, dessa vez temos Massaro pilotando seu deck de U Ms All Sunday contra o Mori com seu GP Franky. Acompanhe nosso playtest e aprenda a jog..."
     },
     {
-      "video_id": "5XUtFdrLjPc",
-      "title": "Let's Open NARUTO Mythos TCG: Shinobi Shiren!",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-11T18:00:20+00:00",
-      "video_url": "https://www.youtube.com/watch?v=5XUtFdrLjPc",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Thank you to NARUTO Mythos TCG for providing the booster box for this video #NARUTOtcg @NARUTOMythosTCG"
-    },
-    {
       "video_id": "rqZ5y4awXV8",
       "title": "Essas perguntas só quem assistiu o anime vai saber! 😲 #shorts #onepiece #onepiectcg",
       "channel_name": "tcgBR",
@@ -1850,22 +1932,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "pcN1evPxlIU",
-      "title": "One Piece TCG: Ranked Ladder Games Using RY Sabo Only - Running the ST-30 Hyper Aggro Version",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-09T20:33:06+00:00",
-      "video_url": "https://www.youtube.com/watch?v=pcN1evPxlIU",
-      "format": "OP18",
-      "identified_leaders": [
-        "Sabo"
-      ],
-      "matchups_covered": [
-        "RG Krieg",
-        "RB Sabo"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "oS_z1f406yQ",
@@ -2052,19 +2118,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Ele abriu booster até cobrir o chão... repara no final 👀"
-    },
-    {
-      "video_id": "f8UMeaNlaEQ",
-      "title": "👁️ Imu consegue segurar o novo 🟢 Luffy? One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-03T13:00:15+00:00",
-      "video_url": "https://www.youtube.com/watch?v=f8UMeaNlaEQ",
-      "format": "OP18",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
       "video_id": "UBIs-bPUW30",
@@ -2627,17 +2680,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "How to play: https://youtu.be/UmrxMPYGDXo"
-    },
-    {
-      "video_id": "iO9E4aVkG_E",
-      "title": "MUSTACUP! - Campeonato OP17 Standard",
-      "channel_name": "Onepiececardgamebr",
-      "published_at": "2026-10-22T12:31:58+00:00",
-      "video_url": "https://www.youtube.com/watch?v=iO9E4aVkG_E",
-      "format": "OP17",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "A MUSTACUP Continua! Um campeonato online semanal, no formato standard começando em OP17, com direito a sorteios para os participantes todo mês e muito mais!!"
     },
     {
       "video_id": "GXW-eZdTERs",
