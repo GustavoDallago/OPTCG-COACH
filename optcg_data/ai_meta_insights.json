@@ -1,8 +1,46 @@
 {
-  "last_updated": "2026-12-25T06:52:33-03:00",
+  "last_updated": "2026-12-26T06:18:24-03:00",
   "total_channels": 15,
   "total_insights": 193,
   "videos_by_leader": {
+    "sabo": [
+      {
+        "title": "I LIKE RB SABO ST38 Deck + Gameplay",
+        "channel_name": "AkemiTCG",
+        "published_at": "2026-12-25T23:00:29+00:00",
+        "video_url": "https://www.youtube.com/watch?v=8PVca_stq1I",
+        "format": "",
+        "matchups_covered": [
+          "GY Robin",
+          "B Buggy",
+          "GP Franky",
+          "RU Luffy"
+        ]
+      },
+      {
+        "title": "One Piece TCG: Merry Christmas Everyone! Short Video Today Featuring an Aggressive RY Sabo List",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-25T21:59:58+00:00",
+        "video_url": "https://www.youtube.com/watch?v=-WSWFXd8ado",
+        "format": "OP18",
+        "matchups_covered": [
+          "B Teach"
+        ]
+      },
+      {
+        "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
+        "channel_name": "real_joshua",
+        "published_at": "2026-11-25T20:15:44+00:00",
+        "video_url": "https://www.youtube.com/watch?v=4C2ClOftTQE",
+        "format": "",
+        "matchups_covered": [
+          "UP Luffy",
+          "RP Luffy",
+          "R Law",
+          "BP Gunko"
+        ]
+      }
+    ],
     "spandam": [
       {
         "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
@@ -11,16 +49,6 @@
         "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
         "format": "OP18",
         "matchups_covered": []
-      },
-      {
-        "title": "Why Do You Hate Spandam? (Hiroshima CS Top 8)",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-12-13T11:36:14+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Rv-sRLVxQtM",
-        "format": "",
-        "matchups_covered": [
-          "Black Yellow Spandam"
-        ]
       },
       {
         "title": "When You Play Against Spandam One Piece TCG",
@@ -240,10 +268,10 @@
     ],
     "franky": [
       {
-        "title": "🟢 Quem se deu melhor no meta? Luffy ou Franky? One Piece OP18 POV",
+        "title": "👒 Duelo de Chapéus de Palha! Franky vs Robin! One Piece OP18 POV",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-24T22:00:05+00:00",
-        "video_url": "https://www.youtube.com/watch?v=dbWhR_DVngw",
+        "published_at": "2026-12-25T20:30:11+00:00",
+        "video_url": "https://www.youtube.com/watch?v=uyVsHGVJP9U",
         "format": "OP18",
         "matchups_covered": []
       },
@@ -307,13 +335,13 @@
     ],
     "enel": [
       {
-        "title": "Enel Can't Touch Any Characters! (Shanghai Flame Flame Fruit Round 7)",
+        "title": "Can Buggy Outdraw Enel's Removal? (Shanghai Flame Flame Fruit Round 9)",
         "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-12-24T18:00:33+00:00",
-        "video_url": "https://www.youtube.com/watch?v=Trje7ivjT0U",
+        "published_at": "2026-12-25T18:00:06+00:00",
+        "video_url": "https://www.youtube.com/watch?v=lDsJmvylg1g",
         "format": "",
         "matchups_covered": [
-          "Green Yellow Robin"
+          "Blue Buggy"
         ]
       },
       {
@@ -323,6 +351,18 @@
         "video_url": "https://www.youtube.com/watch?v=PI77_WA2gCs",
         "format": "OP18",
         "matchups_covered": []
+      }
+    ],
+    "buggy": [
+      {
+        "title": "Can Buggy Outdraw Enel's Removal? (Shanghai Flame Flame Fruit Round 9)",
+        "channel_name": "Car D. Kaizoku",
+        "published_at": "2026-12-25T18:00:06+00:00",
+        "video_url": "https://www.youtube.com/watch?v=lDsJmvylg1g",
+        "format": "",
+        "matchups_covered": [
+          "Blue Buggy"
+        ]
       }
     ],
     "blackbeard": [
@@ -374,34 +414,15 @@
         "matchups_covered": []
       }
     ],
-    "sabo": [
-      {
-        "title": "One Piece TCG: Playtesting Some Off-Meta Options for OP-18 & EB-06 (GU Zonji, RY Sabo, and Y Bonney)",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-12-23T21:13:54+00:00",
-        "video_url": "https://www.youtube.com/watch?v=9ZCeufMktPI",
-        "format": "OP18",
-        "matchups_covered": [
-          "UB Croc",
-          "RP Roger",
-          "U Jinbe"
-        ]
-      },
-      {
-        "title": "Holy Knights Sabo is SURPRISINGLY Strong!",
-        "channel_name": "real_joshua",
-        "published_at": "2026-11-25T20:15:44+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4C2ClOftTQE",
-        "format": "",
-        "matchups_covered": [
-          "UP Luffy",
-          "RP Luffy",
-          "R Law",
-          "BP Gunko"
-        ]
-      }
-    ],
     "robin": [
+      {
+        "title": "👒 Duelo de Chapéus de Palha! Franky vs Robin! One Piece OP18 POV",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-25T20:30:11+00:00",
+        "video_url": "https://www.youtube.com/watch?v=uyVsHGVJP9U",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "I Got Top 64 With This GY Robin List!",
         "channel_name": "WezaldoTCG",
@@ -455,16 +476,6 @@
         "matchups_covered": []
       }
     ],
-    "buggy": [
-      {
-        "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-04T13:00:29+00:00",
-        "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
-        "format": "OP18",
-        "matchups_covered": []
-      }
-    ],
     "pudding": [
       {
         "title": "Pudding enfrenta o rei do meta!! - Regional Japão!!",
@@ -477,6 +488,104 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "sWXGfwRbfhg",
+      "title": "Why summon 2 Digimon when I can instead summon 1?#digimonalysion #digimoncardgame #digimon",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-26T06:00:24+00:00",
+      "video_url": "https://www.youtube.com/watch?v=sWXGfwRbfhg",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Full Livestream: https://youtube.com/live/a1xLqYIlP6M"
+    },
+    {
+      "video_id": "8PVca_stq1I",
+      "title": "I LIKE RB SABO ST38 Deck + Gameplay",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-25T23:00:29+00:00",
+      "video_url": "https://www.youtube.com/watch?v=8PVca_stq1I",
+      "format": "",
+      "identified_leaders": [
+        "Sabo"
+      ],
+      "matchups_covered": [
+        "GY Robin",
+        "B Buggy",
+        "GP Franky",
+        "RU Luffy"
+      ],
+      "summary": "Happy holidays all! Hope you spend time with your loved ones and eat banger food."
+    },
+    {
+      "video_id": "OYJy7lppjBg",
+      "title": "SPENT MY ENTIRE WEEK JUST FOR IT TO END THAT WAY? (Shanghai Flame Flame Fruit FINAL ROUND)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-25T23:00:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=OYJy7lppjBg",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "-WSWFXd8ado",
+      "title": "One Piece TCG: Merry Christmas Everyone! Short Video Today Featuring an Aggressive RY Sabo List",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-25T21:59:58+00:00",
+      "video_url": "https://www.youtube.com/watch?v=-WSWFXd8ado",
+      "format": "OP18",
+      "identified_leaders": [
+        "Sabo"
+      ],
+      "matchups_covered": [
+        "B Teach"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "uyVsHGVJP9U",
+      "title": "👒 Duelo de Chapéus de Palha! Franky vs Robin! One Piece OP18 POV",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-25T20:30:11+00:00",
+      "video_url": "https://www.youtube.com/watch?v=uyVsHGVJP9U",
+      "format": "OP18",
+      "identified_leaders": [
+        "Robin",
+        "Franky"
+      ],
+      "matchups_covered": [],
+      "summary": "☕ Portal do Café:"
+    },
+    {
+      "video_id": "lDsJmvylg1g",
+      "title": "Can Buggy Outdraw Enel's Removal? (Shanghai Flame Flame Fruit Round 9)",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-25T18:00:06+00:00",
+      "video_url": "https://www.youtube.com/watch?v=lDsJmvylg1g",
+      "format": "",
+      "identified_leaders": [
+        "Enel",
+        "Buggy"
+      ],
+      "matchups_covered": [
+        "Blue Buggy"
+      ],
+      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
+    },
+    {
+      "video_id": "al21qbXhF_E",
+      "title": "OBRIGADO POR 2026!",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-25T15:00:10+00:00",
+      "video_url": "https://www.youtube.com/watch?v=al21qbXhF_E",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "No Regional de novembro, levei 100 DON!! pra distribuir. Achei que dessa vez ia dar. Em três ou quatro horas, já tinham acabado. 😂"
+    },
     {
       "video_id": "gXuS25EISXw",
       "title": "Mini live de Natal | Mestre Arty TCG",
@@ -1292,17 +1401,6 @@
       "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
-      "video_id": "JkwcJu7nKHY",
-      "title": "​@CyberpunkTCG : Encrypted Legends! Chicago Edgerunner Open Regionals Deck Lists!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-18T23:30:05+00:00",
-      "video_url": "https://www.youtube.com/watch?v=JkwcJu7nKHY",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Egman Event's Cyberpunk Deck Builder & Deck Lists:"
-    },
-    {
       "video_id": "5YgSbct5Ij4",
       "title": "One Piece Live Action Card Collection Review Him VS Her",
       "channel_name": "AkemiTCG",
@@ -1472,17 +1570,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Check out Ultimate Guard here:"
-    },
-    {
-      "video_id": "ubSOUJDobPE",
-      "title": "ST-38 CROCODILE VALE A PENA?! Testamos o Deck Baroque Works | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-17T15:00:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=ubSOUJDobPE",
-      "format": "OP14",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "📌 Sobre o frete da CardTrader para o Brasil: as “quase 500 cartas” citadas no vídeo são uma referência, não um limite garantido. A quantidade depende do peso e da modalidade disponível. Confira o v..."
     },
     {
       "video_id": "RTOzMu-6Olg",
@@ -1709,36 +1796,6 @@
       "summary": "👍 Curta, compartilhe e inscreva-se para mais conteúdos de One Piece Card Game!"
     },
     {
-      "video_id": "Rv-sRLVxQtM",
-      "title": "Why Do You Hate Spandam? (Hiroshima CS Top 8)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-13T11:36:14+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Rv-sRLVxQtM",
-      "format": "",
-      "identified_leaders": [
-        "Spandam"
-      ],
-      "matchups_covered": [
-        "Black Yellow Spandam"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
-      "video_id": "DQWbUd0XM8E",
-      "title": "LUFFY CANNOT BE STOPPED (Hiroshima CS Grand Finals)",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-13T11:00:24+00:00",
-      "video_url": "https://www.youtube.com/watch?v=DQWbUd0XM8E",
-      "format": "",
-      "identified_leaders": [
-        "Luffy"
-      ],
-      "matchups_covered": [
-        "Red Green Luffy"
-      ],
-      "summary": "このゲーム実況は「株式会社バンダイ カード事業部 ゲーム実況動画配信ガイドライン」"
-    },
-    {
       "video_id": "KLPcTt1yQkM",
       "title": "DBSCG FUSION WORLD Starter Decks -THE SAIYAN RAISED ON EARTH- [FS13] & -THE PRINCE OF SAIYAN- [FS14]",
       "channel_name": "Official Bandai Card Games Channel",
@@ -1881,17 +1938,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "z4p_4DSeTRE",
-      "title": "One Piece TCG: Truck Talk Thursday - Discussing Hand Destruction, Discard Effects and Color Identity",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-10T21:49:05+00:00",
-      "video_url": "https://www.youtube.com/watch?v=z4p_4DSeTRE",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "6ZrFP2izT2c",
@@ -2094,19 +2140,6 @@
       ],
       "matchups_covered": [],
       "summary": "OP18 mal chegou em nossas mesas, e já colocamos todos os decks para testes. Acompanhe a série de OP18 em nosso canal e não fique perdido com qual deck jogar no novo formato!"
-    },
-    {
-      "video_id": "4T-bHuUPc5I",
-      "title": "🔵 Duelo azul entre Xebec e Buggy! One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-04T13:00:29+00:00",
-      "video_url": "https://www.youtube.com/watch?v=4T-bHuUPc5I",
-      "format": "OP18",
-      "identified_leaders": [
-        "Buggy"
-      ],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
       "video_id": "EAyVoNe4pqU",
@@ -2459,17 +2492,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "My twitter:"
-    },
-    {
-      "video_id": "Sj66CRp6slM",
-      "title": "Every Deck Profile Comment Section be Like",
-      "channel_name": "AkemiTCG",
-      "published_at": "2026-11-15T22:30:35+00:00",
-      "video_url": "https://www.youtube.com/watch?v=Sj66CRp6slM",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "#tcg #optcg #onepiecetcg"
     },
     {
       "video_id": "qiRNDiszk4c",
