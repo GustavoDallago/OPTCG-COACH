@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T06:18:24-03:00",
+  "last_updated": "2026-12-27T06:43:26-03:00",
   "total_channels": 15,
   "total_insights": 193,
   "videos_by_leader": {
@@ -43,6 +43,14 @@
     ],
     "spandam": [
       {
+        "title": "OP18 em Ação! ⚫🟡Spandam vs 🔵Ms. All Sunday! One Piece",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-26T13:00:14+00:00",
+        "video_url": "https://www.youtube.com/watch?v=WT2ENHf6n_o",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
         "channel_name": "The Vv Theory",
         "published_at": "2026-12-13T21:15:55+00:00",
@@ -56,14 +64,6 @@
         "published_at": "2026-12-12T23:00:22+00:00",
         "video_url": "https://www.youtube.com/watch?v=zz7_UcvHZlM",
         "format": "",
-        "matchups_covered": []
-      },
-      {
-        "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-07T13:00:00+00:00",
-        "video_url": "https://www.youtube.com/watch?v=07W7DcCeXlU",
-        "format": "OP18",
         "matchups_covered": []
       },
       {
@@ -130,6 +130,16 @@
     ],
     "luffy": [
       {
+        "title": "One Piece TCG: Experimenting with Some of the New EB-06 Support in ST-29 Yellow Egghead Luffy",
+        "channel_name": "The Vv Theory",
+        "published_at": "2026-12-26T21:25:04+00:00",
+        "video_url": "https://www.youtube.com/watch?v=gNpMUWe0paw",
+        "format": "EB06",
+        "matchups_covered": [
+          "RP Roger"
+        ]
+      },
+      {
         "title": "🟢 Quem se deu melhor no meta? Luffy ou Franky? One Piece OP18 POV",
         "channel_name": "Café Com One Piece",
         "published_at": "2026-12-24T22:00:05+00:00",
@@ -153,18 +163,6 @@
         "format": "",
         "matchups_covered": [
           "Red Purple Luffy"
-        ]
-      },
-      {
-        "title": "One Piece TCG: Testing the New RU Luffy Leader and Full ST37 Starter Deck Review - Solid Aggro Deck",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-12-19T21:39:05+00:00",
-        "video_url": "https://www.youtube.com/watch?v=uNSh6cOY29g",
-        "format": "",
-        "matchups_covered": [
-          "PB Gunko",
-          "BY Spandm",
-          "GP Franky"
         ]
       },
       {
@@ -393,6 +391,14 @@
     ],
     "ms. all sunday": [
       {
+        "title": "OP18 em Ação! ⚫🟡Spandam vs 🔵Ms. All Sunday! One Piece",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-26T13:00:14+00:00",
+        "video_url": "https://www.youtube.com/watch?v=WT2ENHf6n_o",
+        "format": "OP18",
+        "matchups_covered": []
+      },
+      {
         "title": "One Piece TCG: Building on a Budget - U Ms. All Sunday, a Tempo Deck that Punishes KO Board Control",
         "channel_name": "The Vv Theory",
         "published_at": "2026-12-12T21:57:47+00:00",
@@ -488,6 +494,57 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "KPWHzK93V8c",
+      "title": "Digimon Alysion Daily: Black MetalGarurumon! Ranked Games and Testing!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-27T08:24:23+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KPWHzK93V8c",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "gNpMUWe0paw",
+      "title": "One Piece TCG: Experimenting with Some of the New EB-06 Support in ST-29 Yellow Egghead Luffy",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-26T21:25:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=gNpMUWe0paw",
+      "format": "EB06",
+      "identified_leaders": [
+        "Luffy"
+      ],
+      "matchups_covered": [
+        "RP Roger"
+      ],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "lytT0O2Lh28",
+      "title": "ST-29 Might Be the Best Yellow Deck in EB-06!",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2026-12-26T16:15:23+00:00",
+      "video_url": "https://www.youtube.com/watch?v=lytT0O2Lh28",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "WT2ENHf6n_o",
+      "title": "OP18 em Ação! ⚫🟡Spandam vs 🔵Ms. All Sunday! One Piece",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-26T13:00:14+00:00",
+      "video_url": "https://www.youtube.com/watch?v=WT2ENHf6n_o",
+      "format": "OP18",
+      "identified_leaders": [
+        "Ms. All Sunday",
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+    },
     {
       "video_id": "sWXGfwRbfhg",
       "title": "Why summon 2 Digimon when I can instead summon 1?#digimonalysion #digimoncardgame #digimon",
@@ -644,7 +701,7 @@
         "Franky"
       ],
       "matchups_covered": [],
-      "summary": "☕ Portal do Café:"
+      "summary": "🍀 Torne-se membro do Canal e concorra a uma Booster BOX de EB05 em Dezembro, além dos Starter Decks 37 e 38!"
     },
     {
       "video_id": "sVBcH89gu8s",
@@ -790,7 +847,7 @@
         "Enel"
       ],
       "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
+      "summary": "🍀 Torne-se membro do Canal e concorra a uma Booster BOX de EB05 em Dezembro, além dos Starter Decks 37 e 38!"
     },
     {
       "video_id": "9ZCeufMktPI",
@@ -1368,17 +1425,6 @@
       "summary": "LP Player: https://www.ldplayer.net/?n=91205"
     },
     {
-      "video_id": "3ecK3xDIaxU",
-      "title": "A Near-Fatal Case of \"Card Gamer Who Can't Read\" #digimonalysion #digimoncardgame #digimon",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-19T03:00:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=3ecK3xDIaxU",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Full Livestream: https://youtube.com/live/qC2YacRSINA"
-    },
-    {
       "video_id": "cbkEZN-rCQU",
       "title": "DBSCG FUSION WORLD NEXT -REACH THE GOD- [FB12] #2",
       "channel_name": "Official Bandai Card Games Channel",
@@ -1838,17 +1884,6 @@
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
-      "video_id": "qp9ubWJbS2s",
-      "title": "ST-37 With Full Support Is INSANE!",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-12T17:15:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=qp9ubWJbS2s",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
-    },
-    {
       "video_id": "GkPnyuEYVj0",
       "title": "O pior Matchup para Xebec? Gunko na MESA!",
       "channel_name": "Café Com One Piece",
@@ -1899,21 +1934,6 @@
         "RG Luffy Ace"
       ],
       "summary": "#onepiecetcg #optcg"
-    },
-    {
-      "video_id": "momxtctHhJA",
-      "title": "One Piece TCG: Revisiting GU Zonji in the OP-18 Format - This Leader Feels Stronger than Ever",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-11T21:33:04+00:00",
-      "video_url": "https://www.youtube.com/watch?v=momxtctHhJA",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [
-        "GY Robin",
-        "BY Spandam",
-        "PB Gunko"
-      ],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "hKKj1fjEDOE",
@@ -2067,19 +2087,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Regardless, I will be playing Gunko."
-    },
-    {
-      "video_id": "oG6Vq-UFcXE",
-      "title": "⚫ Imu voltou? Contra o novo Spandam! One Piece Card Game OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-05T13:00:32+00:00",
-      "video_url": "https://www.youtube.com/watch?v=oG6Vq-UFcXE",
-      "format": "OP18",
-      "identified_leaders": [
-        "Spandam"
-      ],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
       "video_id": "GVBxiA0C_4M",
