@@ -1,8 +1,18 @@
 {
-  "last_updated": "2026-12-28T07:41:46-03:00",
+  "last_updated": "2026-12-29T07:26:45-03:00",
   "total_channels": 15,
-  "total_insights": 195,
+  "total_insights": 197,
   "videos_by_leader": {
+    "karoo": [
+      {
+        "title": "Karoo Decklist One Piece TCG ST38",
+        "channel_name": "AkemiTCG",
+        "published_at": "2026-12-28T18:02:02+00:00",
+        "video_url": "https://www.youtube.com/watch?v=dmYZx78WPMc",
+        "format": "",
+        "matchups_covered": []
+      }
+    ],
     "sabo": [
       {
         "title": "I LIKE RB SABO ST38 Deck + Gameplay",
@@ -43,19 +53,19 @@
     ],
     "spandam": [
       {
-        "title": "OP18 em Ação! ⚫🟡Spandam vs 🔵Ms. All Sunday! One Piece",
-        "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-26T13:00:14+00:00",
-        "video_url": "https://www.youtube.com/watch?v=WT2ENHf6n_o",
+        "title": "Joguei um mês de Spandam e mudei de ideia | OP18",
+        "channel_name": "Mestre Arty TCG",
+        "published_at": "2026-12-28T15:00:00+00:00",
+        "video_url": "https://www.youtube.com/watch?v=S8BCVeif5Dw",
         "format": "OP18",
         "matchups_covered": []
       },
       {
-        "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
-        "channel_name": "The Vv Theory",
-        "published_at": "2026-12-13T21:15:55+00:00",
-        "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
-        "format": "OP18",
+        "title": "☕⚔️ Café com One Piece se enfrenta novamente! Franky vs Spandam! One Piece POV",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2026-12-28T13:00:37+00:00",
+        "video_url": "https://www.youtube.com/watch?v=p7rTKONMWLw",
+        "format": "EB05",
         "matchups_covered": []
       },
       {
@@ -73,21 +83,6 @@
         "video_url": "https://www.youtube.com/watch?v=fZbNxzeJtEE",
         "format": "OP18",
         "matchups_covered": []
-      }
-    ],
-    "karoo": [
-      {
-        "title": "BIRDS BEST DECK Karoo OP18 Deck + Gameplay One Piece TCG",
-        "channel_name": "AkemiTCG",
-        "published_at": "2026-11-26T00:45:06+00:00",
-        "video_url": "https://www.youtube.com/watch?v=18yAAzNqr9Q",
-        "format": "OP18",
-        "matchups_covered": [
-          "Lim",
-          "Spandam",
-          "Charlotte Linlin",
-          "Brook"
-        ]
       }
     ],
     "bonney": [
@@ -251,11 +246,11 @@
     ],
     "franky": [
       {
-        "title": "👒 Duelo de Chapéus de Palha! Franky vs Robin! One Piece OP18 POV",
+        "title": "☕⚔️ Café com One Piece se enfrenta novamente! Franky vs Spandam! One Piece POV",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-25T20:30:11+00:00",
-        "video_url": "https://www.youtube.com/watch?v=uyVsHGVJP9U",
-        "format": "OP18",
+        "published_at": "2026-12-28T13:00:37+00:00",
+        "video_url": "https://www.youtube.com/watch?v=p7rTKONMWLw",
+        "format": "EB05",
         "matchups_covered": []
       },
       {
@@ -346,16 +341,6 @@
         "matchups_covered": [
           "Blue Buggy"
         ]
-      }
-    ],
-    "blackbeard": [
-      {
-        "title": "(OP18) Blackbeard Is The Answer",
-        "channel_name": "Car D. Kaizoku",
-        "published_at": "2026-12-16T18:00:28+00:00",
-        "video_url": "https://www.youtube.com/watch?v=t0QeXfMDdKU",
-        "format": "OP18",
-        "matchups_covered": []
       }
     ],
     "moria": [
@@ -467,22 +452,150 @@
   },
   "latest_videos": [
     {
-      "video_id": "DhvGuSzqvoQ",
-      "title": "Digimon Alysion Daily: Black MetalGarurumon Day 2! Ranked Games and Testing!",
+      "video_id": "WiVjSBgq9xs",
+      "title": "Digimon Alysion Daily: Oops-All-Greymon! Ranked Testing!",
       "channel_name": "TheEgman",
-      "published_at": "2026-12-28T06:10:50+00:00",
-      "video_url": "https://www.youtube.com/watch?v=DhvGuSzqvoQ",
+      "published_at": "2026-12-29T08:07:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=WiVjSBgq9xs",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Eagle X's Tournament: https://play.limitlesstcg.com/tournament/6b230f8fd3a8bbad6366b788/details"
+    },
+    {
+      "video_id": "P7iVkJTvIuQ",
+      "title": "Digimon Alysion Daily: BD05 Security Control! Ranked Games and Testing!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-29T04:02:22+00:00",
+      "video_url": "https://www.youtube.com/watch?v=P7iVkJTvIuQ",
       "format": "",
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Deck Lists: https://egmanevents.com"
     },
     {
-      "video_id": "P7iVkJTvIuQ",
-      "title": "Digimon Alysion Daily: BT5 Security Control! Ranked Games and Testing!",
+      "video_id": "yuYMil8dJ4Y",
+      "title": "Alabasta voltou!!🔥🔥 #onepiece #onepiecetcg #onepiececardgame #onepiececardgamebr #tcg #bandai",
+      "channel_name": "Onepiececardgamebr",
+      "published_at": "2026-12-29T02:51:57+00:00",
+      "video_url": "https://www.youtube.com/watch?v=yuYMil8dJ4Y",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Analise de deck e gameplay."
+    },
+    {
+      "video_id": "5qf-qilhQ74",
+      "title": "Que deck tu jogaria até tomando uma surra? | One Piece TCG",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-28T22:00:09+00:00",
+      "video_url": "https://www.youtube.com/watch?v=5qf-qilhQ74",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Imagina que a Bandai te deixa escolher um único líder pro resto da vida. Pode esquecer banlist, rotação e meta."
+    },
+    {
+      "video_id": "Z0RUSjBTiQg",
+      "title": "One Piece TCG: Meta Watch Monday (OP18) - Blue and Purple Still in Firm Control of the Meta",
+      "channel_name": "The Vv Theory",
+      "published_at": "2026-12-28T20:57:04+00:00",
+      "video_url": "https://www.youtube.com/watch?v=Z0RUSjBTiQg",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "XM7KwN_lv5A",
+      "title": "CyberpunkTCG: December 28th Testing with Ash!",
       "channel_name": "TheEgman",
-      "published_at": "2026-12-28T05:06:12+00:00",
-      "video_url": "https://www.youtube.com/watch?v=P7iVkJTvIuQ",
+      "published_at": "2026-12-28T20:36:20+00:00",
+      "video_url": "https://www.youtube.com/watch?v=XM7KwN_lv5A",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://egmanevents.com"
+    },
+    {
+      "video_id": "-XzIC5un6GM",
+      "title": "🔴 Muita novidade de EB06 e presente para os membros na LIVE! One Piece",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-28T19:22:41+00:00",
+      "video_url": "https://www.youtube.com/watch?v=-XzIC5un6GM",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "🍀 Torne-se membro do Canal e concorra a uma Booster BOX de EB05 em Dezembro, além dos Starter Decks 37 e 38!"
+    },
+    {
+      "video_id": "dmYZx78WPMc",
+      "title": "Karoo Decklist One Piece TCG ST38",
+      "channel_name": "AkemiTCG",
+      "published_at": "2026-12-28T18:02:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=dmYZx78WPMc",
+      "format": "",
+      "identified_leaders": [
+        "Karoo"
+      ],
+      "matchups_covered": [],
+      "summary": "#onepiecetcg #karoo"
+    },
+    {
+      "video_id": "SdujJCgLyzE",
+      "title": "Will Illustration Boxes Hit?",
+      "channel_name": "Car D. Kaizoku",
+      "published_at": "2026-12-28T18:00:15+00:00",
+      "video_url": "https://www.youtube.com/watch?v=SdujJCgLyzE",
+      "format": "OP17",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "In this video, we open random OP17, EB05, and OP18 packs!"
+    },
+    {
+      "video_id": "b2BJdgnj2rA",
+      "title": "One Piece Card Game: Starter Deck 37 & 38! Thoughts and Deck Lists!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-28T16:00:33+00:00",
+      "video_url": "https://www.youtube.com/watch?v=b2BJdgnj2rA",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Deck Lists: https://deckbuilder.egmanevents.com/optcg/tournaments?format=OP18"
+    },
+    {
+      "video_id": "S8BCVeif5Dw",
+      "title": "Joguei um mês de Spandam e mudei de ideia | OP18",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "video_url": "https://www.youtube.com/watch?v=S8BCVeif5Dw",
+      "format": "OP18",
+      "identified_leaders": [
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "Um mês atrás eu gravei um guia de Spandam. Hoje, com 8 DON!! na mesa e o Lucci na mão, tem partida em que eu prefiro baixar a Kalifa. 😂"
+    },
+    {
+      "video_id": "p7rTKONMWLw",
+      "title": "☕⚔️ Café com One Piece se enfrenta novamente! Franky vs Spandam! One Piece POV",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2026-12-28T13:00:37+00:00",
+      "video_url": "https://www.youtube.com/watch?v=p7rTKONMWLw",
+      "format": "EB05",
+      "identified_leaders": [
+        "Franky",
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "🍀 Torne-se membro do Canal e concorra a uma Booster BOX de EB05 em Dezembro, além dos Starter Decks 37 e 38!"
+    },
+    {
+      "video_id": "DhvGuSzqvoQ",
+      "title": "Digimon Alysion Daily: Black MetalGarurumon Day 2! Ranked Games and Testing!",
+      "channel_name": "TheEgman",
+      "published_at": "2026-12-28T06:10:50+00:00",
+      "video_url": "https://www.youtube.com/watch?v=DhvGuSzqvoQ",
       "format": "",
       "identified_leaders": [],
       "matchups_covered": [],
@@ -1286,17 +1399,6 @@
       "summary": "🛒 Garanta seus cards nos melhores preços:"
     },
     {
-      "video_id": "4Hv1KT4Xm6k",
-      "title": "Digimon Alysion: 5-0 Plutomon! WarGreymon Tamer Cup Deck Lists and Gameplay!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-21T19:19:29+00:00",
-      "video_url": "https://www.youtube.com/watch?v=4Hv1KT4Xm6k",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Deck Builder: https://deckbuilder.egmanevents.com/alysion/cards"
-    },
-    {
       "video_id": "mf3q8TD842I",
       "title": "Blue Sure Has Changed (Shanghai Flame Flame Fruit Round 1)",
       "channel_name": "Car D. Kaizoku",
@@ -1396,28 +1498,6 @@
         "GP Franky"
       ],
       "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
-      "video_id": "1cOKaPenbUw",
-      "title": "Naruto Card Game: Starter Deck and Set 1 Leaders Revealed and Announced!",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-19T18:00:06+00:00",
-      "video_url": "https://www.youtube.com/watch?v=1cOKaPenbUw",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Naruto Card Game Deck Builder: https://deckbuilder.egmanevents.com/naruto/cards"
-    },
-    {
-      "video_id": "LqWyqZ68mlg",
-      "title": "Gundam Card Game: GCG NEXT STRATEGY 2027 Watch Party",
-      "channel_name": "TheEgman",
-      "published_at": "2026-12-19T16:31:12+00:00",
-      "video_url": "https://www.youtube.com/watch?v=LqWyqZ68mlg",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "LP Player: https://www.ldplayer.net/?n=91205"
     },
     {
       "video_id": "Xe7c-9BtqCo",
@@ -1593,17 +1673,6 @@
       "summary": "Check out my stuff"
     },
     {
-      "video_id": "_T_h1XiTddA",
-      "title": "TREINO DE XEBEC AO VIVO: Bora aprender o deck? | One Piece TCG",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-18T06:57:15+00:00",
-      "video_url": "https://www.youtube.com/watch?v=_T_h1XiTddA",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Hoje é dia de treinar de Xebec! Vou jogar, comentar minhas decisões e ver na prática o que funciona. A ideia é aprender o deck junto com vocês. Se tu já joga de Xebec, traz teu bizu pro chat."
-    },
-    {
       "video_id": "uFfs3j1wQmY",
       "title": "PLS LET ME OUT OF THIS ELOHELL. #TFT",
       "channel_name": "minhooty",
@@ -1674,19 +1743,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "🛒 Garanta seus cards nos melhores preços:"
-    },
-    {
-      "video_id": "t0QeXfMDdKU",
-      "title": "(OP18) Blackbeard Is The Answer",
-      "channel_name": "Car D. Kaizoku",
-      "published_at": "2026-12-16T18:00:28+00:00",
-      "video_url": "https://www.youtube.com/watch?v=t0QeXfMDdKU",
-      "format": "OP18",
-      "identified_leaders": [
-        "Blackbeard"
-      ],
-      "matchups_covered": [],
-      "summary": "We watch some high level Blackbeard games in OP18 with the new Van Augur card and test out our new replay system and fix bugs live! Replays will release after more testing and improvements, but I w..."
     },
     {
       "video_id": "euQIS9Ebt-8",
@@ -1819,20 +1875,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
-      "video_id": "pDPyCSKBrsk",
-      "title": "One Piece TCG: Match Analysis and Breakdown, RP Luffy VS BY Spandam (Hiroshima Regional, East OP-18)",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-13T21:15:55+00:00",
-      "video_url": "https://www.youtube.com/watch?v=pDPyCSKBrsk",
-      "format": "OP18",
-      "identified_leaders": [
-        "Luffy",
-        "Spandam"
-      ],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
     },
     {
       "video_id": "eSKRqmdYjQk",
@@ -2023,20 +2065,6 @@
       "summary": "🛒 Garanta seus cards nos melhores preços:"
     },
     {
-      "video_id": "07W7DcCeXlU",
-      "title": "🏆 Grande Final entre Spandam e Marshall D Teach! One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-07T13:00:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=07W7DcCeXlU",
-      "format": "OP18",
-      "identified_leaders": [
-        "Teach",
-        "Spandam"
-      ],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
-    },
-    {
       "video_id": "sjYN4aZh1Kg",
       "title": "DONT THINK GET WINS SPANDAM OP18 Deck + Gameplay",
       "channel_name": "AkemiTCG",
@@ -2053,17 +2081,6 @@
         "B Teach"
       ],
       "summary": "#onepiecetcg #optcg"
-    },
-    {
-      "video_id": "CnMSBe2_X3U",
-      "title": "Tutorial completo de Naruto Card Game na CCXP!",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-06T17:00:33+00:00",
-      "video_url": "https://www.youtube.com/watch?v=CnMSBe2_X3U",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "👍 Curta, compartilhe e inscreva-se para mais conteúdos de One Piece Card Game!"
     },
     {
       "video_id": "4Zuj0APh9cM",
@@ -2651,17 +2668,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "She's just cool. And surprisingly strong"
-    },
-    {
-      "video_id": "mH5Pwy35hZg",
-      "title": "A Gunko trouxe os cavaleiros com ela!! - PT-BR",
-      "channel_name": "Onepiececardgamebr",
-      "published_at": "2026-10-28T14:00:31+00:00",
-      "video_url": "https://www.youtube.com/watch?v=mH5Pwy35hZg",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "A OP18 continua surpreendendo com suas novas cartas trazendo suportes muito fortes e personagens que estão em alta e que os fãs gostam bastante, não bastava a Gunko líder, agora temos os cavaleiros..."
     },
     {
       "video_id": "WOwmltbBxPs",
