@@ -1,9 +1,17 @@
 {
-  "last_updated": "2027-01-01T07:31:12-03:00",
+  "last_updated": "2027-01-02T06:47:51-03:00",
   "total_channels": 15,
   "total_insights": 197,
   "videos_by_leader": {
     "buggy": [
+      {
+        "title": "🤡 Dois palhaços se enfrentam! Spandam vs Buggy! One Piece OP18 POV",
+        "channel_name": "Café Com One Piece",
+        "published_at": "2027-01-01T13:00:26+00:00",
+        "video_url": "https://www.youtube.com/watch?v=2zER44Z0HEg",
+        "format": "OP18",
+        "matchups_covered": []
+      },
       {
         "title": "Buggy Winnable, Luffy Doomed? | Against The Odds",
         "channel_name": "Car D. Kaizoku",
@@ -73,10 +81,10 @@
     ],
     "spandam": [
       {
-        "title": "💥 Spandam segura a pressão da Ms. All Sunday? One Piece OP18",
+        "title": "🤡 Dois palhaços se enfrentam! Spandam vs Buggy! One Piece OP18 POV",
         "channel_name": "Café Com One Piece",
-        "published_at": "2026-12-30T13:00:06+00:00",
-        "video_url": "https://www.youtube.com/watch?v=_8xDUiq5f_U",
+        "published_at": "2027-01-01T13:00:26+00:00",
+        "video_url": "https://www.youtube.com/watch?v=2zER44Z0HEg",
         "format": "OP18",
         "matchups_covered": []
       },
@@ -437,6 +445,53 @@
     ]
   },
   "latest_videos": [
+    {
+      "video_id": "MnHEH0nyckY",
+      "title": "One Piece TCG: Market Watch January 1st, 2027 - Overall Great Prices, but there are some Exceptions",
+      "channel_name": "The Vv Theory",
+      "published_at": "2027-01-01T21:57:47+00:00",
+      "video_url": "https://www.youtube.com/watch?v=MnHEH0nyckY",
+      "format": "OP18",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
+    },
+    {
+      "video_id": "KlMBleSRTJo",
+      "title": "Is the NEW EB-06 Krieg Support Enough to Make Him Relevant?",
+      "channel_name": "Hashtag EMB",
+      "published_at": "2027-01-01T17:45:19+00:00",
+      "video_url": "https://www.youtube.com/watch?v=KlMBleSRTJo",
+      "format": "EB06",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Check out Ultimate Guard here:"
+    },
+    {
+      "video_id": "jJTONItunzM",
+      "title": "One Piece TCG é só o começo | Bem-vindo ao Mestre Arty",
+      "channel_name": "Mestre Arty TCG",
+      "published_at": "2027-01-01T16:21:02+00:00",
+      "video_url": "https://www.youtube.com/watch?v=jJTONItunzM",
+      "format": "",
+      "identified_leaders": [],
+      "matchups_covered": [],
+      "summary": "Tô atacando 5 mil no seu líder. Vai defender, vai blocar ou vai tomar? 👀"
+    },
+    {
+      "video_id": "2zER44Z0HEg",
+      "title": "🤡 Dois palhaços se enfrentam! Spandam vs Buggy! One Piece OP18 POV",
+      "channel_name": "Café Com One Piece",
+      "published_at": "2027-01-01T13:00:26+00:00",
+      "video_url": "https://www.youtube.com/watch?v=2zER44Z0HEg",
+      "format": "OP18",
+      "identified_leaders": [
+        "Buggy",
+        "Spandam"
+      ],
+      "matchups_covered": [],
+      "summary": "🍀 Torne-se membro do Canal e concorra a uma Booster BOX de EB05 em Dezembro, além dos Starter Decks 37 e 38!"
+    },
     {
       "video_id": "RcHigGYhFrY",
       "title": "Naruto Card Game: Demo Deck Testing Session with @TheStrongestWizard",
@@ -1524,17 +1579,6 @@
       "summary": "Analise de deck e gameplay."
     },
     {
-      "video_id": "uovPdfPmVZo",
-      "title": "Até onde vai o Crocodile do ST-38 no competitivo? | com Dante Saporito",
-      "channel_name": "Mestre Arty TCG",
-      "published_at": "2026-12-22T16:30:39+00:00",
-      "video_url": "https://www.youtube.com/watch?v=uovPdfPmVZo",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Até onde dá pra levar o Crocodile do ST-38 no competitivo? Chamei o Dante Saporito pra gente olhar o que já dá pra tirar das primeiras listas, como o deck encara Buggy e Xebec e quais cartas do sta..."
-    },
-    {
       "video_id": "tOvp1KMuPss",
       "title": "How Good is the NEW Lucy Support in EB-06?",
       "channel_name": "Hashtag EMB",
@@ -1731,17 +1775,6 @@
       "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
     },
     {
-      "video_id": "m8z44FtdPKs",
-      "title": "🎪A palhaçada é forte demais para Gunko? One Piece OP18",
-      "channel_name": "Café Com One Piece",
-      "published_at": "2026-12-19T13:00:00+00:00",
-      "video_url": "https://www.youtube.com/watch?v=m8z44FtdPKs",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "🦾 Seja membro ou apoiador e receba os vídeos antecipadamente e concorra a produtos relacionados a One Piece!"
-    },
-    {
       "video_id": "cbkEZN-rCQU",
       "title": "DBSCG FUSION WORLD NEXT -REACH THE GOD- [FB12] #2",
       "channel_name": "Official Bandai Card Games Channel",
@@ -1832,17 +1865,6 @@
       "summary": "———————————————————"
     },
     {
-      "video_id": "KOqRNXN_2Wk",
-      "title": "One Piece TCG: Truck Talk Thursday - My Thoughts on the New Starter Decks Coming Out (ST-37 & ST-38)",
-      "channel_name": "The Vv Theory",
-      "published_at": "2026-12-17T22:01:46+00:00",
-      "video_url": "https://www.youtube.com/watch?v=KOqRNXN_2Wk",
-      "format": "",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Sup guys, Vv back with another video. Thanks for stopping by, please don't forget to Like and Subscribe."
-    },
-    {
       "video_id": "QWsHlqEnrKg",
       "title": "I won a 64 player EB-06 Tournament with Jinbe!",
       "channel_name": "Hashtag EMB",
@@ -1885,17 +1907,6 @@
       "identified_leaders": [],
       "matchups_covered": [],
       "summary": "Support the stream: https://streamlabs.com/hashtagemb"
-    },
-    {
-      "video_id": "5qzphfRhYjY",
-      "title": "Can Newgate Compete With the OP-18 meta?",
-      "channel_name": "Hashtag EMB",
-      "published_at": "2026-12-15T16:30:16+00:00",
-      "video_url": "https://www.youtube.com/watch?v=5qzphfRhYjY",
-      "format": "OP18",
-      "identified_leaders": [],
-      "matchups_covered": [],
-      "summary": "Check out Ultimate Guard here:"
     },
     {
       "video_id": "f0tikqE8JHo",
